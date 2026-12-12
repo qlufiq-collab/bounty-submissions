@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' https: data:; media-src https:; connect-src 'self' https:; base-uri 'none'; form-action 'none'">
+<title>Claim Market: trade poidh NFTs on three chains</title>
+<meta name="description" content="Buy and sell poidh claim NFTs on Ethereum, Arbitrum and Base. Immutable escrow, no fee, pull payments.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="./"><span class="mark" aria-hidden="true"></span>Claim Market</a>
+  <button type="button" class="btn ghost" id="connect">Connect wallet</button>
+</header>
+
+<main>
+  <section class="hero">
+    <p class="eyebrow">For poidh claim NFTs</p>
+    <h1>Pics or it <em>sold.</em></h1>
+    <p class="lead">Trade all six poidh collections on Ethereum, Arbitrum and Base. 0% market fee, no owner, no upgrades. Artists keep their royalty.</p>
+    <dl class="stats">
+      <div><dt>Listed now</dt><dd id="statListed">…</dd></div>
+      <div><dt>Collections</dt><dd>6</dd></div>
+      <div><dt>Market fee</dt><dd>0%</dd></div>
+    </dl>
+  </section>
+
+  <div class="tabs" role="tablist" aria-label="Sections">
+    <button type="button" role="tab" id="tab-browse" aria-controls="browse" aria-selected="true">Browse</button>
+    <button type="button" role="tab" id="tab-mine" aria-controls="mine" aria-selected="false" tabindex="-1">My NFTs</button>
+    <button type="button" role="tab" id="tab-balance" aria-controls="balance" aria-selected="false" tabindex="-1">Balance</button>
+  </div>
+
+  <section id="browse" role="tabpanel" aria-labelledby="tab-browse">
+    <div class="filters">
+      <label>Chain
+        <select id="fChain"><option value="">All chains</option><option value="42161">Arbitrum</option><option value="8453">Base</option><option value="1">Ethereum</option></select>
+      </label>
+      <label>Version
+        <select id="fVersion"><option value="">All versions</option><option value="v1">v1</option><option value="v2">v2</option><option value="v3">v3</option></select>
+      </label>
+      <label>Sort
+        <select id="fSort"><option value="low">Price: low to high</option><option value="high">Price: high to low</option><option value="id">Token number</option></select>
+      </label>
+      <label class="grow">Search
+        <input id="fSearch" type="search" placeholder="Title or token number" autocomplete="off">
+      </label>
+    </div>
+    <p class="note" id="browseNote" role="status"></p>
+    <ul class="grid" id="listings" aria-busy="true"></ul>
+  </section>
+
+  <section id="mine" role="tabpanel" aria-labelledby="tab-mine" hidden>
+    <p class="note" id="mineNote" role="status">Connect a wallet to see the poidh NFTs it holds.</p>
+    <progress id="scan" max="1" value="0" hidden aria-label="Scanning claim NFTs"></progress>
+    <ul class="grid" id="owned"></ul>
+  </section>
+
+  <section id="balance" role="tabpanel" aria-labelledby="tab-balance" hidden>
+    <p class="note">Sale money and royalties stay in the market until their owner withdraws them.</p>
+    <div id="balances" class="balances"></div>
+    <details class="safe">
+      <summary>Royalty receiver or a Safe? Check any address</summary>
+      <label>Address <input id="lookup" type="text" placeholder="0x…" autocomplete="off" spellcheck="false"></label>
+      <button type="button" class="btn ghost" id="lookupBtn">Check</button>
+      <div id="lookupOut" role="status"></div>
+    </details>
+  </section>
+</main>
+
+<footer>
+  <h2>Contracts</h2>
+  <ul id="contracts"></ul>
+  <p>Unaudited open-source software (MIT). Listed tokens are held by the market contract until sold or cancelled. There is no admin who can recover anything.</p>
+  <p><a id="source" rel="noreferrer" target="_blank">Source, tests and deployment record</a></p>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+<dialog id="detail" aria-labelledby="dTitle">
+  <button type="button" class="close" id="dClose" aria-label="Close">×</button>
+  <div class="media" id="dMedia"></div>
+  <div class="info">
+    <p class="badge" id="dBadge"></p>
+    <h2 id="dTitle"></h2>
+    <p class="desc" id="dDesc"></p>
+    <dl id="dFacts"></dl>
+    <div id="dForm" hidden>
+      <label>Price in ETH <input id="price" type="text" inputmode="decimal" placeholder="0.05" autocomplete="off"></label>
+      <p class="split" id="split"></p>
+    </div>
+    <div class="actions" id="dActions"></div>
+  </div>
+</dialog>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
