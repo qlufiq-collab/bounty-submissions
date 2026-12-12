@@ -96,7 +96,7 @@
     const s = Stats.compute(account, pots);
     const p = account.profile || {};
     const name = who.ens || p.name || (p.farcasterHandle && "@" + p.farcasterHandle) || (p.twitterHandle && "@" + p.twitterHandle) || who.address.slice(0, 6) + "…" + who.address.slice(-4);
-    const result = { address: who.address, name, stats: s };
+    const result = { address: who.address, name, stats: s, pots };
     cache.set(who.address, result);
     return result;
   }
@@ -223,16 +223,27 @@
     d.append(ul);
     return d;
   }
-  const day = (t) => new Date(Number(t) * 1000).toISOString().slice(5, 10);
-  function lists(s) {
-    const bountyRow = (b) => row(Stats.link(b), b.title, b.chain + " · " + day(b.createdAt) + " · " + (b.isCanceled ? "canceled" : b.status === "completed" ? "done" : "open"));
-    const mine = (b) => fmtEth(Stats.eth(Stats.wei(b.relationship.contributionAmount))) + " ETH";
-    const claimRow = (c) => row(Stats.link(c.bounty), (c.title || "claim #" + c.claimId) + " — on “" + c.bounty.title + "”", "claim #" + Number(c.claimId) + " · " + c.claimStatus.replace(/_/g, " "), c.claimStatus === "won");
+  const day = (t) => new Date(Number(t) * 1000).toISOString().slice(0, 10);
+  const ethOf = (v) => fmtEth(Stats.eth(Stats.wei(v))) + " ETH";
+  const stateOf = (b) => (b.isCanceled ? "canceled" : b.status === "completed" ? "paid out" : "open");
+  function lists(s, pots) {
+    const bountyRow = (b) => row(Stats.link(b), b.title, b.chain + " · " + day(b.createdAt) + " · pot " + ethOf(b.amount) + " · " + stateOf(b));
+    const fundedRow = (b) => row(Stats.link(b), b.title, "you put in " + ethOf(b.relationship.contributionAmount) + " · pot " + ethOf(b.amount) + " · " + b.chain + " · " + stateOf(b));
+    const claimRow = (c) => {
+      const won = c.claimStatus === "won";
+      const pot = won && pots.get(Stats.key(c.bounty));
+      const li = row(Stats.link(c.bounty), (c.title || "claim #" + c.claimId) + " — on “" + c.bounty.title + "”",
+        c.bounty.chain + " · " + day(c.createdAt) + " · claim #" + Number(c.claimId) + " · " + (won ? (pot ? "won, pot " + ethOf(pot) : "won") : c.claimStatus.replace(/_/g, " ")), won);
+      const url = httpUrl(c.proofUri);
+      if (url) li.lastChild.append(" · ", anchor(url, "proof ↗"));
+      return li;
+    };
+    const full = (title, rows) => { const d = list(title, rows); d.lastChild.classList.add("full"); return d; };
     $("lists").replaceChildren(
-      list("Bounties posted", [...s.created].reverse().map(bountyRow)),
-      list("Bounties funded", [...s.funded].reverse().map((b) => row(Stats.link(b), b.title, mine(b) + " · " + (b.isCanceled ? "canceled" : b.status === "completed" ? "done" : "open")))),
-      list("Claims sent", [...s.claims].reverse().map(claimRow)),
-      list("Claims won", [...s.won].reverse().map(claimRow)),
+      full("Bounties posted", [...s.created].reverse().map(bountyRow)),
+      full("Bounties funded", [...s.funded].reverse().map(fundedRow)),
+      full("Claims sent", [...s.claims].reverse().map(claimRow)),
+      full("Claims won", [...s.won].reverse().map(claimRow)),
     );
   }
 
@@ -246,6 +257,11 @@
     const url = SITE + "?w=" + r.address;
     const s = r.stats;
     const text = r.name + "'s poidh Wrapped 2026: " + plural(s.created.length, "bounty").replace("bountys", "bounties") + " posted, " + plural(s.claims.length, "claim") + " sent, " + s.won.length + " won.";
+    $("copyLink").onclick = async (e) => {
+      try { await navigator.clipboard.writeText(url); e.target.textContent = "Link copied"; }
+      catch { history.replaceState(null, "", "?w=" + r.address); e.target.textContent = "Copy it from the address bar"; }
+    };
+    $("copyLink").textContent = "Copy link";
     $("toX").href = "https://twitter.com/intent/tweet?" + new URLSearchParams({ text, url });
     $("toFc").href = "https://farcaster.xyz/~/compose?text=" + encodeURIComponent(text) + "&embeds[]=" + encodeURIComponent(url);
   }
@@ -274,7 +290,7 @@
     view("wrap");
     index = 0;
     render();
-    lists(s);
+    lists(s, r.pots);
     shareLinks(r);
     window.scrollTo(0, 0);
     const pick = s.biggestWin ? s.biggestWin.claim : s.claims[s.claims.length - 1];
