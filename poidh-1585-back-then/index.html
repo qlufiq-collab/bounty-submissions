@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; frame-src https://web.archive.org; base-uri 'none'; form-action 'none'">
+<title>Back Then — the same afternoon online, four times</title>
+<meta name="description" content="Get online, message a friend, get a song, find your way. Do it the 1996, 2001, 2007 and 2013 way and see how long it took. Made for poidh bounty #1585.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Back Then — an internet time machine you have to sit through (poidh bounty #1585)">
+<meta property="og:description" content="Four everyday errands, four eras. In 1996 one song could take 16 minutes.">
+<meta property="og:url" content="https://qlufiq-collab.github.io/bounty-submissions/poidh-1585-back-then/">
+<meta property="og:image" content="https://qlufiq-collab.github.io/bounty-submissions/poidh-1585-back-then/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-era="home">
+<header class="bar">
+  <a class="brand" href="./">Back Then</a>
+  <nav id="eras" aria-label="Choose a year"></nav>
+  <button id="mute" type="button" aria-pressed="false">Sound on</button>
+</header>
+<main id="app">
+  <section id="home">
+    <h1>One afternoon online. <span>Four different decades.</span></h1>
+    <p class="intro">You have four errands: get online, message a friend, get one song, and find the way to their house. Do them the way people did, and watch the clock.</p>
+    <div id="pick" class="pick"></div>
+    <p class="note">Younger than the floppy disk? Start at 1996 and feel it. Older? You know what's coming.</p>
+  </section>
+
+  <section id="era" hidden>
+    <div class="clock" aria-live="polite">Time spent in <b id="year"></b>: <b id="spent">0s</b></div>
+    <h2 id="eraTitle" tabindex="-1"></h2>
+    <p id="eraBlurb"></p>
+    <ol id="errands"></ol>
+    <div id="window" class="window">
+      <div class="titlebar"><span id="winTitle"></span><i></i><i></i><i></i></div>
+      <div id="screen" class="screen"></div>
+    </div>
+    <aside id="fact" class="fact" hidden></aside>
+    <div class="nav"><button id="nextEra" type="button" hidden></button></div>
+    <section class="real">
+      <h3>See the real web from <span id="realYear"></span></h3>
+      <p>These are captures kept by the Internet Archive's Wayback Machine, not recreations.</p>
+      <div id="captures" class="captures"></div>
+      <div id="peek" class="peek" hidden><button id="closePeek" type="button">Close</button><p id="peekNote"></p><iframe id="frame" title="Archived web page" sandbox="allow-scripts" referrerpolicy="no-referrer"></iframe></div>
+    </section>
+  </section>
+
+  <section id="sum" hidden>
+    <h2 id="sumTitle" tabindex="-1">Your afternoons, side by side</h2>
+    <div id="bars"></div>
+    <p id="sumText"></p>
+    <button id="share" type="button">Share this</button>
+    <p id="shared" hidden></p>
+  </section>
+</main>
+<footer>
+  <p>Made for <a href="https://poidh.xyz/base/bounty/1585" target="_blank" rel="noopener">poidh bounty #1585</a> · <a href="https://github.com/qlufiq-collab/bounty-submissions/tree/main/poidh-1585-back-then" target="_blank" rel="noopener">open source (MIT)</a></p>
+  <p>Waiting times are worked out from the advertised line speed and a 3.5 MB song; real lines were usually slower. Screens and sounds are recreations; facts link to their sources. Friends and addresses are made up. Built with AI help.</p>
+</footer>
+<script src="app.js" defer></script>
+</body>
+</html>

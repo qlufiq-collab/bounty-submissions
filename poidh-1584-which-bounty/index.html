@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' https://beige-impossible-dragon-883.mypinata.cloud https://raw.githubusercontent.com https://images.hive.blog; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Which Bounty? — a poidh photo game</title>
+<meta name="description" content="Real photos that won real poidh bounties. Can you tell what each one was paid for? Made for poidh bounty #1584.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Which Bounty? — a poidh photo game (bounty #1584)">
+<meta property="og:description" content="Real photos that won real bounties. Can you tell what each one was paid for? Pics or it didn't happen.">
+<meta property="og:url" content="https://qlufiq-collab.github.io/bounty-submissions/poidh-1584-which-bounty/">
+<meta property="og:image" content="https://qlufiq-collab.github.io/bounty-submissions/poidh-1584-which-bounty/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0f1a33">
+<link rel="icon" href="favicon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="./">Which&nbsp;Bounty<span>?</span></a>
+  <button id="mute" class="icon-btn" type="button" aria-pressed="false">Sound on</button>
+</header>
+
+<main id="app">
+  <section id="home" class="screen">
+    <p class="kicker">a poidh game · pics or it didn't happen</p>
+    <h1>Somebody got paid for this photo.<br><em>For what?</em></h1>
+    <div class="fan" aria-hidden="true">
+      <figure class="snap s1"><img id="hero1" alt=""></figure>
+      <figure class="snap s2"><img id="hero2" alt=""></figure>
+      <figure class="snap s3"><img id="hero3" alt=""></figure>
+    </div>
+    <p class="lede">Every picture here <strong>really won</strong> a bounty on poidh. Match the proof to the bounty, guess which photo earned more, and keep your streak alive.</p>
+    <div class="actions">
+      <button id="daily" class="btn primary" type="button">Play today's 10</button>
+      <button id="free" class="btn" type="button">Random 10</button>
+    </div>
+    <p id="best" class="best" hidden></p>
+  </section>
+
+  <section id="play" class="screen" hidden>
+    <div class="hud">
+      <ol id="dots" class="dots" aria-label="Progress"></ol>
+      <p class="score"><span id="score">0</span> pts <span id="streak" class="streak" hidden></span></p>
+    </div>
+    <div class="timer" aria-hidden="true"><div id="bar"></div></div>
+    <h2 id="question" tabindex="-1"></h2>
+    <div id="stage"></div>
+    <div id="choices" class="choices"></div>
+    <div id="reveal" class="reveal" hidden aria-live="polite">
+      <p id="verdict" class="verdict"></p>
+      <div id="story"></div>
+      <button id="next" class="btn primary" type="button">Next</button>
+    </div>
+  </section>
+
+  <section id="end" class="screen" hidden>
+    <p class="kicker">your contributor rating</p>
+    <h2 id="rank" tabindex="-1"></h2>
+    <p class="final"><span id="final">0</span> pts</p>
+    <p id="grid" class="grid-emoji"></p>
+    <p id="summary" class="lede"></p>
+    <div class="actions">
+      <button id="share" class="btn primary" type="button">Share score</button>
+      <button id="again" class="btn" type="button">Play again</button>
+    </div>
+    <p id="shared" class="best" hidden>Copied to clipboard</p>
+    <div class="cta">
+      <h3>Think you can take a better one?</h3>
+      <p>Open bounties are waiting for proof.</p>
+      <a class="btn" href="https://poidh.xyz" target="_blank" rel="noopener">Browse poidh bounties</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>Made for <a href="https://poidh.xyz/base/bounty/1584" target="_blank" rel="noopener">poidh bounty #1584</a> · code <a href="https://github.com/qlufiq-collab/bounty-submissions/tree/main/poidh-1584-which-bounty" target="_blank" rel="noopener">MIT on GitHub</a></p>
+  <p class="fine">Photos belong to the people who took them and load from their original claim addresses. Social-media screenshots and close-up faces were left out. Want yours removed? Open an issue on GitHub. Built with AI help.</p>
+</footer>
+<noscript><p class="lede">This game needs JavaScript.</p></noscript>
+<script src="data.js" defer></script>
+<script src="game.js" defer></script>
+</body>
+</html>

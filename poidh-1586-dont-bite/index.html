@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<title>Don't Bite — spot the scam before it hooks you</title>
+<meta name="description" content="Write a scam in 30 seconds, then catch ten of them. A big-button game to play with your parents and grandparents. Made for poidh bounty #1586.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Don't Bite — can you spot the scam? (poidh bounty #1586)">
+<meta property="og:description" content="Fake parcels, cloned voices, deepfake giveaways. Five minutes, big buttons, no jargon. Send it to your parents.">
+<meta property="og:url" content="https://qlufiq-collab.github.io/bounty-submissions/poidh-1586-dont-bite/">
+<meta property="og:image" content="https://qlufiq-collab.github.io/bounty-submissions/poidh-1586-dont-bite/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0d2036">
+<link rel="icon" href="favicon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="./">Don't <span>Bite</span></a>
+  <button id="bigger" class="pill" type="button" aria-pressed="false">Bigger text</button>
+</header>
+<main>
+  <section id="home" class="screen">
+    <div class="hook" aria-hidden="true"><span class="line"></span><span class="bait">💬</span></div>
+    <h1>Scams don't look like scams <em>any more.</em></h1>
+    <p class="lede">Software can now copy a voice, fake a video and write a perfect message. In five minutes you'll learn the three parts every scam needs, then catch ten.</p>
+    <button id="start" class="btn primary" type="button">Start: be the scammer</button>
+    <button id="skip" class="btn ghost" type="button">Skip to the ten messages</button>
+    <p class="fine">Everything here is pretend. No real names, links or numbers. Nothing is collected.</p>
+  </section>
+
+  <section id="build" class="screen" hidden>
+    <p class="kicker">Part 1 · think like them</p>
+    <h2 id="buildTitle" tabindex="-1">Write a message to trick Grandpa Joe</h2>
+    <div class="phone"><p class="from" id="draftFrom">New message</p><div id="draft" class="bubble empty">Pick a mask below…</div></div>
+    <p id="prompt" class="prompt"></p>
+    <div id="options" class="stack"></div>
+    <div id="lesson" class="card" hidden>
+      <h3>You just wrote a scam.</h3>
+      <p>Software can do that thousands of times an hour, in anyone's voice. But it still needs these three things:</p>
+      <ul class="three">
+        <li class="mask"><b>A mask</b> someone you already trust</li>
+        <li class="push"><b>A push</b> hurry, fear, a prize or a secret</li>
+        <li class="ask"><b>An ask</b> money, a code, a password or an app</li>
+      </ul>
+      <p class="rule">A push <em>and</em> an ask together? <b>Stop. Don't bite.</b></p>
+      <button id="toSpot" class="btn primary" type="button">Now catch them</button>
+    </div>
+  </section>
+
+  <section id="spot" class="screen" hidden>
+    <p class="kicker">Part 2 · <span id="count"></span></p>
+    <div class="meter" aria-hidden="true"><div id="progress"></div></div>
+    <h2 id="channel" tabindex="-1"></h2>
+    <div id="scene"></div>
+    <div id="verdictButtons" class="pair">
+      <button id="scam" class="btn bad" type="button">🎣 It's a scam</button>
+      <button id="safe" class="btn good" type="button">✅ Seems OK</button>
+    </div>
+    <div id="explain" class="card" hidden aria-live="polite">
+      <h3 id="result"></h3>
+      <ul id="parts" class="three"></ul>
+      <p id="why"></p>
+      <p id="do" class="rule"></p>
+      <button id="next" class="btn primary" type="button">Next</button>
+    </div>
+  </section>
+
+  <section id="end" class="screen" hidden>
+    <p class="kicker">your shield score</p>
+    <p class="final"><span id="final"></span><small>/10</small></p>
+    <h2 id="rank" tabindex="-1"></h2>
+    <p id="detail" class="lede"></p>
+    <div class="card">
+      <h3>The family safety card</h3>
+      <ol class="rules">
+        <li><b>Hang up and call back</b> on a number you already had.</li>
+        <li><b>Pick a family code word</b> tonight. No word, no money.</li>
+        <li><b>Never read out a code</b> that arrives on your phone. Nobody honest needs it.</li>
+      </ol>
+      <p class="fine">Already paid or shared a code? Call your bank now, change the password, and tell someone you trust. It is not your fault, and speed helps.</p>
+    </div>
+    <button id="share" class="btn primary" type="button">Send my score to family</button>
+    <button id="print" class="btn ghost" type="button">Print the safety card</button>
+    <button id="again" class="btn ghost" type="button">Play again</button>
+    <p id="shared" class="fine" hidden></p>
+  </section>
+</main>
+<footer>
+  <p>Made for <a href="https://poidh.xyz/base/bounty/1586" target="_blank" rel="noopener">poidh bounty #1586</a> · <a href="https://github.com/qlufiq-collab/bounty-submissions/tree/main/poidh-1586-dont-bite" target="_blank" rel="noopener">open source (MIT)</a> · built with AI help</p>
+</footer>
+<noscript><p class="lede">This game needs JavaScript.</p></noscript>
+<script src="game.js" defer></script>
+</body>
+</html>
