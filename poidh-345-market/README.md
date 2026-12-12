@@ -41,13 +41,15 @@ The web app was run end to end in a real browser against forks of the three chai
 
 `contracts/deploy.py` prints the CREATE2 calldata for each chain (deterministic deployment proxy `0x4e59…956C`, salt `keccak256("poidh-claim-market-1")`, solc 0.8.28, optimizer 200 runs, cancun).
 
-Deployment record (all three verified `exact_match` on Sourcify):
+Deployment record. Source is verified on each chain's block explorer and on Sourcify (`exact_match`):
 
-| Chain | Transaction | Verified source |
+| Chain | Verified contract | Deployment transaction |
 |---|---|---|
-| Arbitrum | https://arbiscan.io/tx/0x813231d152c60ac1ad8184601ba0fcbb0cfbe32b383f995ac34415cc5e8e59b2 | https://repo.sourcify.dev/42161/0xFe556c4FF96Df1BE932972C20062314461b4D814 |
-| Base | https://basescan.org/tx/0x038c628046b97687c810fce4b90bb62e4be531b8c2cf7572a7cd71e9404f5966 | https://repo.sourcify.dev/8453/0x7e7227F42aBF6398764D3C489F88b0a045649DCf |
-| Ethereum | https://etherscan.io/tx/0xeb14c55355a5aabba6b4e4e22fc6ea03f3d8951a1ff5486f2be0b5e92c432ca0 | https://repo.sourcify.dev/1/0x4cb4B70608fc2d195136cEDDa6f666D3Fa518D9b |
+| Arbitrum | https://arbiscan.io/address/0xFe556c4FF96Df1BE932972C20062314461b4D814#code | https://arbiscan.io/tx/0x813231d152c60ac1ad8184601ba0fcbb0cfbe32b383f995ac34415cc5e8e59b2 |
+| Base | https://basescan.org/address/0x7e7227F42aBF6398764D3C489F88b0a045649DCf#code | https://basescan.org/tx/0x038c628046b97687c810fce4b90bb62e4be531b8c2cf7572a7cd71e9404f5966 |
+| Ethereum | https://etherscan.io/address/0x4cb4B70608fc2d195136cEDDa6f666D3Fa518D9b#code | https://etherscan.io/tx/0xeb14c55355a5aabba6b4e4e22fc6ea03f3d8951a1ff5486f2be0b5e92c432ca0 |
+
+![The app on local forks with one test listing per collection](claim.png)
 
 ## Web app
 
