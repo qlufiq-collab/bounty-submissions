@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' https: blob:; connect-src 'self' https:; base-uri 'none'; form-action 'none'">
+<title>poidh Wrapped 2026</title>
+<meta name="description" content="Your poidh year: bounties you posted and funded, claims you won, ETH in and out. Paste a wallet or ENS. Read-only, no sign-up. Built for poidh bounty #1592.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="poidh Wrapped 2026 — pics or it didn't happen (poidh bounty #1592)">
+<meta property="og:description" content="Paste a wallet or ENS and get its 2026 on poidh, story slides and a shareable card.">
+<meta property="og:url" content="https://qlufiq-collab.github.io/bounty-submissions/poidh-1592-wrapped/">
+<meta property="og:image" content="https://qlufiq-collab.github.io/bounty-submissions/poidh-1592-wrapped/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="bar">
+  <a class="brand" href="./" data-nav="home">poidh <span>Wrapped</span> 2026</a>
+  <nav>
+    <a href="?compare=1" data-nav="compare">Compare</a>
+    <a href="?all=1" data-nav="all">All of poidh</a>
+  </nav>
+</header>
+<main>
+  <section id="home">
+    <h1>Your year of <span>pics or it didn't happen</span></h1>
+    <p class="lead">Paste a wallet or ENS name. See what you posted, funded, claimed and won on poidh in 2026.</p>
+    <form id="form" class="search" autocomplete="off">
+      <input id="who" type="text" spellcheck="false" autocapitalize="off" aria-label="Wallet address or ENS name" placeholder="0x… or name.eth">
+      <button type="submit">Wrap it</button>
+    </form>
+    <p class="trust">Read-only. No sign-up, no wallet connection, nothing to sign.</p>
+    <p class="try">Try one: <button type="button" data-try="0x10fc964ef70c8467cd8c53e9ed9347422adf96a8">kenny</button> <button type="button" data-try="0x4123282cf01ff00d31ce2834863dd266a2fe6806">geesmike</button></p>
+  </section>
+
+  <section id="status" hidden role="status" aria-live="polite"><div class="spinner"></div><p id="statusText"></p><button id="back" type="button" hidden>Try another</button></section>
+
+  <section id="wrap" hidden>
+    <div class="story" id="story" tabindex="0" aria-label="Story slides. Use arrow keys or tap.">
+      <div class="progress" id="progress"></div>
+      <div id="slide" class="slide" aria-live="polite"></div>
+      <div class="controls"><button type="button" id="prev">‹ Back</button><button type="button" id="skip">Skip to card</button><button type="button" id="next">Next ›</button></div>
+    </div>
+
+    <section id="cardBox" class="box">
+      <h2>Your card</h2>
+      <div class="sizes" role="group" aria-label="Card size"><button type="button" data-size="wide" aria-pressed="true">Wide (X)</button><button type="button" data-size="square" aria-pressed="false">Square (Farcaster)</button></div>
+      <canvas id="card" width="1200" height="675" role="img" aria-label="Shareable summary card"></canvas>
+      <div class="actions">
+        <button type="button" id="download" class="primary">Download image</button>
+        <button type="button" id="share">Share image…</button>
+        <a id="toX" class="button" target="_blank" rel="noopener">Post on X</a>
+        <a id="toFc" class="button" target="_blank" rel="noopener">Cast on Farcaster</a>
+      </div>
+      <p class="hint">Download the image first, then attach it to your post.</p>
+    </section>
+
+    <section class="box">
+      <h2>Everything in 2026</h2>
+      <div id="lists"></div>
+    </section>
+    <p class="center"><button type="button" id="another">Wrap another wallet</button></p>
+  </section>
+
+  <section id="compare" hidden class="box">
+    <h2>Compare two wallets</h2>
+    <form id="cform" class="search two" autocomplete="off">
+      <input id="ca" type="text" spellcheck="false" aria-label="First wallet or ENS" placeholder="first: 0x… or name.eth">
+      <input id="cb" type="text" spellcheck="false" aria-label="Second wallet or ENS" placeholder="second: 0x… or name.eth">
+      <button type="submit">Compare</button>
+    </form>
+    <div id="versus"></div>
+  </section>
+
+  <section id="all" hidden class="box">
+    <h2>All of poidh in 2026</h2>
+    <p id="allWhen" class="hint"></p>
+    <div id="allBody"></div>
+  </section>
+</main>
+<footer>
+  <p>Made for <a href="https://poidh.xyz/base/bounty/1592" target="_blank" rel="noopener">poidh bounty #1592</a> · <a href="https://github.com/qlufiq-collab/bounty-submissions/tree/main/poidh-1592-wrapped" target="_blank" rel="noopener">open source (MIT)</a> · <a href="https://poidh.xyz" target="_blank" rel="noopener">poidh.xyz</a></p>
+  <p>Data: poidh's public account and bounty JSON, read in your browser. Counts ETH bounties on Base, Arbitrum and Ethereum, dated 2026 (UTC). Built with AI help.</p>
+</footer>
+<script src="stats.js" defer></script>
+<script src="card.js" defer></script>
+<script src="app.js" defer></script>
+</body>
+</html>
