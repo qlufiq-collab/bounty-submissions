@@ -127,11 +127,17 @@ export const demoGuard = `(function(){
     return pages.indexOf(path) === -1;
   }
   var realFetch = window.fetch;
-  window.fetch = function (input, init) {
+  function guarded(input) {
     var href = String((input && input.url) || input);
     if (/[?&]_rsc=/.test(href) && missing(href)) return new Promise(function () {});
-    return realFetch.apply(this, arguments);
-  };
+    return realFetch.apply(window, arguments);
+  }
+  // A getter keeps the guard in place even if a library reassigns fetch.
+  Object.defineProperty(window, 'fetch', {
+    configurable: true,
+    get: function () { return guarded; },
+    set: function (next) { if (next !== guarded) realFetch = next; }
+  });
   function note(text) {
     var el = document.createElement('div');
     el.textContent = text;
@@ -151,6 +157,10 @@ export const demoGuard = `(function(){
   }, true);
 })();`;
 '''.replace('__BASE__', BASE))
+# Without a boundary, pages reading the query string lose the server-rendered <head>.
+sub('src/app/layout.tsx', '        <ThemeProvider>\n', '        <Suspense>\n        <ThemeProvider>\n')
+sub('src/app/layout.tsx', '        </ThemeProvider>\n', '        </ThemeProvider>\n        </Suspense>\n')
+sub('src/app/layout.tsx', "import ChristmasSnow", "import { Suspense } from 'react';\nimport ChristmasSnow")
 sub('src/app/layout.tsx', "import ChristmasSnow", "import { demoGuard } from '@/trpc/demo-guard';\nimport ChristmasSnow")
 sub('src/app/layout.tsx', "      <head>\n", "      <head>\n        <script dangerouslySetInnerHTML={{ __html: demoGuard }} />\n")
 
@@ -162,6 +172,13 @@ sub('src/context/ThemeContext.tsx', ''': window.matchMedia('(prefers-color-schem
 
 # The header ticker reads a saved snapshot instead of the API route.
 (ROOT / 'public/demo-analytics.json').write_bytes((ROOT.parent / 'demo-analytics.json').read_bytes())
+sub('src/components/AnalyticsDashboard.tsx',
+    "const path = filter ? '/api/analytics/wallet' : detail ? '/api/analytics/transactions' : '/api/analytics';",
+    f"const path = '{BASE}/demo-analytics.json';")
+sub('src/components/AnalyticsDashboard.tsx', '`/analytics?${params.toString()}`', f'`{BASE}/analytics/?${{params.toString()}}`')
+# Public drafts live in the app database: the snapshot has none.
+sub('src/components/feed/FeedTimeline.tsx', 'await fetch(`/api/bounty-drafts/recent?offset=${pageParam}`);',
+    'new Response(JSON.stringify({ drafts: [], nextOffset: null }));')
 sub('src/components/global/AnalyticsTicker.tsx', "fetch('/api/analytics')", f"fetch('{BASE}/demo-analytics.json')")
 
 # Root layout: no request-bound data, no analytics, a visible demo notice.
@@ -219,7 +236,16 @@ write('src/wagmiConfig.ts', s)
 
 # Replay recorded responses instead of calling a server.
 fixtures = json.loads((ROOT.parent / 'trpc-fixtures.json').read_text())
-write('src/trpc/demo-fixtures.json', json.dumps(fixtures))
+def last_page(node):
+    # The snapshot holds one page per list: drop cursors so scrolling stops there.
+    if isinstance(node, dict):
+        return {k: None if k == 'nextCursor' else last_page(v) for k, v in node.items()}
+    if isinstance(node, list):
+        return [last_page(v) for v in node]
+    return node
+
+
+write('src/trpc/demo-fixtures.json', json.dumps(last_page(fixtures)))
 write('src/trpc/demo-fetch.ts', """import fixtures from './demo-fixtures.json';
 
 type Recorded = Record<string, Record<string, unknown>>;
