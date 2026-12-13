@@ -4,6 +4,10 @@
 - Pull request (against `staging`): https://github.com/picsoritdidnthappen/poidh-app/pull/1670
 - Live demo: https://qlufiq-collab.github.io/bounty-submissions/poidh-1596-christmas-theme/demo/
 
+![Christmas theme on poidh](claim.png)
+
+Mobile (375 px): [mobile.png](mobile.png)
+
 ## About the demo
 
 `demo/` is a static export of the pull request branch, so it can run on GitHub Pages.
