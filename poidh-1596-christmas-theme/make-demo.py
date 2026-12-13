@@ -164,6 +164,7 @@ sub('src/app/layout.tsx', "import ChristmasSnow", "import { Suspense } from 'rea
 sub('src/app/layout.tsx', "import ChristmasSnow", "import { demoGuard } from '@/trpc/demo-guard';\nimport ChristmasSnow")
 sub('src/app/layout.tsx', "      <head>\n", "      <head>\n        <script dangerouslySetInnerHTML={{ __html: demoGuard }} />\n")
 
+sub('src/app/layout.tsx', '      <head>\n', f"      <head>\n        <link rel='icon' href='{BASE}/favicon.ico' />\n")
 # The demo opens in the theme under review; the pull request keeps the old default.
 sub('src/app/layout.tsx', "t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';", "t = 'christmas';")
 sub('src/context/ThemeContext.tsx', ''': window.matchMedia('(prefers-color-scheme: dark)').matches
