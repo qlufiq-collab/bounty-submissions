@@ -25,6 +25,8 @@ For each of the 5,691 Base claims of 2026 we read the signer's code at the claim
 - Agent words appear in 18% of consumer-wallet claims against 35% of plain-key and 51% of self-declared claims (Oct-Dec).
 - Time of day and speed to claim do **not** separate the groups; we publish those nulls.
 - Sensitivity: human baseline 30-40% and agent anchor 0.5-4.4% give December 43-63% and November 67-83%.
+- What counts as a consumer wallet matters: counting other EIP-7702 delegates as people gives December 49%; also counting relayed claims as people gives 27% (relayed claims are 7.6% of declared agents' claims but 0.3% of the human cohort's, so we keep them on the agent side and show the range).
+- Payments (extra check, 18 Nov to 19 Dec, the range public nodes serve): 33% of self-declared agent wallets, 18% of plain-key wallets and 8% of consumer wallets made a gasless USDC (EIP-3009, x402-style) payment; 3,025 such events from 47 wallets.
 
 ## Reproduce
 
@@ -56,12 +58,12 @@ python3 tools/build_dataset.py    # merges the November baseline with the new ro
 | `data/summary.json` | every number on the page |
 | `data/groundtruth_1550.json`, `data/groundtruth_dec.json` | self-declared agent wallets with quotes; wallets rejected after review |
 | `data/claims_stack_1550.csv` | the November baseline (to 15 Nov) |
-| `data/x402*.json` | USDC payment authorizations by poidh wallets (if present) |
+| `data/x402_logs.json.gz`, `data/x402.json` | USDC payment authorizations by poidh wallets, and the table built from them |
 | `tools/` | scripts above, plus `analyze.py`, `x402scan2.py`, `x402_analyze.py` |
 
 ## Limits
 
-Base only. Wallet type is not authorship: a human with a raw key looks like an agent, a human using an AI tool in the web app counts as human. The estimate is a population figure, not a label for any wallet. If the pre-July human cohort hides undeclared agents, the true share is higher. Months before July are not estimated (consumer-wallet adoption was still rising). December is 1-19 Dec.
+Base only. Wallet type is not authorship: a human with a raw key looks like an agent, a human using an AI tool in the web app counts as human. The estimate is a population figure, not a label for any wallet. The result depends on how relayed claims are read (27% to 51% for December across four wallet definitions). If the pre-July human cohort hides undeclared agents, the true share is higher. Months before July are not estimated (consumer-wallet adoption was still rising). December is 1-19 Dec.
 
 ## Disclosure
 

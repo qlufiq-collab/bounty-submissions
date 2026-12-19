@@ -25,7 +25,7 @@ for w, rs in byw.items():
 links = []
 for r in W:
     es = [e for e in ev.get(r["claimant"], []) if 0 <= int(r["ts"]) - e["ts"] <= 10800]
-    if es: links.append(dict(claim_id=int(r["claim_id"]), indexer_claim_id=int(r["indexer_claim_id"]), bounty=int(r["bounty_id"]) + 986, wallet=r["claimant"], minutes_before=round((int(r["ts"]) - max(e["ts"] for e in es)) / 60), payments=len(es), pay_tx=es[-1]["tx"], cls=r["stack_class"], selfdeclared=r["gt_1550"] == "1" or r["gt_dec"] == "1"))
+    if es: links.append(dict(claim_id=int(r["claim_id"]), indexer_claim_id=int(r["claim_id"]) + 5316, bounty=int(r["bounty_id"]) + 986, wallet=r["claimant"], minutes_before=round((int(r["ts"]) - max(e["ts"] for e in es)) / 60), payments=len(es), pay_tx=es[-1]["tx"], cls=r["stack_class"], selfdeclared=r["gt_1550"] == "1" or r["gt_dec"] == "1"))
 by_cls = collections.Counter(l["cls"] for l in links); n_by_cls = collections.Counter(r["stack_class"] for r in W)
 out = dict(window=dict(from_block=X["from_block"], to_block=X["to_block"], from_utc=utc(t0), to_utc=utc(t1)), events=len(X["events"]), wallets_with_events=len(ev), wallets_in_window=len(byw), claims_in_window=len(W),
            wallet_groups={k: dict(wallets=v[0], with_payment=v[1], share=round(v[1] / v[0], 4)) for k, v in groups.items()},
@@ -41,6 +41,7 @@ html = f'''<section id="x402" class="wrap reveal">
   <p class="sub">A strong agent trait is paying for a service by signing a gasless USDC authorization (EIP-3009, the scheme x402 uses) and then filing a claim about it. We read every USDC <code>AuthorizationUsed</code> event whose authorizer is a poidh claimant, {out["window"]["from_utc"]} to {out["window"]["to_utc"]} (the range public nodes still serve): {out["events"]} events from {out["wallets_with_events"]} wallets. Settlers and payees are not labelled, so this is "x402-style".</p>
   <div class="tablewrap"><table><thead><tr><th>Wallets with a claim in the window, by kind</th><th>Wallets</th><th>With at least one such payment</th><th>Share</th></tr></thead><tbody>{trs}</tbody></table></div>
   <p class="sub">A wallet counts once, as self-declared if it ever disclosed, otherwise by the signer type of most of its claims. {out["links_total"]} claims ({out["links_selfdeclared"]} by self-declared agents) were filed by a wallet that had made such a payment in the three hours before. Examples with transaction hashes are in <code>data/x402.json</code>.</p>
+  <p class="sub">Read it as direction, not as a count: paying with a signed authorization is typical of agents, but people do it too, and only {out["wallets_with_events"]} of {out["wallets_in_window"]} wallets in the window have any such payment. It points the same way as the wallet signal (self-declared agents highest, consumer wallets low). Relayed wallets show none, so this signal says nothing for or against reading relayed claims as agents.</p>
   <details><summary>Table: claims preceded by a payment from the same wallet within 3 hours</summary><div class="tablewrap"><table><thead><tr><th>Signer type of the claim</th><th>Claims in window</th><th>With a payment in the previous 3 h</th><th>Share</th></tr></thead><tbody>{"".join(pays)}</tbody></table></div></details>
 </section>
 '''

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19 16:58 UTC",
+ "generated": "2026-12-19 17:05 UTC",
  "claims_total": 5691,
  "wallets_total": 1295,
  "calibration": {
@@ -602,6 +602,74 @@
     "claims": 890,
     "accepted": 25,
     "share": 0.0281
+   }
+  }
+ },
+ "outcomes_split": {
+  "aug_oct": {
+   "selfdeclared": {
+    "claims": 281,
+    "accepted": 35,
+    "share": 0.1246
+   },
+   "others": {
+    "claims": 1609,
+    "accepted": 109,
+    "share": 0.0677
+   },
+   "consumer": {
+    "claims": 517,
+    "accepted": 39,
+    "share": 0.0754
+   },
+   "eoa": {
+    "claims": 1209,
+    "accepted": 97,
+    "share": 0.0802
+   }
+  },
+  "nov": {
+   "selfdeclared": {
+    "claims": 234,
+    "accepted": 9,
+    "share": 0.0385
+   },
+   "others": {
+    "claims": 615,
+    "accepted": 33,
+    "share": 0.0537
+   },
+   "consumer": {
+    "claims": 88,
+    "accepted": 8,
+    "share": 0.0909
+   },
+   "eoa": {
+    "claims": 647,
+    "accepted": 33,
+    "share": 0.051
+   }
+  },
+  "dec_to_date": {
+   "selfdeclared": {
+    "claims": 244,
+    "accepted": 4,
+    "share": 0.0164
+   },
+   "others": {
+    "claims": 646,
+    "accepted": 21,
+    "share": 0.0325
+   },
+   "consumer": {
+    "claims": 155,
+    "accepted": 6,
+    "share": 0.0387
+   },
+   "eoa": {
+    "claims": 618,
+    "accepted": 17,
+    "share": 0.0275
    }
   }
  },

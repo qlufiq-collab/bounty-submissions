@@ -103,6 +103,12 @@ for label, lo_m, hi_m in (("aug_nov", "2026-08", "2026-11"), ("dec_to_date", "20
     outcomes[label] = dict(consumer=acc([r for r in S if r["cons"]]), eoa=acc([r for r in S if r["stack_class"] == "eoa"]), relayed=acc([r for r in S if r["stack_class"] == "relayed"]),
                            other7702=acc([r for r in S if r["stack_class"] == "7702-other"]), selfdeclared=acc([r for r in S if r["gt"]]), everyone=acc(S))
 
+# self-declared vs everyone else by period: the Aug-Nov pool hides a fall (young claims are still unresolved, so this is a floor that grows with age)
+outcomes_split = {}
+for label, lo_m, hi_m in (("aug_oct", "2026-08", "2026-10"), ("nov", "2026-11", "2026-11"), ("dec_to_date", "2026-12", "2026-12")):
+    S2 = [r for r in rows if lo_m <= r["month"] <= hi_m]
+    outcomes_split[label] = dict(selfdeclared=acc([r for r in S2 if r["gt"]]), others=acc([r for r in S2 if not r["gt"]]), consumer=acc([r for r in S2 if r["cons"]]), eoa=acc([r for r in S2 if r["stack_class"] == "eoa"]))
+
 # --- speed: seconds from bounty creation to claim, median by class (Nov 16 - Dec 19)
 def med(sel):
     v = [int(r["secs_after_bounty"]) for r in sel if r["secs_after_bounty"] != "" and int(r["secs_after_bounty"]) >= 0]
@@ -224,7 +230,7 @@ head = dict(nov_1_15=window("2026-11-01", "2026-11-15"), nov_16_30=window("2026-
 labels = collections.Counter(r["stack_label"] for r in rows if r["month"] >= "2026-12")
 summary = dict(generated=datetime.datetime.now(datetime.UTC).strftime("%Y-%m-%d %H:%M UTC"), claims_total=len(rows), wallets_total=len({r["claimant"] for r in rows}),
                calibration=dict(a_agent=round(a, 4), n_agent=len(A), h_human=round(h, 4), n_human=len(H), frozen_through="2026-11-15", **wallet_cal),
-               headline=head, monthly=monthly, validation_burst=val_burst, hour_of_day=hod, outcomes=outcomes, speed=speed, posters=posts,
+               headline=head, monthly=monthly, validation_burst=val_burst, hour_of_day=hod, outcomes=outcomes, outcomes_split=outcomes_split, speed=speed, posters=posts,
                december_labels=labels.most_common(12), definition_sensitivity=defsens, relay_note=relay_note, churn=churn, money=money, kw_by_class=kw_by_class, pools=pools, keyword_windows=kw, weekly=weekly, december_concentration=dec_conc, out_of_sample=oos, sensitivity=sensitivity, human_cohort_stability=stab, newer_wallets=newer, selfdeclared_wallets=len({r["claimant"] for r in rows if r["gt"]}), classes=CLASSES)
 json.dump(summary, open(OUT, "w"), indent=1)
 print("a", round(a, 4), len(A), "h", round(h, 4), len(H), "| wallet-level", wallet_cal)

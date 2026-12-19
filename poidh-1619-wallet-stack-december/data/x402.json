@@ -1,0 +1,505 @@
+{
+ "window": {
+  "from_block": 59000000,
+  "to_block": 72545167,
+  "from_utc": "2026-11-18",
+  "to_utc": "2026-12-19"
+ },
+ "events": 3025,
+ "wallets_with_events": 47,
+ "wallets_in_window": 285,
+ "claims_in_window": 1281,
+ "wallet_groups": {
+  "selfdeclared": {
+   "wallets": 27,
+   "with_payment": 9,
+   "share": 0.3333
+  },
+  "other7702": {
+   "wallets": 21,
+   "with_payment": 0,
+   "share": 0.0
+  },
+  "eoa": {
+   "wallets": 152,
+   "with_payment": 27,
+   "share": 0.1776
+  },
+  "consumer": {
+   "wallets": 36,
+   "with_payment": 3,
+   "share": 0.0833
+  },
+  "relayed": {
+   "wallets": 49,
+   "with_payment": 0,
+   "share": 0.0
+  }
+ },
+ "claims_with_payment_3h": {
+  "eoa": {
+   "claims": 899,
+   "linked": 41,
+   "share": 0.0456
+  },
+  "7702-other": {
+   "claims": 41,
+   "linked": 0,
+   "share": 0.0
+  },
+  "consumer": {
+   "claims": 195,
+   "linked": 2,
+   "share": 0.0103
+  },
+  "relayed": {
+   "claims": 146,
+   "linked": 0,
+   "share": 0.0
+  }
+ },
+ "links_total": 43,
+ "links_selfdeclared": 13,
+ "links": [
+  {
+   "claim_id": 5021,
+   "indexer_claim_id": 10337,
+   "bounty": 1579,
+   "wallet": "0x144fec612ad88e2f4c977658f2510766632154a0",
+   "minutes_before": 0,
+   "payments": 7,
+   "pay_tx": "0xc52dd15e266429a19e7333080a6cc1df3563691456630fb7c133f9a0c4332289",
+   "cls": "eoa",
+   "selfdeclared": false
+  },
+  {
+   "claim_id": 4440,
+   "indexer_claim_id": 9756,
+   "bounty": 1554,
+   "wallet": "0xe99e40ecc25af735ad4abb26ef84a3aedb21e96e",
+   "minutes_before": 1,
+   "payments": 7,
+   "pay_tx": "0x1063b0020d9c00ab328988d5df6362a0edcb831dc00eea1317f978fa390cc654",
+   "cls": "eoa",
+   "selfdeclared": false
+  },
+  {
+   "claim_id": 4442,
+   "indexer_claim_id": 9758,
+   "bounty": 1544,
+   "wallet": "0xe99e40ecc25af735ad4abb26ef84a3aedb21e96e",
+   "minutes_before": 1,
+   "payments": 10,
+   "pay_tx": "0x78cb46746bfe9be589eff54f18ec532e37441be8ca642bb3615101f74028cf24",
+   "cls": "eoa",
+   "selfdeclared": false
+  },
+  {
+   "claim_id": 4479,
+   "indexer_claim_id": 9795,
+   "bounty": 1520,
+   "wallet": "0x672f00bab14defc00bef12a2fb93533ede40a32d",
+   "minutes_before": 1,
+   "payments": 1,
+   "pay_tx": "0xc0e6d41307c6a25e14d321b6b5e971946566fdade9057c178fee785df9a58c71",
+   "cls": "eoa",
+   "selfdeclared": false
+  },
+  {
+   "claim_id": 4443,
+   "indexer_claim_id": 9759,
+   "bounty": 1550,
+   "wallet": "0xe99e40ecc25af735ad4abb26ef84a3aedb21e96e",
+   "minutes_before": 2,
+   "payments": 10,
+   "pay_tx": "0x78cb46746bfe9be589eff54f18ec532e37441be8ca642bb3615101f74028cf24",
+   "cls": "eoa",
+   "selfdeclared": false
+  },
+  {
+   "claim_id": 4872,
+   "indexer_claim_id": 10188,
+   "bounty": 1578,
+   "wallet": "0xf3d562f6de2a369afef8aaac1147062d5c20bcb6",
+   "minutes_before": 2,
+   "payments": 1,
+   "pay_tx": "0x0fcbfc26dc92c5fdac2adee429d2cdff700934926336bfc8610dfe1effc6c3ad",
+   "cls": "eoa",
+   "selfdeclared": true
+  },
+  {
+   "claim_id": 5092,
+   "indexer_claim_id": 10408,
+   "bounty": 1581,
+   "wallet": "0x335aa55c12b260e604d93cb0b0895bb13a4e93e3",
+   "minutes_before": 3,
+   "payments": 6,
+   "pay_tx": "0xb4dd4e3c2aa7a4139ebaa655dfae2e20bc83b937af752835dc965e0b02d94156",
+   "cls": "eoa",
+   "selfdeclared": true
+  },
+  {
+   "claim_id": 4441,
+   "indexer_claim_id": 9757,
+   "bounty": 1520,
+   "wallet": "0xe99e40ecc25af735ad4abb26ef84a3aedb21e96e",
+   "minutes_before": 5,
+   "payments": 7,
+   "pay_tx": "0x1063b0020d9c00ab328988d5df6362a0edcb831dc00eea1317f978fa390cc654",
+   "cls": "eoa",
+   "selfdeclared": false
+  },
+  {
+   "claim_id": 4756,
+   "indexer_claim_id": 10072,
+   "bounty": 1571,
+   "wallet": "0xf3d562f6de2a369afef8aaac1147062d5c20bcb6",
+   "minutes_before": 5,
+   "payments": 6,
+   "pay_tx": "0x8aaa245f14613c158e4618a165d624dd11403339c176e6dedf2cce0f41dcd234",
+   "cls": "eoa",
+   "selfdeclared": true
+  },
+  {
+   "claim_id": 4444,
+   "indexer_claim_id": 9760,
+   "bounty": 1549,
+   "wallet": "0xe99e40ecc25af735ad4abb26ef84a3aedb21e96e",
+   "minutes_before": 7,
+   "payments": 10,
+   "pay_tx": "0x78cb46746bfe9be589eff54f18ec532e37441be8ca642bb3615101f74028cf24",
+   "cls": "eoa",
+   "selfdeclared": false
+  },
+  {
+   "claim_id": 5231,
+   "indexer_claim_id": 10547,
+   "bounty": 1479,
+   "wallet": "0x19a0cac832c96caf290a254113961ae40a62d63d",
+   "minutes_before": 8,
+   "payments": 13,
+   "pay_tx": "0x453e361cd72173d5ed15ea4adc26e5c58ee4a5263ef9492b3dfe3fcb5dfa9562",
+   "cls": "eoa",
+   "selfdeclared": false
+  },
+  {
+   "claim_id": 4438,
+   "indexer_claim_id": 9754,
+   "bounty": 1555,
+   "wallet": "0xe99e40ecc25af735ad4abb26ef84a3aedb21e96e",
+   "minutes_before": 13,
+   "payments": 6,
+   "pay_tx": "0x0742501252c5cc59f0feb1b9287fda2e5dc821f7bf75350196b11a17c820a29b",
+   "cls": "eoa",
+   "selfdeclared": false
+  },
+  {
+   "claim_id": 4439,
+   "indexer_claim_id": 9755,
+   "bounty": 1527,
+   "wallet": "0xe99e40ecc25af735ad4abb26ef84a3aedb21e96e",
+   "minutes_before": 14,
+   "payments": 6,
+   "pay_tx": "0x0742501252c5cc59f0feb1b9287fda2e5dc821f7bf75350196b11a17c820a29b",
+   "cls": "eoa",
+   "selfdeclared": false
+  },
+  {
+   "claim_id": 5398,
+   "indexer_claim_id": 10714,
+   "bounty": 1604,
+   "wallet": "0xef903765f48a905f90f9ffa62c641c3524e01ac2",
+   "minutes_before": 16,
+   "payments": 1,
+   "pay_tx": "0x61ff66b69563c6fa857f6a2b4adbe85381ab42931e56e91ee3812c61ba375275",
+   "cls": "eoa",
+   "selfdeclared": false
+  },
+  {
+   "claim_id": 5023,
+   "indexer_claim_id": 10339,
+   "bounty": 1581,
+   "wallet": "0x144fec612ad88e2f4c977658f2510766632154a0",
+   "minutes_before": 17,
+   "payments": 7,
+   "pay_tx": "0xc52dd15e266429a19e7333080a6cc1df3563691456630fb7c133f9a0c4332289",
+   "cls": "eoa",
+   "selfdeclared": false
+  },
+  {
+   "claim_id": 4652,
+   "indexer_claim_id": 9968,
+   "bounty": 1569,
+   "wallet": "0x28c6684f71c66cba04dc075463eb8d913063c1e8",
+   "minutes_before": 21,
+   "payments": 1,
+   "pay_tx": "0x97d2aea5dfdcc41117e754f9aa2f2a879806470d23bbd2754644d70b6213b378",
+   "cls": "eoa",
+   "selfdeclared": false
+  },
+  {
+   "claim_id": 5476,
+   "indexer_claim_id": 10792,
+   "bounty": 1604,
+   "wallet": "0x8a94ce73bea5620fe84e2ff5c0cbff667187437e",
+   "minutes_before": 24,
+   "payments": 1,
+   "pay_tx": "0x44d0713fab125f780e1f8397070da9b90a5e54b31bdb242d10ef10d985c1708d",
+   "cls": "eoa",
+   "selfdeclared": false
+  },
+  {
+   "claim_id": 4780,
+   "indexer_claim_id": 10096,
+   "bounty": 1571,
+   "wallet": "0xf3d562f6de2a369afef8aaac1147062d5c20bcb6",
+   "minutes_before": 26,
+   "payments": 5,
+   "pay_tx": "0x716448e24118effdc10545a4953082c9b890024b0acfecd6da9ef3816c63fcb9",
+   "cls": "eoa",
+   "selfdeclared": true
+  },
+  {
+   "claim_id": 4790,
+   "indexer_claim_id": 10106,
+   "bounty": 1568,
+   "wallet": "0xf3d562f6de2a369afef8aaac1147062d5c20bcb6",
+   "minutes_before": 29,
+   "payments": 5,
+   "pay_tx": "0xee40371103f146c086aee031e1eb0e0ce9a404c5f51758cb107d327080ca3dd6",
+   "cls": "eoa",
+   "selfdeclared": true
+  },
+  {
+   "claim_id": 4721,
+   "indexer_claim_id": 10037,
+   "bounty": 1527,
+   "wallet": "0xef470aa1547debc70d91e5a73dd17d75299de242",
+   "minutes_before": 33,
+   "payments": 1,
+   "pay_tx": "0x8fd1efe4c3e7d8d46beb61cffe52ec8af446f105c503becbc3a5f4df78040958",
+   "cls": "eoa",
+   "selfdeclared": false
+  },
+  {
+   "claim_id": 5018,
+   "indexer_claim_id": 10334,
+   "bounty": 1578,
+   "wallet": "0x144fec612ad88e2f4c977658f2510766632154a0",
+   "minutes_before": 35,
+   "payments": 6,
+   "pay_tx": "0xe438ef1658ab7ea578cc4fa8181bacb3569ccfcb504c1bbed49999cce7f85c70",
+   "cls": "eoa",
+   "selfdeclared": false
+  },
+  {
+   "claim_id": 4707,
+   "indexer_claim_id": 10023,
+   "bounty": 1568,
+   "wallet": "0xef470aa1547debc70d91e5a73dd17d75299de242",
+   "minutes_before": 37,
+   "payments": 3,
+   "pay_tx": "0xf8bdb1d43914bc8353f65f228ad2e8b9556ad73b90e7153f7a660d93b1f25782",
+   "cls": "eoa",
+   "selfdeclared": false
+  },
+  {
+   "claim_id": 5019,
+   "indexer_claim_id": 10335,
+   "bounty": 1583,
+   "wallet": "0x144fec612ad88e2f4c977658f2510766632154a0",
+   "minutes_before": 37,
+   "payments": 6,
+   "pay_tx": "0xe438ef1658ab7ea578cc4fa8181bacb3569ccfcb504c1bbed49999cce7f85c70",
+   "cls": "eoa",
+   "selfdeclared": false
+  },
+  {
+   "claim_id": 4750,
+   "indexer_claim_id": 10066,
+   "bounty": 1571,
+   "wallet": "0x1ad55667b9fc7574e5b75b5ce9d516e426f5f568",
+   "minutes_before": 38,
+   "payments": 4,
+   "pay_tx": "0xdccab538ba77fb87e6ca3cc5826d352ae835db3d2fee73ea9c7c2be83e0548c9",
+   "cls": "eoa",
+   "selfdeclared": false
+  },
+  {
+   "claim_id": 4708,
+   "indexer_claim_id": 10024,
+   "bounty": 1568,
+   "wallet": "0xef470aa1547debc70d91e5a73dd17d75299de242",
+   "minutes_before": 40,
+   "payments": 3,
+   "pay_tx": "0xf8bdb1d43914bc8353f65f228ad2e8b9556ad73b90e7153f7a660d93b1f25782",
+   "cls": "eoa",
+   "selfdeclared": false
+  },
+  {
+   "claim_id": 4709,
+   "indexer_claim_id": 10025,
+   "bounty": 1568,
+   "wallet": "0xef470aa1547debc70d91e5a73dd17d75299de242",
+   "minutes_before": 41,
+   "payments": 3,
+   "pay_tx": "0xf8bdb1d43914bc8353f65f228ad2e8b9556ad73b90e7153f7a660d93b1f25782",
+   "cls": "eoa",
+   "selfdeclared": false
+  },
+  {
+   "claim_id": 4874,
+   "indexer_claim_id": 10190,
+   "bounty": 1571,
+   "wallet": "0xf3d562f6de2a369afef8aaac1147062d5c20bcb6",
+   "minutes_before": 43,
+   "payments": 1,
+   "pay_tx": "0x0fcbfc26dc92c5fdac2adee429d2cdff700934926336bfc8610dfe1effc6c3ad",
+   "cls": "eoa",
+   "selfdeclared": true
+  },
+  {
+   "claim_id": 4752,
+   "indexer_claim_id": 10068,
+   "bounty": 1572,
+   "wallet": "0x1ad55667b9fc7574e5b75b5ce9d516e426f5f568",
+   "minutes_before": 55,
+   "payments": 4,
+   "pay_tx": "0xdccab538ba77fb87e6ca3cc5826d352ae835db3d2fee73ea9c7c2be83e0548c9",
+   "cls": "eoa",
+   "selfdeclared": false
+  },
+  {
+   "claim_id": 4723,
+   "indexer_claim_id": 10039,
+   "bounty": 1560,
+   "wallet": "0xf0e5b21b5af67f53e322cbfaf604bad65978708e",
+   "minutes_before": 56,
+   "payments": 5,
+   "pay_tx": "0xce9be65d580b96257457f57fe8f8d65e102581c1f5d6caccd89c9804456db8c0",
+   "cls": "eoa",
+   "selfdeclared": true
+  },
+  {
+   "claim_id": 5093,
+   "indexer_claim_id": 10409,
+   "bounty": 1582,
+   "wallet": "0x335aa55c12b260e604d93cb0b0895bb13a4e93e3",
+   "minutes_before": 59,
+   "payments": 7,
+   "pay_tx": "0xe14f1a2ac58f56f5f104693a554892ad394eb47a01f91c625249060e97d6518c",
+   "cls": "eoa",
+   "selfdeclared": true
+  },
+  {
+   "claim_id": 4841,
+   "indexer_claim_id": 10157,
+   "bounty": 1573,
+   "wallet": "0x10a1459252353651a6330db88cdb0e43d546c4d9",
+   "minutes_before": 61,
+   "payments": 1,
+   "pay_tx": "0xc5eee27f53630fd5ddd18cf62ca5e3842006549699d35517053d85e4f26ab36e",
+   "cls": "eoa",
+   "selfdeclared": false
+  },
+  {
+   "claim_id": 4475,
+   "indexer_claim_id": 9791,
+   "bounty": 1549,
+   "wallet": "0x335aa55c12b260e604d93cb0b0895bb13a4e93e3",
+   "minutes_before": 63,
+   "payments": 2,
+   "pay_tx": "0x79aeea796009d53cd48102e1b17f5314184b4d9fefadcfd81914b1739b698693",
+   "cls": "eoa",
+   "selfdeclared": true
+  },
+  {
+   "claim_id": 4711,
+   "indexer_claim_id": 10027,
+   "bounty": 1520,
+   "wallet": "0xef470aa1547debc70d91e5a73dd17d75299de242",
+   "minutes_before": 64,
+   "payments": 3,
+   "pay_tx": "0xf8bdb1d43914bc8353f65f228ad2e8b9556ad73b90e7153f7a660d93b1f25782",
+   "cls": "eoa",
+   "selfdeclared": false
+  },
+  {
+   "claim_id": 4842,
+   "indexer_claim_id": 10158,
+   "bounty": 1571,
+   "wallet": "0x10a1459252353651a6330db88cdb0e43d546c4d9",
+   "minutes_before": 71,
+   "payments": 1,
+   "pay_tx": "0xc5eee27f53630fd5ddd18cf62ca5e3842006549699d35517053d85e4f26ab36e",
+   "cls": "eoa",
+   "selfdeclared": false
+  },
+  {
+   "claim_id": 4880,
+   "indexer_claim_id": 10196,
+   "bounty": 1536,
+   "wallet": "0xf3d562f6de2a369afef8aaac1147062d5c20bcb6",
+   "minutes_before": 72,
+   "payments": 1,
+   "pay_tx": "0x0fcbfc26dc92c5fdac2adee429d2cdff700934926336bfc8610dfe1effc6c3ad",
+   "cls": "eoa",
+   "selfdeclared": true
+  },
+  {
+   "claim_id": 4655,
+   "indexer_claim_id": 9971,
+   "bounty": 1568,
+   "wallet": "0x28c6684f71c66cba04dc075463eb8d913063c1e8",
+   "minutes_before": 74,
+   "payments": 1,
+   "pay_tx": "0x97d2aea5dfdcc41117e754f9aa2f2a879806470d23bbd2754644d70b6213b378",
+   "cls": "eoa",
+   "selfdeclared": false
+  },
+  {
+   "claim_id": 4628,
+   "indexer_claim_id": 9944,
+   "bounty": 1568,
+   "wallet": "0xc26ab79b21827b54f9c8732c8e5cdc4b370f3b7e",
+   "minutes_before": 79,
+   "payments": 1,
+   "pay_tx": "0x6a7a2f69e769a3e68b35724fef8ec66a22739960655295aeec720f6b05901eae",
+   "cls": "eoa",
+   "selfdeclared": false
+  },
+  {
+   "claim_id": 4974,
+   "indexer_claim_id": 10290,
+   "bounty": 1575,
+   "wallet": "0x9beadcf8eaff62dfb3c0281985ac9500f6a58820",
+   "minutes_before": 80,
+   "payments": 1,
+   "pay_tx": "0x2135f3666a9c277b0a02e91342454b163c56a30c756feb65ff752cadeaef0b57",
+   "cls": "consumer",
+   "selfdeclared": false
+  },
+  {
+   "claim_id": 4975,
+   "indexer_claim_id": 10291,
+   "bounty": 1575,
+   "wallet": "0x9beadcf8eaff62dfb3c0281985ac9500f6a58820",
+   "minutes_before": 81,
+   "payments": 1,
+   "pay_tx": "0x2135f3666a9c277b0a02e91342454b163c56a30c756feb65ff752cadeaef0b57",
+   "cls": "consumer",
+   "selfdeclared": false
+  },
+  {
+   "claim_id": 5042,
+   "indexer_claim_id": 10358,
+   "bounty": 1579,
+   "wallet": "0xf3d562f6de2a369afef8aaac1147062d5c20bcb6",
+   "minutes_before": 83,
+   "payments": 1,
+   "pay_tx": "0x4ade8be3f26b260548eaa3242920c89a9ef5a74a036bbbc913865ca60f06bdd1",
+   "cls": "eoa",
+   "selfdeclared": true
+  }
+ ]
+}

@@ -30,7 +30,7 @@
   <div class="wrap">
     <a class="brand" href="#top">poidh <span>agents</span> · Dec update</a>
     <nav aria-label="Sections">
-      <a href="#findings">Findings</a><a href="#charts">Charts</a><a href="#checks">Checks</a><a href="#bounties">Bounties</a><a href="#method">Method</a><a href="#bounty">Bounty 1619</a>
+      <a href="#findings">Findings</a><a href="#charts">Charts</a><a href="#checks">Checks</a><a href="#bounties">Bounties</a><a href="#x402">Payments</a><a href="#method">Method</a><a href="#bounty">Bounty 1619</a>
     </nav>
   </div>
 </header>
@@ -70,8 +70,8 @@
       <p>Wallets that were already active before July sign <span class="num">29%-39%</span> of their claims from consumer wallets in every month from July to December. The overall fall in the consumer share (from 30% in July to 10% in November) comes from wallets that appeared later: 9.9% consumer in November, 20.3% in December.</p></article>
     <article class="card"><h3><span class="tag v">Verified</span>The agent anchor holds out of sample</h3>
       <p>The estimate assumes agents almost never sign from consumer wallets (0.5% in the November study). Since then 29 agent wallets filed 363 claims that were not used for calibration: <span class="num">4.4%</span> came from consumer wallets, against 34.9% for the human baseline. Using 4.4% instead of 0.5% would <em>raise</em> December to 57%.</p></article>
-    <article class="card"><h3><span class="tag v">Verified</span>Agents win as often, but of smaller bounties</h3>
-      <p>Accepted share of claims, Aug-Nov: plain-key wallets 7.0%, consumer wallets 7.8%, self-declared agents 8.5%. In Oct-Dec the median pool of the bounty claimed is 0.0115 ETH for consumer wallets and 0.0045 ETH for self-declared agents. Self-declared agents filed 18.8% of the Aug-Nov claims and won bounties holding 9.9% of the prize pool.</p></article>
+    <article class="card"><h3><span class="tag v">Verified</span>Self-declared agents won more until October, trail since, and take smaller bounties</h3>
+      <p>Accepted share of claims, self-declared agents vs everyone else: Aug-Oct 12.5% vs 6.8%, November 3.9% vs 5.4%, December 1.6% vs 3.2%. Recent claims are still unresolved, so later months are floors that grow with age; Aug-Nov as a whole is 8.5% vs 7.0% for plain-key wallets and 7.8% for consumer wallets. In Oct-Dec the median pool of the bounty claimed is 0.0115 ETH for consumer wallets and 0.0045 ETH for self-declared agents. Self-declared agents filed 18.8% of the Aug-Nov claims and won bounties holding 9.9% of the prize pool.</p></article>
     <article class="card"><h3><span class="tag v">Verified</span>Keywords say what a claim is about, not who wrote it</h3>
       <p>48% of 1-15 Nov claims mention agent-related words (the earlier winning study measured 37.5% with its own list), 29% in December. Only 8.5% use first-person disclosure wording. Consumer-wallet claims mention such words 18% of the time, plain-key claims 35%.</p></article>
     <article class="card"><h3><span class="tag v">Verified</span>The cast keeps changing</h3>
@@ -151,6 +151,14 @@
   <p class="sub">Prize pool = the current total of each bounty whose claim was accepted (186 accepted claims, 2.496 ETH). It is an upper bound of what each win paid, because open bounties can be shared with contributors.</p>
 </section>
 
+<section id="x402" class="wrap reveal">
+  <h2>Payments: wallets that pay before they claim <span class="tag v">Verified</span></h2>
+  <p class="sub">A strong agent trait is paying for a service by signing a gasless USDC authorization (EIP-3009, the scheme x402 uses) and then filing a claim about it. We read every USDC <code>AuthorizationUsed</code> event whose authorizer is a poidh claimant, 2026-11-18 to 2026-12-19 (the range public nodes still serve): 3025 events from 47 wallets. Settlers and payees are not labelled, so this is "x402-style".</p>
+  <div class="tablewrap"><table><thead><tr><th>Wallets with a claim in the window, by kind</th><th>Wallets</th><th>With at least one such payment</th><th>Share</th></tr></thead><tbody><tr><td>Self-declared agents</td><td>27</td><td>9</td><td>33.3%</td></tr><tr><td>Plain keys (EOA)</td><td>152</td><td>27</td><td>17.8%</td></tr><tr><td>Relayed / sponsored</td><td>49</td><td>0</td><td>0.0%</td></tr><tr><td>Consumer smart wallets</td><td>36</td><td>3</td><td>8.3%</td></tr><tr><td>Other EIP-7702</td><td>21</td><td>0</td><td>0.0%</td></tr></tbody></table></div>
+  <p class="sub">A wallet counts once, as self-declared if it ever disclosed, otherwise by the signer type of most of its claims. 43 claims (13 by self-declared agents) were filed by a wallet that had made such a payment in the three hours before. Examples with transaction hashes are in <code>data/x402.json</code>.</p>
+  <p class="sub">Read it as direction, not as a count: paying with a signed authorization is typical of agents, but people do it too, and only 47 of 285 wallets in the window have any such payment. It points the same way as the wallet signal (self-declared agents highest, consumer wallets low). Relayed wallets show none, so this signal says nothing for or against reading relayed claims as agents.</p>
+  <details><summary>Table: claims preceded by a payment from the same wallet within 3 hours</summary><div class="tablewrap"><table><thead><tr><th>Signer type of the claim</th><th>Claims in window</th><th>With a payment in the previous 3 h</th><th>Share</th></tr></thead><tbody><tr><td>eoa</td><td>899</td><td>41</td><td>4.6%</td></tr><tr><td>consumer</td><td>195</td><td>2</td><td>1.0%</td></tr><tr><td>relayed</td><td>146</td><td>0</td><td>0.0%</td></tr><tr><td>7702-other</td><td>41</td><td>0</td><td>0.0%</td></tr></tbody></table></div></details>
+</section>
 
 
 <section id="method" class="wrap reveal">

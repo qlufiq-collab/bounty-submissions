@@ -51,6 +51,9 @@ T = dict(
     DEFSENS="; ".join(f"{k}: Nov {pc(v['nov'])}, Dec {pc(v['dec'])}" for k, v in S["definition_sensitivity"].items()), DEFSENS_REL_DEC=pc(S["definition_sensitivity"]["consumer + relayed"]["dec"]),
     REL_A=pc(S["relay_note"]["relayed_share_declared_agents"], 1), REL_H=pc(S["relay_note"]["relayed_share_human_cohort"], 1),
     DEF_MIN=pc(min(v["dec"] for v in S["definition_sensitivity"].values())), DEF_MAX=pc(max(v["dec"] for v in S["definition_sensitivity"].values())),
+    OS_SD_AO=pc(S["outcomes_split"]["aug_oct"]["selfdeclared"]["share"], 1), OS_OT_AO=pc(S["outcomes_split"]["aug_oct"]["others"]["share"], 1),
+    OS_SD_NOV=pc(S["outcomes_split"]["nov"]["selfdeclared"]["share"], 1), OS_OT_NOV=pc(S["outcomes_split"]["nov"]["others"]["share"], 1),
+    OS_SD_DEC=pc(S["outcomes_split"]["dec_to_date"]["selfdeclared"]["share"], 1), OS_OT_DEC=pc(S["outcomes_split"]["dec_to_date"]["others"]["share"], 1),
     NAV_X402="", SECTION_X402="")
 
 MN = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
