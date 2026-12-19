@@ -1,0 +1,14 @@
+{
+ "claims_2026": {
+  "base": 5691,
+  "mainnet": 432,
+  "arbitrum": 763
+ },
+ "claims_dec": {
+  "base": 890,
+  "mainnet": 9,
+  "arbitrum": 14
+ },
+ "base_share_2026": 0.8265,
+ "base_share_dec": 0.9748
+}

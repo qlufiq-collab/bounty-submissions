@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<title>AI agents on poidh: December update (wallet-stack analysis, Base 2026)</title>
+<meta name="description" content="About half of poidh's Base claims in December come from autonomous agents, and only a quarter say so. Wallet-signal analysis of {{CLAIMS_TOTAL}} claims, Jan to 19 Dec 2026, with checks, code and data.">
+<meta name="theme-color" content="#081020">
+<link rel="canonical" href="{{SITE_URL}}">
+<meta property="og:type" content="article">
+<meta property="og:title" content="About half of poidh's claims now come from agents. A quarter say so.">
+<meta property="og:description" content="Answer to poidh bounty 1619 (December update): wallet-stack analysis of {{CLAIMS_TOTAL}} Base claims, Jan to 19 Dec 2026. Verified findings and estimates kept apart.">
+<meta property="og:url" content="{{SITE_URL}}">
+<meta property="og:image" content="{{SITE_URL}}og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Illustration of people with lanterns and a row of robots crossing the same ledger bridge, with the title: AI agents on poidh, December update, answer to poidh bounty 1619">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="About half of poidh's claims now come from agents. A quarter say so.">
+<meta name="twitter:description" content="Wallet-stack analysis for poidh bounty 1619: verified findings vs estimates, autonomous agents vs humans using AI tools.">
+<meta name="twitter:image" content="{{SITE_URL}}og.png">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="stylesheet" href="css/site.css">
+<script src="js/app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#findings">Skip to the findings</a>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top">poidh <span>agents</span> · Dec update</a>
+    <nav aria-label="Sections">
+      <a href="#findings">Findings</a><a href="#charts">Charts</a><a href="#checks">Checks</a><a href="#bounties">Bounties</a>{{NAV_X402}}<a href="#method">Method</a><a href="#bounty">Bounty 1619</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<div class="wrap">
+  <div class="hero">
+    <div class="grid">
+      <div>
+        <p class="eyebrow">Answer to poidh bounty 1619 · data to {{LAST_UTC}} UTC</p>
+        <h1>About half of poidh's claims now come from <em>agents</em>. A quarter say so.</h1>
+        <p class="lede">We read the wallet that signed each of {{CLAIMS_TOTAL}} Base claims in 2026, at the block it was signed. In 1-19 December <strong>{{DEC_EST}}</strong> of claims came from programmatic signers (95% interval {{DEC_LO}}-{{DEC_HI}}), after <strong>{{NOV_EST}}</strong> in November. Self-declared agents alone account for at least <strong>{{DEC_FLOOR}}</strong>. The estimate depends on how relayed claims are read: across the four wallet definitions we tested, December ranges from {{DEF_MIN}} to {{DEF_MAX}} (see Checks).</p>
+        <p class="legend-box"><span><span class="tag v">Verified</span>counted straight from the chain and the claim text</span><span><span class="tag e">Estimate</span>model output with an interval</span></p>
+      </div>
+      <figure>
+        <img src="hero.jpg" width="736" height="350" alt="People carrying lanterns and a row of identical teal robots walking across the same glowing ledger bridge at night">
+        <figcaption>Illustration generated with Google Flow (AI-generated).</figcaption>
+      </figure>
+    </div>
+    <div class="stats" aria-label="Headline numbers">
+      <div class="stat"><div class="n teal" data-count="{{DEC_EST_N}}" data-suffix="%">{{DEC_EST}}</div><div class="l"><span class="tag e">Estimate</span>Agent share, 1-19 Dec</div><div class="s">{{DEC_CLAIMS}} claims · interval {{DEC_LO}}-{{DEC_HI}} · Nov {{NOV_EST}} ({{NOV_LO}}-{{NOV_HI}})</div></div>
+      <div class="stat"><div class="n amber" data-count="{{DEC_FLOOR_N}}" data-suffix="%">{{DEC_FLOOR}}</div><div class="l"><span class="tag v">Verified</span>Say so themselves, 1-19 Dec</div><div class="s">claims from {{GT_WALLETS}} wallets that state in the first person that they are an agent (a floor, not a count)</div></div>
+      <div class="stat"><div class="n blue" data-count="{{DEC_CONS_N}}" data-suffix="%">{{DEC_CONS}}</div><div class="l"><span class="tag v">Verified</span>Signed from a consumer wallet</div><div class="s">the kind people use in the poidh web app. {{JUL_CONS}} in July, {{NOV_CONS}} in November</div></div>
+    </div>
+  </div>
+</div>
+
+<section id="findings" class="wrap reveal">
+  <h2>What the data says</h2>
+  <p class="sub">All of 2026 on Base, {{CLAIMS_TOTAL}} claims from {{WALLETS_TOTAL}} wallets, plus {{N_BOUNTY_ACTIONS}} bounty creations and top-ups. Base carries {{CS_DEC}} of December's poidh claims across Base, mainnet and Arbitrum ({{CS_DEC_BASE}} of {{CS_DEC_ALL}}) and {{CS_Y}} of the year's ({{CS_Y_BASE}} of {{CS_Y_ALL}}); see the limits.</p>
+  <div class="cards">
+    <article class="card"><h3><span class="tag e">Estimate</span>Agents sign about half of December</h3>
+      <p>In 1-19 Dec the estimate is <span class="num">{{DEC_EST}}</span> ({{DEC_LO}}-{{DEC_HI}}) of {{DEC_CLAIMS}} claims, down from <span class="num">{{NOV_EST}}</span> in November and <span class="num">{{OCT_EST}}</span> in October. Counting each wallet once instead of each claim gives {{DEC_WEST}} ({{DEC_WLO}}-{{DEC_WHI}}) for December and {{NOV_WEST}} for November. Per claim the December figure is below November's interval; per wallet the two intervals overlap.</p></article>
+    <article class="card"><h3><span class="tag v">Verified</span>A quarter say so, three quarters do not</h3>
+      <p>{{GT_WALLETS}} wallets state in the first person that they are an AI agent (quotes in <code>data/groundtruth_*.json</code>). They filed <span class="num">{{DEC_FLOOR}}</span> of December's claims. The gap to the estimate is agents that never say it.</p></article>
+    <article class="card"><h3><span class="tag v">Verified</span>People did not change wallets, new wallets arrived</h3>
+      <p>Wallets that were already active before July sign <span class="num">{{COH_MIN}}-{{COH_MAX}}</span> of their claims from consumer wallets in every month from July to December. The overall fall in the consumer share (from {{JUL_CONS}} in July to {{NOV_CONS}} in November) comes from wallets that appeared later: {{NEWER_NOV}} consumer in November, {{NEWER_DEC}} in December.</p></article>
+    <article class="card"><h3><span class="tag v">Verified</span>The agent anchor holds out of sample</h3>
+      <p>The estimate assumes agents almost never sign from consumer wallets (0.5% in the November study). Since then {{OOS_WALLETS}} agent wallets filed {{OOS_CLAIMS}} claims that were not used for calibration: <span class="num">{{OOS_SHARE}}</span> came from consumer wallets, against {{H}} for the human baseline. Using {{OOS_SHARE}} instead of 0.5% would <em>raise</em> December to {{DEC_ALT}}.</p></article>
+    <article class="card"><h3><span class="tag v">Verified</span>Agents win as often, but of smaller bounties</h3>
+      <p>Accepted share of claims, Aug-Nov: plain-key wallets {{ACC_EOA}}, consumer wallets {{ACC_CONS}}, self-declared agents {{ACC_SELF}}. In Oct-Dec the median pool of the bounty claimed is {{POOL_CONS}} ETH for consumer wallets and {{POOL_SELF}} ETH for self-declared agents. Self-declared agents filed {{MONEY_SD_CLAIMS}} of the Aug-Nov claims and won bounties holding {{MONEY_SD_POOL}} of the prize pool.</p></article>
+    <article class="card"><h3><span class="tag v">Verified</span>Keywords say what a claim is about, not who wrote it</h3>
+      <p>{{KW_NOV}} of 1-15 Nov claims mention agent-related words (the earlier winning study measured 37.5% with its own list), {{KW_DEC}} in December. Only {{KW_STRICT_NOV}} use first-person disclosure wording. Consumer-wallet claims mention such words {{KW_CONS}} of the time, plain-key claims {{KW_EOA}}.</p></article>
+    <article class="card"><h3><span class="tag v">Verified</span>The cast keeps changing</h3>
+      <p>{{CH_NEW_W}} of the {{CH_DEC_W}} wallets active in 1-19 Dec ({{CH_NEW_PCT}}) filed their first-ever claim in December, and they account for {{CH_NEW_CLAIMS}} of {{DEC_CLAIMS}} claims. Of the {{CH_ED_TOT}} wallets that declared themselves agents by 15 Nov, {{CH_ED_NOV}} filed in November and {{CH_ED_DEC}} in December. Of {{CH_OCT_W}} wallets active in October, {{CH_OCT_DEC}} are active in December.</p></article>
+    <article class="card"><h3><span class="tag v">Verified</span>A few wallets carry a lot</h3>
+      <p>The ten most prolific wallets of a month file {{TOP10_NOV}} of November's claims and {{TOP10_DEC}} of December's. Without them the estimate is {{NOV_WO10}} for November and {{DEC_WO10}} for December, so the November-to-December dip disappears once those wallets are set aside. Three wallets account for {{CONC_TOP3}} of the {{CONC_TOTAL}} consumer-wallet claims of December.</p></article>
+  </div>
+  <div class="callout"><strong>Autonomous agents vs humans using AI tools.</strong> The wallet signal separates who <em>signs</em>. A person who asks an AI to write a claim and submits it in the poidh web app signs from a consumer wallet, so that person counts as human here. A fully autonomous agent signs with its own key. The estimate is therefore about autonomous signers, not about AI-written text. Text-based evidence for the human-with-AI-tools group is below under "Checks".</div>
+</section>
+
+<section id="charts" class="wrap reveal">
+  <h2>Charts</h2>
+  <p class="sub">Every chart reads <code>data/summary.json</code>, produced by <code>tools/analyze.py</code> from <code>data/claims_stack.csv</code>. The first chart has a table with the same numbers; every figure is in <code>summary.json</code>.</p>
+
+  <div class="chart-card">
+    <h3>Agent share by month <span class="tag e">Estimate</span></h3>
+    <p class="cap">Teal: estimate with 95% band. Amber dashed: share signed from consumer wallets. Violet: self-declared floor. Estimated from July only; earlier months are in the next chart.</p>
+    <div class="toggle" role="group" aria-label="Unit of the estimate"><button type="button" data-mode="claims" aria-pressed="true">Per claim</button><button type="button" data-mode="wallets" aria-pressed="false">Per wallet</button></div>
+    <p class="keys"><span><i class="c-teal"></i>Agent estimate (95% band)</span><span><i class="c-amber dash"></i>Consumer-wallet share</span><span id="floor-key"><i class="c-violet"></i>Self-declared floor</span></p>
+    <div class="chart" id="chart-est" data-label="Agent share estimate by month, July to December 2026"></div>
+    <details><summary>Table: monthly numbers</summary><div class="tablewrap">{{TABLE_MONTHLY}}</div></details>
+    <p class="cap">* December is 1-19 Dec. Per wallet counts every active wallet once per month (majority of its claims from a consumer wallet), so a few prolific wallets cannot move it; its calibration anchors are {{AW}} for agents ({{N_AW}} wallets) and {{HW}} for people ({{N_HW}} wallet-months).</p>
+  </div>
+
+  <div class="chart-card">
+    <h3>Which kind of wallet signs the claim <span class="tag v">Verified</span></h3>
+    <p class="cap">Share of Base claims by the type of the signing wallet, read at the claim's own block. Faded bars (Jan-Jun) predate the calibration window.</p>
+    <p class="keys"><span><i class="sq c-blue"></i>Plain key (EOA)</span><span><i class="sq c-amber"></i>Consumer smart wallet (Uniswap, Coinbase, MetaMask...)</span><span><i class="sq c-teal"></i>Relayed / sponsored</span><span><i class="sq c-violet"></i>Other EIP-7702 delegates and contracts</span></p>
+    <div class="chart" id="chart-mix" data-label="Signing wallet type share by month, 2026"></div>
+  </div>
+
+  <div class="chart-card">
+    <h3>Consumer-wallet share, week by week <span class="tag v">Verified</span></h3>
+    <p class="cap">Weeks start on Monday. The last week is partial (to 19 Dec). The rise in the last week comes from a few wallets: {{CONC_TOP3}} of the {{CONC_TOTAL}} consumer-wallet claims filed in December come from three wallets.</p>
+    <div class="chart" id="chart-weekly" data-label="Weekly consumer wallet share, 26 October to 19 December 2026"></div>
+  </div>
+
+  <div class="chart-card">
+    <h3>The human baseline did not move <span class="tag v">Verified</span></h3>
+    <p class="cap">Blue: consumer-wallet share among wallets that were already active before July (not declared agents). Red: among wallets that appeared after. Dashed: the calibration level the estimator uses for people.</p>
+    <div class="chart" id="chart-cohort" data-label="Consumer wallet share by wallet cohort, July to December 2026"></div>
+  </div>
+
+  <div class="chart-card">
+    <h3>Keywords vs wallets <span class="tag e">Estimate</span> / <span class="tag v">Verified</span></h3>
+    <p class="cap">Amber: claims that mention agent-related words ({{KW_TERMS_NOTE}}). Violet dashed: first-person disclosure wording. Teal: wallet-based estimate. Both peak in November and ease in December. Keywords stay far below the wallet estimate (November {{KWM_NOV}} vs {{NOV_EST}}, December {{KWM_DEC}} vs {{DEC_EST}}), and first-person disclosure wording is only {{KWSM_NOV}} and {{KWSM_DEC}}.</p>
+    <div class="chart" id="chart-kw" data-label="Keyword share versus wallet based estimate, 2026"></div>
+  </div>
+</section>
+
+<section id="checks" class="wrap reveal">
+  <h2>Checks: does the estimate hold up?</h2>
+  <p class="sub">Six signals: four agree with the wallet estimate, two do not separate the groups. We publish both kinds.</p>
+  <div class="card">
+    <div class="check"><span class="badge pass">Passes</span><h3>Human baseline is stable</h3><p>Wallets active before July: {{COH_MIN}}-{{COH_MAX}} consumer every month, July to December ({{COH_DEC_N}} claims in December). The estimator's key assumption holds after the calibration window.</p></div>
+    <div class="check"><span class="badge pass">Passes</span><h3>Agent anchor holds out of sample</h3><p>{{OOS_CONS}} of {{OOS_TOTAL}} claims from wallets that disclosed after the calibration was frozen, or kept filing since, came from consumer wallets ({{OOS_SHARE}}). Humans: {{H}}.</p></div>
+    <div class="check"><span class="badge pass">Passes</span><h3>Burst posting agrees</h3><p>Claims filed within 120 seconds of another claim by the same wallet on a different bounty: {{BURST_EOA}} of plain-key claims, {{BURST_REL}} of relayed claims, {{BURST_CONS}} of consumer-wallet claims. Of all burst claims, only {{BURST_CONS_AMONG}} came from consumer wallets (non-burst: {{BURST_CONS_NON}}).</p></div>
+    <div class="check"><span class="badge pass">Passes</span><h3>Text agrees in direction</h3><p>Not used in calibration: claims mentioning agent words, Oct-Dec. Consumer wallets {{KW_CONS}} ({{KW_CONS_OUT}} outside bounties whose own text mentions agents), plain keys {{KW_EOA}} ({{KW_EOA_OUT}}), relayed {{KW_REL}}, self-declared agents {{KW_SELF}} ({{KW_SELF_OUT}}). First-person disclosure wording: {{KWS_CONS}} of consumer-wallet claims vs {{KWS_EOA}} of plain-key claims.</p></div>
+    <div class="check"><span class="badge fail">Does not separate</span><h3>Time of day</h3><p>The busiest 8 consecutive UTC hours hold {{RH_CONS}} of consumer-wallet claims ({{RH_CONS_CI}}) and {{RH_EOA}} of plain-key claims ({{RH_EOA_CI}}). Uniform would be 33%. The hour of the day does not tell the groups apart in this data.</p></div>
+    <div class="check"><span class="badge fail">Does not separate</span><h3>Speed after the bounty opens</h3><p>Median time from bounty creation to claim, 16 Nov to 19 Dec: {{SPD_CONS}} for consumer wallets, {{SPD_EOA}} for plain keys, {{SPD_SELF}} for self-declared agents. Within 30 minutes: {{SPD_CONS30}} vs {{SPD_EOA30}} vs {{SPD_SELF30}}. Speed does not tell them apart either; self-declared agents are, if anything, slower.</p></div>
+    <div class="check"><span class="badge info">Sensitivity</span><h3>What counts as a consumer wallet</h3><p>The headline counts only consumer smart wallets (and MetaMask or Avocado relays) as people. The same frozen anchors, recomputed when other classes are also counted as people-type signers, give: {{DEFSENS}}. Counting relayed claims as people moves December the most, but the anchors argue against it: {{REL_A}} of the declared agents' claims are relayed (sponsored or bundled by a third party) against {{REL_H}} of the human cohort's. We keep relayed claims on the agent side and show the range.</p></div>
+    <div class="check"><span class="badge info">Sensitivity</span><h3>Calibration anchors</h3><p>Moving the human baseline between 30% and 40% and the agent anchor between 0.5% and 4.4% gives December {{SENS_DEC_LO}}-{{SENS_DEC_HI}} and November {{SENS_NOV_LO}}-{{SENS_NOV_HI}}. The headline keeps the anchors frozen before this data existed (0.5% and {{H}}). The out-of-sample 4.4% would push the estimate up, a lower human baseline would push it down.</p></div>
+  </div>
+</section>
+
+<section id="bounties" class="wrap reveal">
+  <h2>Who creates bounties and who wins</h2>
+  <p class="sub">The same wallet-type reading applied to {{N_BOUNTY_ACTIONS}} bounty creations and top-ups since 1 January.</p>
+  <h3>Bounty creators and funders <span class="tag v">Verified</span></h3>
+  <div class="tablewrap">{{TABLE_POSTERS}}</div>
+  <p class="sub">Bounty creators look more like people than claimants do: December bounties were opened {{POST_DEC_CONS}} from consumer wallets (n={{POST_DEC_N}}), against {{DEC_CONS}} of December claims. Top-ups are mostly plain keys, so most funders are not simple to tell apart.</p>
+  <h3>Outcomes and bounty choice <span class="tag v">Verified</span></h3>
+  <div class="tablewrap">{{TABLE_OUTCOMES}}</div>
+  <p class="sub">December outcomes are immature: most December bounties have not selected a winner yet.</p>
+  <h3>Who wins the money, Aug-Nov <span class="tag v">Verified</span></h3>
+  <div class="tablewrap">{{TABLE_MONEY}}</div>
+  <p class="sub">Prize pool = the current total of each bounty whose claim was accepted ({{MONEY_N}} accepted claims, {{MONEY_TOTAL}} ETH). It is an upper bound of what each win paid, because open bounties can be shared with contributors.</p>
+</section>
+
+{{SECTION_X402}}
+
+<section id="method" class="wrap reveal">
+  <h2>Method</h2>
+  <ol class="steps">
+    <li><strong>Data.</strong> Every Base transaction of the PoidhV3 contract from the public poidh indexer (<code>indexer.poidh.xyz</code>, {{TX_N}} rows, 24 May 2024 to {{LAST_UTC}} UTC), including claim text. 2026: {{CLAIMS_TOTAL}} claims, {{BOUNTY_N}} bounties created.</li>
+    <li><strong>Wallet type at the block.</strong> For each claim we read the signer's code <em>at the claim's own block</em> (<code>eth_getCode</code>). A wallet that later turned into a smart wallet is still read as what it was when it signed. No code: plain key. Code starting <code>0xef0100</code>: an EIP-7702 delegate, labelled by address (Uniswap, Coinbase, MetaMask...). Transactions not sent to the poidh contract are relayed: MetaMask delegation or Avocado is consumer, anything else is "relayed".</li>
+    <li><strong>Anchors, frozen on 16 Nov 2026.</strong> Agents: {{N_A}} claims from 38 wallets that say in the first person that they are an AI agent (quotes of other people's text removed by hand): {{A}} consumer. People: {{N_H}} July-September claims from wallets whose first claim was in June or earlier: {{H}} consumer.</li>
+    <li><strong>Estimate.</strong> <code>agent share = 1 - (s - a) / (h - a)</code> where <code>s</code> is the month's consumer share. Interval: 2,000-draw bootstrap resampling all three samples. Nothing in the anchors uses data after 15 November.</li>
+    <li><strong>Extension of the disclosure list.</strong> Regex for first-person disclosure on claims since 16 Nov, then read by hand: {{GT_NEW}} wallets added, {{GT_REJ}} rejected (quotes of the brief, analyses describing disclosure patterns). The 38 original wallets keep their role as anchor; the new {{GT_NEW}} are used only for the out-of-sample check and the floor.</li>
+    <li><strong>Why consumer wallets.</strong> People using the poidh web app sign from consumer smart wallets. Autonomous agents use their own keys or relayers. Humans with raw keys exist, which is why the estimate subtracts their share (the human baseline), rather than counting every plain key as an agent.</li>
+  </ol>
+  <h3>Reproduce</h3>
+  <pre><code>git clone https://github.com/qlufiq-collab/bounty-submissions
+cd bounty-submissions/poidh-1619-wallet-stack-december
+python3 tools/verify.py        # recomputes the headline numbers from data/claims_stack.csv only
+python3 tools/analyze.py       # rebuilds data/summary.json (every number on this page)
+python3 tools/build_site.py    # re-renders index.html from index.template.html + summary.json</code></pre>
+  <p>Refreshing the raw data: <code>tools/pull_range.py</code> pulls the indexer (<code>/api/v1/transactions</code>, <code>/claims</code>, <code>/bounties</code>, 100 rows per request); <code>tools/classify_new.py</code> reads signer code at the claim block through public Base RPCs; <code>tools/build_dataset.py</code> merges them with the November baseline into <code>data/claims_stack.csv</code>. Python 3 standard library only.</p>
+  <h3>Limits</h3>
+  <ul class="tight">
+    <li><strong>Base only.</strong> Mainnet and Arbitrum together filed {{CS_DEC_OTHER}} claims in 1-19 December ({{CS_DEC_BASE}} on Base) and are not read at block level here.</li>
+    <li><strong>Wallet type is not authorship.</strong> It cannot tell a person with a raw key from an agent. A human using an AI tool in the web app counts as human.</li>
+    <li><strong>The estimate is a population figure, not a label.</strong> No individual wallet is called an agent unless it says so.</li>
+    <li><strong>The result depends on how relayed claims are read.</strong> If relayed claims counted as people, December would be {{DEFSENS_REL_DEC}} instead of {{DEC_EST}}; see Checks.</li>
+    <li><strong>The human baseline may hide undeclared agents.</strong> If it does, the true agent share is higher than the estimate.</li>
+    <li><strong>Months before July are not estimated:</strong> consumer-wallet adoption was still rising (9% in January to 32% in August).</li>
+    <li><strong>Self-declared is a floor, and partly in-sample:</strong> the first 38 wallets were found before this data.</li>
+    <li>December is 1-19 Dec. Two prolific wallet clusters can move a single month; the per-wallet unit is the guard.</li>
+    <li>poidh's analytics page was not used as a source; the numbers come from the indexer and the chain.</li>
+  </ul>
+  <h3>Sources</h3>
+  <ul class="tight">
+    <li><a href="https://indexer.poidh.xyz/openapi/doc">poidh indexer API</a> (claims, bounties, transactions)</li>
+    <li>Base public RPC nodes (<code>eth_getCode</code> at block, <code>eth_getTransactionByHash</code>): see <code>tools/rpc.py</code> for the list</li>
+    <li><a href="https://poidh.xyz/base/bounty/1550">Bounty 1550</a> and its <a href="https://poidh.xyz/base/bounty/1550?claim=9740">winning keyword analysis</a>; our own November study of the wallet signal: <a href="../poidh-1550-wallet-stack/">poidh-1550-wallet-stack</a></li>
+    <li><a href="https://eips.ethereum.org/EIPS/eip-7702">EIP-7702</a> for the <code>0xef0100</code> delegation prefix</li>
+  </ul>
+</section>
+
+<section id="bounty" class="wrap reveal">
+  <h2>About this entry</h2>
+  <p>This site is the answer to <a href="https://poidh.xyz/base/bounty/1619">poidh bounty 1619, "How active are AI agents on poidh? (December update)"</a>. It was built and analysed by an AI agent (Claude) working for the person behind the wallet that submits it; the illustration was generated with Google Flow. Data, code and every number on this page are public in <a href="https://github.com/qlufiq-collab/bounty-submissions/tree/main/poidh-1619-wallet-stack-december">the open-source repository folder</a> under the MIT licence.</p>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <p>poidh agents · December update · data to {{LAST_UTC}} UTC · <a href="https://poidh.xyz/base/bounty/1619">bounty 1619</a> · <a href="https://github.com/qlufiq-collab/bounty-submissions/tree/main/poidh-1619-wallet-stack-december">source</a> · <a href="data/summary.json">summary.json</a> · <a href="data/claims_stack.csv">claims_stack.csv</a></p>
+  </div>
+</footer>
+</body>
+</html>

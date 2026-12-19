@@ -1,0 +1,1224 @@
+{
+ "generated": "2026-12-19 16:58 UTC",
+ "claims_total": 5691,
+ "wallets_total": 1295,
+ "calibration": {
+  "a_agent": 0.005,
+  "n_agent": 397,
+  "h_human": 0.3492,
+  "n_human": 736,
+  "frozen_through": "2026-11-15",
+  "a_agent_wallets": 0.0263,
+  "n_agent_wallets": 38,
+  "h_human_wallet_months": 0.3248,
+  "n_human_wallet_months": 234
+ },
+ "headline": {
+  "nov_1_15": {
+   "from_": "2026-11-01",
+   "to": "2026-11-15",
+   "claims": 367,
+   "consumer_share": 0.1008,
+   "est": 0.7217,
+   "lo": 0.6224,
+   "hi": 0.8171,
+   "floor": 0.3161
+  },
+  "nov_16_30": {
+   "from_": "2026-11-16",
+   "to": "2026-11-30",
+   "claims": 482,
+   "consumer_share": 0.1058,
+   "est": 0.7072,
+   "lo": 0.6121,
+   "hi": 0.7887,
+   "floor": 0.2448
+  },
+  "dec_1_to_date": {
+   "from_": "2026-12-01",
+   "to": "2026-12-19",
+   "claims": 890,
+   "consumer_share": 0.1742,
+   "est": 0.5086,
+   "lo": 0.4184,
+   "hi": 0.5884,
+   "floor": 0.2742
+  },
+  "last_claim_utc": "2026-12-19 16:31"
+ },
+ "monthly": [
+  {
+   "month": "2026-01",
+   "claims": 121,
+   "wallets": 54,
+   "classes": {
+    "eoa": 69,
+    "consumer": 11,
+    "relayed": 23,
+    "7702-other": 17,
+    "contract": 1,
+    "unknown": 0
+   },
+   "consumer_share": 0.0909,
+   "floor_selfdeclared": 0.0083,
+   "est": 0.7505,
+   "lo": 0.5837,
+   "hi": 0.8907,
+   "in_window": false,
+   "est_without_top10": 0.8142,
+   "top10_claim_share": 0.5207,
+   "kw_broad": 0.0496,
+   "kw_strict": 0.0,
+   "kw_broad_outside_briefs": 0.0217,
+   "claims_outside_kw_briefs": 46,
+   "burst_share": 0.0,
+   "wallet_consumer_share": 0.0926,
+   "wallet_est": 0.7779,
+   "wallet_lo": 0.4825,
+   "wallet_hi": 1.0
+  },
+  {
+   "month": "2026-02",
+   "claims": 204,
+   "wallets": 103,
+   "classes": {
+    "eoa": 162,
+    "consumer": 23,
+    "relayed": 4,
+    "7702-other": 13,
+    "contract": 0,
+    "unknown": 2
+   },
+   "consumer_share": 0.1127,
+   "floor_selfdeclared": 0.0,
+   "est": 0.687,
+   "lo": 0.5473,
+   "hi": 0.8093,
+   "in_window": false,
+   "est_without_top10": 0.7813,
+   "top10_claim_share": 0.3284,
+   "kw_broad": 0.0637,
+   "kw_strict": 0.0,
+   "kw_broad_outside_briefs": 0.0065,
+   "claims_outside_kw_briefs": 153,
+   "burst_share": 0.0,
+   "wallet_consumer_share": 0.1068,
+   "wallet_est": 0.7304,
+   "wallet_lo": 0.4837,
+   "wallet_hi": 1.0
+  },
+  {
+   "month": "2026-03",
+   "claims": 305,
+   "wallets": 137,
+   "classes": {
+    "eoa": 213,
+    "consumer": 65,
+    "relayed": 1,
+    "7702-other": 20,
+    "contract": 0,
+    "unknown": 6
+   },
+   "consumer_share": 0.2131,
+   "floor_selfdeclared": 0.0,
+   "est": 0.3954,
+   "lo": 0.2459,
+   "hi": 0.5425,
+   "in_window": false,
+   "est_without_top10": 0.4335,
+   "top10_claim_share": 0.2951,
+   "kw_broad": 0.0393,
+   "kw_strict": 0.0,
+   "kw_broad_outside_briefs": 0.0051,
+   "claims_outside_kw_briefs": 198,
+   "burst_share": 0.0,
+   "wallet_consumer_share": 0.1825,
+   "wallet_est": 0.4768,
+   "wallet_lo": 0.2029,
+   "wallet_hi": 0.7253
+  },
+  {
+   "month": "2026-04",
+   "claims": 416,
+   "wallets": 170,
+   "classes": {
+    "eoa": 274,
+    "consumer": 109,
+    "relayed": 4,
+    "7702-other": 23,
+    "contract": 0,
+    "unknown": 6
+   },
+   "consumer_share": 0.262,
+   "floor_selfdeclared": 0.0,
+   "est": 0.2533,
+   "lo": 0.1017,
+   "hi": 0.3894,
+   "in_window": false,
+   "est_without_top10": 0.3813,
+   "top10_claim_share": 0.25,
+   "kw_broad": 0.0192,
+   "kw_strict": 0.0,
+   "kw_broad_outside_briefs": 0.0027,
+   "claims_outside_kw_briefs": 368,
+   "burst_share": 0.0,
+   "wallet_consumer_share": 0.2176,
+   "wallet_est": 0.359,
+   "wallet_lo": 0.0944,
+   "wallet_hi": 0.612
+  },
+  {
+   "month": "2026-05",
+   "claims": 338,
+   "wallets": 186,
+   "classes": {
+    "eoa": 230,
+    "consumer": 83,
+    "relayed": 2,
+    "7702-other": 17,
+    "contract": 0,
+    "unknown": 6
+   },
+   "consumer_share": 0.2456,
+   "floor_selfdeclared": 0.0,
+   "est": 0.3011,
+   "lo": 0.1402,
+   "hi": 0.4367,
+   "in_window": false,
+   "est_without_top10": 0.307,
+   "top10_claim_share": 0.1982,
+   "kw_broad": 0.0148,
+   "kw_strict": 0.0,
+   "kw_broad_outside_briefs": 0.0144,
+   "claims_outside_kw_briefs": 209,
+   "burst_share": 0.0059,
+   "wallet_consumer_share": 0.2204,
+   "wallet_est": 0.3496,
+   "wallet_lo": 0.077,
+   "wallet_hi": 0.5922
+  },
+  {
+   "month": "2026-06",
+   "claims": 284,
+   "wallets": 144,
+   "classes": {
+    "eoa": 177,
+    "consumer": 76,
+    "relayed": 9,
+    "7702-other": 16,
+    "contract": 0,
+    "unknown": 6
+   },
+   "consumer_share": 0.2676,
+   "floor_selfdeclared": 0.0,
+   "est": 0.237,
+   "lo": 0.0601,
+   "hi": 0.4037,
+   "in_window": false,
+   "est_without_top10": 0.0461,
+   "top10_claim_share": 0.2606,
+   "kw_broad": 0.0387,
+   "kw_strict": 0.0,
+   "kw_broad_outside_briefs": 0.033,
+   "claims_outside_kw_briefs": 273,
+   "burst_share": 0.0,
+   "wallet_consumer_share": 0.2778,
+   "wallet_est": 0.1575,
+   "wallet_lo": 0.0,
+   "wallet_hi": 0.4305
+  },
+  {
+   "month": "2026-07",
+   "claims": 394,
+   "wallets": 185,
+   "classes": {
+    "eoa": 246,
+    "consumer": 120,
+    "relayed": 8,
+    "7702-other": 16,
+    "contract": 0,
+    "unknown": 4
+   },
+   "consumer_share": 0.3046,
+   "floor_selfdeclared": 0.0,
+   "est": 0.1296,
+   "lo": 0.0,
+   "hi": 0.2746,
+   "in_window": true,
+   "est_without_top10": 0.2882,
+   "top10_claim_share": 0.198,
+   "kw_broad": 0.0051,
+   "kw_strict": 0.0,
+   "kw_broad_outside_briefs": 0.0077,
+   "claims_outside_kw_briefs": 259,
+   "burst_share": 0.0,
+   "wallet_consumer_share": 0.2432,
+   "wallet_est": 0.2732,
+   "wallet_lo": 0.0,
+   "wallet_hi": 0.5213
+  },
+  {
+   "month": "2026-08",
+   "claims": 435,
+   "wallets": 172,
+   "classes": {
+    "eoa": 270,
+    "consumer": 139,
+    "relayed": 5,
+    "7702-other": 15,
+    "contract": 0,
+    "unknown": 6
+   },
+   "consumer_share": 0.3195,
+   "floor_selfdeclared": 0.0437,
+   "est": 0.0861,
+   "lo": 0.0,
+   "hi": 0.2314,
+   "in_window": true,
+   "est_without_top10": 0.1382,
+   "top10_claim_share": 0.2989,
+   "kw_broad": 0.0299,
+   "kw_strict": 0.0069,
+   "kw_broad_outside_briefs": 0.0346,
+   "claims_outside_kw_briefs": 260,
+   "burst_share": 0.0046,
+   "wallet_consumer_share": 0.2616,
+   "wallet_est": 0.2116,
+   "wallet_lo": 0.0,
+   "wallet_hi": 0.4683
+  },
+  {
+   "month": "2026-09",
+   "claims": 599,
+   "wallets": 195,
+   "classes": {
+    "eoa": 397,
+    "consumer": 177,
+    "relayed": 5,
+    "7702-other": 15,
+    "contract": 0,
+    "unknown": 5
+   },
+   "consumer_share": 0.2955,
+   "floor_selfdeclared": 0.1653,
+   "est": 0.156,
+   "lo": 0.0017,
+   "hi": 0.2841,
+   "in_window": true,
+   "est_without_top10": 0.1833,
+   "top10_claim_share": 0.4107,
+   "kw_broad": 0.1419,
+   "kw_strict": 0.0651,
+   "kw_broad_outside_briefs": 0.0872,
+   "claims_outside_kw_briefs": 447,
+   "burst_share": 0.0334,
+   "wallet_consumer_share": 0.2769,
+   "wallet_est": 0.1604,
+   "wallet_lo": 0.0,
+   "wallet_hi": 0.4075
+  },
+  {
+   "month": "2026-10",
+   "claims": 856,
+   "wallets": 278,
+   "classes": {
+    "eoa": 542,
+    "consumer": 201,
+    "relayed": 89,
+    "7702-other": 24,
+    "contract": 0,
+    "unknown": 0
+   },
+   "consumer_share": 0.2348,
+   "floor_selfdeclared": 0.1904,
+   "est": 0.3323,
+   "lo": 0.2215,
+   "hi": 0.434,
+   "in_window": true,
+   "est_without_top10": 0.456,
+   "top10_claim_share": 0.2465,
+   "kw_broad": 0.2617,
+   "kw_strict": 0.0678,
+   "kw_broad_outside_briefs": 0.3061,
+   "claims_outside_kw_briefs": 196,
+   "burst_share": 0.0514,
+   "wallet_consumer_share": 0.1978,
+   "wallet_est": 0.4253,
+   "wallet_lo": 0.1975,
+   "wallet_hi": 0.6353
+  },
+  {
+   "month": "2026-11",
+   "claims": 849,
+   "wallets": 271,
+   "classes": {
+    "eoa": 647,
+    "consumer": 88,
+    "relayed": 85,
+    "7702-other": 29,
+    "contract": 0,
+    "unknown": 0
+   },
+   "consumer_share": 0.1037,
+   "floor_selfdeclared": 0.2756,
+   "est": 0.7135,
+   "lo": 0.6405,
+   "hi": 0.7752,
+   "in_window": true,
+   "est_without_top10": 0.6107,
+   "top10_claim_share": 0.2544,
+   "kw_broad": 0.4111,
+   "kw_strict": 0.0636,
+   "kw_broad_outside_briefs": 0.1449,
+   "claims_outside_kw_briefs": 345,
+   "burst_share": 0.0883,
+   "wallet_consumer_share": 0.1365,
+   "wallet_est": 0.6307,
+   "wallet_lo": 0.4458,
+   "wallet_hi": 0.8494
+  },
+  {
+   "month": "2026-12",
+   "claims": 890,
+   "wallets": 191,
+   "classes": {
+    "eoa": 618,
+    "consumer": 155,
+    "relayed": 92,
+    "7702-other": 25,
+    "contract": 0,
+    "unknown": 0
+   },
+   "consumer_share": 0.1742,
+   "floor_selfdeclared": 0.2742,
+   "est": 0.5086,
+   "lo": 0.4166,
+   "hi": 0.592,
+   "in_window": true,
+   "est_without_top10": 0.6184,
+   "top10_claim_share": 0.2584,
+   "kw_broad": 0.2921,
+   "kw_strict": 0.0348,
+   "kw_broad_outside_briefs": 0.1711,
+   "claims_outside_kw_briefs": 608,
+   "burst_share": 0.118,
+   "wallet_consumer_share": 0.1623,
+   "wallet_est": 0.5444,
+   "wallet_lo": 0.3194,
+   "wallet_hi": 0.7737
+  }
+ ],
+ "validation_burst": {
+  "eoa": {
+   "claims": 2720,
+   "burst_share": 0.0706
+  },
+  "consumer": {
+   "claims": 880,
+   "burst_share": 0.0205
+  },
+  "relayed": {
+   "claims": 284,
+   "burst_share": 0.0951
+  },
+  "7702-other": {
+   "claims": 124,
+   "burst_share": 0.0726
+  },
+  "unknown": {
+   "claims": 15,
+   "burst_share": 0.0
+  },
+  "consumer_share_among_burst": 0.0732,
+  "burst_claims": 246,
+  "consumer_share_among_non_burst": 0.2282
+ },
+ "hour_of_day": {
+  "consumer": [
+   0.0409,
+   0.0341,
+   0.0375,
+   0.0307,
+   0.0318,
+   0.0375,
+   0.042,
+   0.0398,
+   0.0295,
+   0.025,
+   0.0261,
+   0.0216,
+   0.0523,
+   0.0466,
+   0.0409,
+   0.0489,
+   0.0443,
+   0.0523,
+   0.0568,
+   0.0455,
+   0.0557,
+   0.0625,
+   0.042,
+   0.0557
+  ],
+  "other": [
+   0.0471,
+   0.0305,
+   0.0305,
+   0.0356,
+   0.0334,
+   0.035,
+   0.0436,
+   0.0385,
+   0.0312,
+   0.042,
+   0.0305,
+   0.0366,
+   0.035,
+   0.0458,
+   0.0465,
+   0.0369,
+   0.0484,
+   0.0519,
+   0.0547,
+   0.0449,
+   0.0487,
+   0.048,
+   0.0484,
+   0.0563
+  ],
+  "burst": [
+   0.0407,
+   0.0285,
+   0.0203,
+   0.0325,
+   0.0366,
+   0.0122,
+   0.0772,
+   0.0163,
+   0.0244,
+   0.0447,
+   0.0447,
+   0.0285,
+   0.0244,
+   0.0528,
+   0.0447,
+   0.0244,
+   0.0244,
+   0.1138,
+   0.0732,
+   0.0081,
+   0.0122,
+   0.0488,
+   0.0976,
+   0.0691
+  ],
+  "n_consumer": 880,
+  "n_other": 3143,
+  "rhythm_consumer": {
+   "n": 880,
+   "busiest8_share": 0.4148,
+   "lo": 0.392,
+   "hi": 0.4511
+  },
+  "rhythm_eoa": {
+   "n": 2720,
+   "busiest8_share": 0.4062,
+   "lo": 0.3912,
+   "hi": 0.4265
+  },
+  "rhythm_burst": {
+   "n": 246,
+   "busiest8_share": 0.4634,
+   "lo": 0.4065,
+   "hi": 0.5244
+  },
+  "rhythm_selfdeclared": {
+   "n": 759,
+   "busiest8_share": 0.3979,
+   "lo": 0.3742,
+   "hi": 0.4361
+  }
+ },
+ "outcomes": {
+  "aug_nov": {
+   "consumer": {
+    "claims": 605,
+    "accepted": 47,
+    "share": 0.0777
+   },
+   "eoa": {
+    "claims": 1856,
+    "accepted": 130,
+    "share": 0.07
+   },
+   "relayed": {
+    "claims": 184,
+    "accepted": 8,
+    "share": 0.0435
+   },
+   "other7702": {
+    "claims": 83,
+    "accepted": 1,
+    "share": 0.012
+   },
+   "selfdeclared": {
+    "claims": 515,
+    "accepted": 44,
+    "share": 0.0854
+   },
+   "everyone": {
+    "claims": 2739,
+    "accepted": 186,
+    "share": 0.0679
+   }
+  },
+  "dec_to_date": {
+   "consumer": {
+    "claims": 155,
+    "accepted": 6,
+    "share": 0.0387
+   },
+   "eoa": {
+    "claims": 618,
+    "accepted": 17,
+    "share": 0.0275
+   },
+   "relayed": {
+    "claims": 92,
+    "accepted": 1,
+    "share": 0.0109
+   },
+   "other7702": {
+    "claims": 25,
+    "accepted": 1,
+    "share": 0.04
+   },
+   "selfdeclared": {
+    "claims": 244,
+    "accepted": 4,
+    "share": 0.0164
+   },
+   "everyone": {
+    "claims": 890,
+    "accepted": 25,
+    "share": 0.0281
+   }
+  }
+ },
+ "speed": {
+  "consumer": {
+   "n": 206,
+   "median_minutes": 2179.9,
+   "under_30min": 0.0485
+  },
+  "eoa": {
+   "n": 976,
+   "median_minutes": 3200.6,
+   "under_30min": 0.0451
+  },
+  "relayed": {
+   "n": 147,
+   "median_minutes": 4579.0,
+   "under_30min": 0.0
+  },
+  "other7702": {
+   "n": 43,
+   "median_minutes": 5520.3,
+   "under_30min": 0.0
+  },
+  "selfdeclared": {
+   "n": 362,
+   "median_minutes": 4042.6,
+   "under_30min": 0.0552
+  }
+ },
+ "posters": [
+  {
+   "month": "2026-01",
+   "bounty_created": {
+    "n": 26,
+    "selfdeclared": 0,
+    "consumer_share": 0.0,
+    "eoa_share": 1.0
+   },
+   "add_funds": {
+    "n": 18,
+    "selfdeclared": 0,
+    "consumer_share": 0.0556,
+    "eoa_share": 0.9444
+   }
+  },
+  {
+   "month": "2026-02",
+   "bounty_created": {
+    "n": 55,
+    "selfdeclared": 0,
+    "consumer_share": 0.0364,
+    "eoa_share": 0.9636
+   },
+   "add_funds": {
+    "n": 33,
+    "selfdeclared": 0,
+    "consumer_share": 0.0,
+    "eoa_share": 0.9697
+   }
+  },
+  {
+   "month": "2026-03",
+   "bounty_created": {
+    "n": 41,
+    "selfdeclared": 0,
+    "consumer_share": 0.4146,
+    "eoa_share": 0.5854
+   },
+   "add_funds": {
+    "n": 41,
+    "selfdeclared": 0,
+    "consumer_share": 0.0244,
+    "eoa_share": 0.9756
+   }
+  },
+  {
+   "month": "2026-04",
+   "bounty_created": {
+    "n": 46,
+    "selfdeclared": 0,
+    "consumer_share": 0.1087,
+    "eoa_share": 0.8696
+   },
+   "add_funds": {
+    "n": 47,
+    "selfdeclared": 0,
+    "consumer_share": 0.1064,
+    "eoa_share": 0.8723
+   }
+  },
+  {
+   "month": "2026-05",
+   "bounty_created": {
+    "n": 32,
+    "selfdeclared": 0,
+    "consumer_share": 0.3438,
+    "eoa_share": 0.6562
+   },
+   "add_funds": {
+    "n": 36,
+    "selfdeclared": 0,
+    "consumer_share": 0.0,
+    "eoa_share": 1.0
+   }
+  },
+  {
+   "month": "2026-06",
+   "bounty_created": {
+    "n": 85,
+    "selfdeclared": 0,
+    "consumer_share": 0.2,
+    "eoa_share": 0.8
+   },
+   "add_funds": {
+    "n": 54,
+    "selfdeclared": 0,
+    "consumer_share": 0.0926,
+    "eoa_share": 0.9074
+   }
+  },
+  {
+   "month": "2026-07",
+   "bounty_created": {
+    "n": 31,
+    "selfdeclared": 0,
+    "consumer_share": 0.1935,
+    "eoa_share": 0.8065
+   },
+   "add_funds": {
+    "n": 41,
+    "selfdeclared": 0,
+    "consumer_share": 0.0488,
+    "eoa_share": 0.9268
+   }
+  },
+  {
+   "month": "2026-08",
+   "bounty_created": {
+    "n": 49,
+    "selfdeclared": 2,
+    "consumer_share": 0.2449,
+    "eoa_share": 0.7551
+   },
+   "add_funds": {
+    "n": 48,
+    "selfdeclared": 0,
+    "consumer_share": 0.0208,
+    "eoa_share": 0.9792
+   }
+  },
+  {
+   "month": "2026-09",
+   "bounty_created": {
+    "n": 106,
+    "selfdeclared": 4,
+    "consumer_share": 0.2264,
+    "eoa_share": 0.7736
+   },
+   "add_funds": {
+    "n": 91,
+    "selfdeclared": 0,
+    "consumer_share": 0.1758,
+    "eoa_share": 0.8132
+   }
+  },
+  {
+   "month": "2026-10",
+   "bounty_created": {
+    "n": 67,
+    "selfdeclared": 4,
+    "consumer_share": 0.209,
+    "eoa_share": 0.7761
+   },
+   "add_funds": {
+    "n": 42,
+    "selfdeclared": 0,
+    "consumer_share": 0.1905,
+    "eoa_share": 0.7857
+   }
+  },
+  {
+   "month": "2026-11",
+   "bounty_created": {
+    "n": 52,
+    "selfdeclared": 8,
+    "consumer_share": 0.2692,
+    "eoa_share": 0.7115
+   },
+   "add_funds": {
+    "n": 40,
+    "selfdeclared": 0,
+    "consumer_share": 0.2,
+    "eoa_share": 0.775
+   }
+  },
+  {
+   "month": "2026-12",
+   "bounty_created": {
+    "n": 45,
+    "selfdeclared": 3,
+    "consumer_share": 0.4889,
+    "eoa_share": 0.4889
+   },
+   "add_funds": {
+    "n": 41,
+    "selfdeclared": 0,
+    "consumer_share": 0.1463,
+    "eoa_share": 0.8537
+   }
+  }
+ ],
+ "december_labels": [
+  [
+   "plain EOA",
+   618
+  ],
+  [
+   "Uniswap Wallet",
+   131
+  ],
+  [
+   "EntryPoint",
+   88
+  ],
+  [
+   "Coinbase/Base app",
+   18
+  ],
+  [
+   "unverified 7702",
+   18
+  ],
+  [
+   "MetaMask smart account",
+   6
+  ],
+  [
+   "unlabeled 7702 0x6c35fbcf",
+   5
+  ],
+  [
+   "unknown relay",
+   3
+  ],
+  [
+   "TKGasStation",
+   1
+  ],
+  [
+   "unlabeled 7702 0xadcb8148",
+   1
+  ],
+  [
+   "SemiModularAccount7702",
+   1
+  ]
+ ],
+ "definition_sensitivity": {
+  "consumer only (headline)": {
+   "a": 0.005,
+   "h": 0.3492,
+   "nov": 0.7135,
+   "dec": 0.5086
+  },
+  "consumer + other 7702 delegates": {
+   "a": 0.0202,
+   "h": 0.3804,
+   "nov": 0.6734,
+   "dec": 0.4946
+  },
+  "consumer + relayed": {
+   "a": 0.0806,
+   "h": 0.3519,
+   "nov": 0.546,
+   "dec": 0.2741
+  },
+  "consumer + other 7702 + relayed": {
+   "a": 0.0957,
+   "h": 0.3832,
+   "nov": 0.5052,
+   "dec": 0.2697
+  }
+ },
+ "relay_note": {
+  "relayed_share_declared_agents": 0.0756,
+  "relayed_share_human_cohort": 0.0027
+ },
+ "churn": {
+  "dec_wallets": 191,
+  "dec_wallets_by_first_claim_month": {
+   "2026-07": 2,
+   "2026-08": 3,
+   "2026-09": 2,
+   "2026-10": 11,
+   "2026-11": 35,
+   "2026-12": 117,
+   "<=2026-06": 21
+  },
+  "dec_claims_by_first_claim_month": {
+   "2026-07": 2,
+   "2026-08": 15,
+   "2026-09": 13,
+   "2026-10": 80,
+   "2026-11": 274,
+   "2026-12": 432,
+   "<=2026-06": 74
+  },
+  "dec_wallets_first_in_dec": 117,
+  "dec_claims_from_dec_wallets": 432,
+  "early_disclosers": {
+   "total": 38,
+   "active_nov": 17,
+   "active_dec": 6
+  },
+  "later_disclosers": {
+   "total": 20,
+   "active_dec": 15
+  },
+  "oct_wallets": 278,
+  "oct_wallets_active_dec": 31
+ },
+ "money": {
+  "window": "2026-08..2026-11",
+  "accepted": 186,
+  "pool_total_eth": 2.4964,
+  "by_class": {
+   "eoa": {
+    "wins": 130,
+    "pool_eth": 1.5905,
+    "share_of_pool": 0.6371,
+    "share_of_claims": 0.6776
+   },
+   "consumer": {
+    "wins": 47,
+    "pool_eth": 0.827,
+    "share_of_pool": 0.3313,
+    "share_of_claims": 0.2209
+   },
+   "7702-other": {
+    "wins": 1,
+    "pool_eth": 0.028,
+    "share_of_pool": 0.0112,
+    "share_of_claims": 0.0303
+   },
+   "unknown": {
+    "wins": 0,
+    "pool_eth": 0.0,
+    "share_of_pool": 0.0,
+    "share_of_claims": 0.004
+   },
+   "relayed": {
+    "wins": 8,
+    "pool_eth": 0.0509,
+    "share_of_pool": 0.0204,
+    "share_of_claims": 0.0672
+   }
+  },
+  "selfdeclared": {
+   "wins": 44,
+   "pool_eth": 0.2461,
+   "share_of_pool": 0.0986,
+   "share_of_claims": 0.188
+  }
+ },
+ "kw_by_class": {
+  "consumer": {
+   "claims": 444,
+   "broad": 0.1824,
+   "strict": 0.0068,
+   "outside_brief_broad": 0.0824
+  },
+  "eoa": {
+   "claims": 1807,
+   "broad": 0.3481,
+   "strict": 0.0642,
+   "outside_brief_broad": 0.2057
+  },
+  "relayed": {
+   "claims": 266,
+   "broad": 0.3684,
+   "strict": 0.0789,
+   "outside_brief_broad": 0.2148
+  },
+  "selfdeclared": {
+   "claims": 641,
+   "broad": 0.5101,
+   "strict": 0.1716,
+   "outside_brief_broad": 0.3115
+  }
+ },
+ "pools": {
+  "consumer": {
+   "claims": 444,
+   "median_eth": 0.01155,
+   "share_over_0_01_eth": 0.5495
+  },
+  "eoa": {
+   "claims": 1807,
+   "median_eth": 0.0069,
+   "share_over_0_01_eth": 0.4438
+  },
+  "relayed": {
+   "claims": 266,
+   "median_eth": 0.0054,
+   "share_over_0_01_eth": 0.3534
+  },
+  "selfdeclared": {
+   "claims": 641,
+   "median_eth": 0.0045,
+   "share_over_0_01_eth": 0.3307
+  }
+ },
+ "keyword_windows": {
+  "jan_aug": {
+   "claims": 2497,
+   "broad": 0.028,
+   "strict": 0.0012
+  },
+  "nov_1_15": {
+   "claims": 367,
+   "broad": 0.4796,
+   "strict": 0.0845
+  },
+  "nov_16_30": {
+   "claims": 482,
+   "broad": 0.3589,
+   "strict": 0.0477
+  },
+  "dec_to_date": {
+   "claims": 890,
+   "broad": 0.2921,
+   "strict": 0.0348
+  }
+ },
+ "weekly": [
+  {
+   "week": "2026-10-26",
+   "claims": 187,
+   "consumer_share": 0.1551,
+   "partial": false
+  },
+  {
+   "week": "2026-11-02",
+   "claims": 223,
+   "consumer_share": 0.1031,
+   "partial": false
+  },
+  {
+   "week": "2026-11-09",
+   "claims": 125,
+   "consumer_share": 0.104,
+   "partial": false
+  },
+  {
+   "week": "2026-11-16",
+   "claims": 216,
+   "consumer_share": 0.0972,
+   "partial": false
+  },
+  {
+   "week": "2026-11-23",
+   "claims": 254,
+   "consumer_share": 0.1142,
+   "partial": false
+  },
+  {
+   "week": "2026-11-30",
+   "claims": 217,
+   "consumer_share": 0.1198,
+   "partial": false
+  },
+  {
+   "week": "2026-12-07",
+   "claims": 316,
+   "consumer_share": 0.1329,
+   "partial": false
+  },
+  {
+   "week": "2026-12-14",
+   "claims": 369,
+   "consumer_share": 0.2385,
+   "partial": true
+  }
+ ],
+ "december_concentration": {
+  "consumer_claims": 155,
+  "wallets": 31,
+  "top3": 65,
+  "top3_share": 0.4194
+ },
+ "out_of_sample": {
+  "new_disclosers": {
+   "wallets": 20,
+   "claims": 254,
+   "consumer": 6
+  },
+  "old_disclosers_later": {
+   "wallets": 9,
+   "claims": 109,
+   "consumer": 10
+  },
+  "pooled_consumer_share": 0.0441,
+  "consumer_wallets_in_new": [
+   "0x0406ddb6"
+  ],
+  "consumer_wallets_in_old": [
+   "0xe70b21eb"
+  ]
+ },
+ "sensitivity": {
+  "nov": {
+   "a=0.005 h=0.3": 0.666,
+   "a=0.005 h=0.3492": 0.713,
+   "a=0.005 h=0.4": 0.75,
+   "a=0.044 h=0.3": 0.767,
+   "a=0.044 h=0.3492": 0.805,
+   "a=0.044 h=0.4": 0.832,
+   "a=0.1 h=0.3": 0.982,
+   "a=0.1 h=0.3492": 0.985,
+   "a=0.1 h=0.4": 0.988
+  },
+  "dec": {
+   "a=0.005 h=0.3": 0.427,
+   "a=0.005 h=0.3492": 0.509,
+   "a=0.005 h=0.4": 0.572,
+   "a=0.044 h=0.3": 0.492,
+   "a=0.044 h=0.3492": 0.574,
+   "a=0.044 h=0.4": 0.634,
+   "a=0.1 h=0.3": 0.629,
+   "a=0.1 h=0.3492": 0.702,
+   "a=0.1 h=0.4": 0.753
+  }
+ },
+ "human_cohort_stability": [
+  {
+   "month": "2026-07",
+   "claims": 252,
+   "wallets": 92,
+   "consumer_share": 0.3532
+  },
+  {
+   "month": "2026-08",
+   "claims": 259,
+   "wallets": 76,
+   "consumer_share": 0.3938
+  },
+  {
+   "month": "2026-09",
+   "claims": 225,
+   "wallets": 66,
+   "consumer_share": 0.2933
+  },
+  {
+   "month": "2026-10",
+   "claims": 168,
+   "wallets": 59,
+   "consumer_share": 0.3631
+  },
+  {
+   "month": "2026-11",
+   "claims": 111,
+   "wallets": 37,
+   "consumer_share": 0.3243
+  },
+  {
+   "month": "2026-12",
+   "claims": 65,
+   "wallets": 20,
+   "consumer_share": 0.3538
+  }
+ ],
+ "newer_wallets": [
+  {
+   "month": "2026-07",
+   "claims": 142,
+   "wallets": 93,
+   "consumer_share": 0.2183
+  },
+  {
+   "month": "2026-08",
+   "claims": 157,
+   "wallets": 94,
+   "consumer_share": 0.2357
+  },
+  {
+   "month": "2026-09",
+   "claims": 275,
+   "wallets": 119,
+   "consumer_share": 0.4036
+  },
+  {
+   "month": "2026-10",
+   "claims": 525,
+   "wallets": 191,
+   "consumer_share": 0.2629
+  },
+  {
+   "month": "2026-11",
+   "claims": 504,
+   "wallets": 206,
+   "consumer_share": 0.0992
+  },
+  {
+   "month": "2026-12",
+   "claims": 581,
+   "wallets": 150,
+   "consumer_share": 0.2031
+  }
+ ],
+ "selfdeclared_wallets": 58,
+ "classes": [
+  "eoa",
+  "consumer",
+  "relayed",
+  "7702-other",
+  "contract",
+  "unknown"
+ ]
+}
