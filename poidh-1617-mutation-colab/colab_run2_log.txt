@@ -1,0 +1,75 @@
+[    0.6s] environment: {"commit": "31a25e2038fe7c1e89965b9f1e69ca21f9af3a29", "tag": "v0.1.0-preview", "files_hashed": 25, "hash_mismatches": ["WINDOWS-RESOURCE-AUDIT.json"], "python": "3.13.18", "platform": "Linux-6.6.159+-x86_64-with-glibc2.39", "cpu": ["Intel(R) Xeon(R) CPU @ 2.20GHz"], "cpu_count": 2}
+[   18.8s] shipped suite, 4 hash seeds, return codes [0, 0, 0, 0] median seconds 4.6 | Ran 30 tests in 3.090s /  / OK
+[   33.5s] coverage (line+branch) of the six engines under the shipped suite: {"per_module": {"causal": {"statements": 82, "missing": 2, "branches": 68, "missing_branches": 9, "percent": 92.67}, "connectivity": {"statements": 17, "missing": 0, "branches": 16, "missing_branches": 2, "percent": 93.94}, "push_sum": {"statements": 31, "missing": 2, "branches": 20, "missing_branches": 3, "percent": 90.2}, "queue_mm1": {"statements": 9, "missing": 0, "branches": 4, "missing_branches": 0, "percent": 100.0}, "ramsey": {"statements": 14, "missing": 0, "branches": 10, "missing_branches": 1, "percent": 95.83}, "regret_matching": {"statements": 42, "missing": 2, "branches": 18, "missing_branches": 3, "percent": 91.67}}, "total_percent": 92.75, "statements": 195, "missing_lines": 6, "branches": 136, "missing_branches": 18}
+
+@@CELL@@
+
+@@CELL@@
+[   44.5s] mutants: 753 workers: 2
+[   48.2s] control (all six engines passed through ast.unparse, nothing mutated): {'status': 'survived', 'failed': [], 'seconds': 3.67}
+[  148.8s] 50/753 mutants run | killed 34 survived 16 timeout 0 | 101s
+[  247.8s] 100/753 mutants run | killed 78 survived 22 timeout 0 | 200s
+[  354.2s] 150/753 mutants run | killed 120 survived 30 timeout 0 | 306s
+[  454.4s] 200/753 mutants run | killed 163 survived 37 timeout 0 | 406s
+[  588.3s] 250/753 mutants run | killed 204 survived 46 timeout 0 | 540s
+[  721.5s] 300/753 mutants run | killed 239 survived 61 timeout 0 | 673s
+[  853.6s] 350/753 mutants run | killed 278 survived 72 timeout 0 | 805s
+[ 1027.4s] 400/753 mutants run | killed 316 survived 82 timeout 2 | 979s
+[ 1161.2s] 450/753 mutants run | killed 361 survived 87 timeout 2 | 1113s
+[ 1291.0s] 500/753 mutants run | killed 399 survived 99 timeout 2 | 1243s
+[ 1420.9s] 550/753 mutants run | killed 439 survived 109 timeout 2 | 1373s
+[ 1551.7s] 600/753 mutants run | killed 471 survived 127 timeout 2 | 1504s
+[ 1723.1s] 650/753 mutants run | killed 507 survived 139 timeout 4 | 1675s
+[ 1853.2s] 700/753 mutants run | killed 550 survived 146 timeout 4 | 1805s
+[ 1985.3s] 750/753 mutants run | killed 583 survived 163 timeout 4 | 1937s
+[ 1993.9s] 753/753 mutants run | killed 585 survived 164 timeout 4 | 1946s
+[ 1993.9s] MATRIX DONE {'killed': 585, 'survived': 164, 'timeout': 4}
+
+@@CELL@@
+[ 1997.6s] corpus: {"regret": 1209, "push_sum": 1200, "ramsey": 67, "graph": 1401, "queue": 594, "identify": 3120, "estimate": 2041} | total 9632
+[ 1997.6s]    regret {'ok': 857, 'exc:ValueError': 352}
+[ 1997.6s]    push_sum {'ok': 780, 'exc:ValueError': 420}
+[ 1997.6s]    ramsey {'exc:ValueError': 60, 'ok': 7}
+[ 1997.6s]    graph {'exc:ValueError': 1295, 'ok': 106}
+[ 1997.6s]    queue {'exc:ValueError': 464, 'ok': 130}
+[ 1997.6s]    identify {'ok': 2227, 'exc:ValueError': 893}
+[ 1997.6s]    estimate {'ok': 1526, 'exc:ValueError': 496, 'exc:TypeError': 16, 'exc:IndexError': 3}
+
+@@CELL@@
+[ 1997.7s] survivors of the shipped suite: 164 of 753 | timeouts counted as detected: 4
+[ 2022.5s] triaged 25/164 survivors | with a behavioural witness so far: 21 | 25s
+[ 2025.1s] triaged 50/164 survivors | with a behavioural witness so far: 44 | 27s
+[ 2030.0s] triaged 75/164 survivors | with a behavioural witness so far: 66 | 32s
+[ 2039.1s] triaged 100/164 survivors | with a behavioural witness so far: 91 | 41s
+[ 2053.8s] triaged 125/164 survivors | with a behavioural witness so far: 111 | 56s
+[ 2068.4s] triaged 150/164 survivors | with a behavioural witness so far: 135 | 71s
+[ 2077.1s] triaged 164/164 survivors | with a behavioural witness so far: 148 | 79s
+[ 2081.1s] triage: {'message-only': 5, 'gap': 148, 'equivalent': 11}
+[ 2081.6s] greedy witness cover: 64 characterization tests cover 148 behaviour-changing survivors
+[ 2081.6s] test_mutation_gap.py: {'n_tests': 68, 'n_behaviour_tests': 64, 'n_message_tests': 4, 'lines': 242, 'sha256': 'da0ad012a31d96242df7a1809722a4183bb3abb4476f8a69d45c69d555af9232'}
+
+@@CELL@@
+[ 2093.5s] hardened suite (30 shipped + gap tests) on the ORIGINAL engines, 4 hash seeds: [('0', 0), ('1', 0), ('42', 0), ('12345', 0)] OK
+[ 2564.6s] hardened suite vs the original survivors, by triage class: {'equivalent/survived': 11, 'gap/killed': 148, 'message-only/killed': 5}
+[ 2564.7s] MUTATION SCORE shipped suite 0.7822 -> hardened 0.9854 | excluding 11 equivalent 0.7938 -> 1.0 | classes {'message-only': 5, 'gap': 148, 'equivalent': 11}
+[ 2564.7s] per module (shipped suite): {'regret_matching': '86/109=0.789', 'push_sum': '89/110=0.809', 'ramsey': '51/57=0.895', 'connectivity': '86/116=0.741', 'queue_mm1': '50/57=0.877', 'causal': '227/304=0.747'}
+[ 2564.7s] per operator (shipped suite): {'AOR': '62/66=0.939', 'CND': '54/55=0.982', 'CRB': '2/4=0.5', 'CRF': '7/14=0.5', 'CRI': '77/128=0.602', 'CRS': '73/100=0.73', 'FSW': '12/23=0.522', 'LCR': '19/33=0.576', 'ROR': '128/151=0.848', 'SDL': '126/150=0.84', 'UOD': '29/29=1.0'}
+[ 2564.7s] coverage vs mutation score per module: {"regret_matching": {"line_branch_coverage_pct": 91.67, "mutation_detection_pct": 78.9}, "push_sum": {"line_branch_coverage_pct": 90.2, "mutation_detection_pct": 80.9}, "ramsey": {"line_branch_coverage_pct": 95.83, "mutation_detection_pct": 89.5}, "connectivity": {"line_branch_coverage_pct": 93.94, "mutation_detection_pct": 74.1}, "queue_mm1": {"line_branch_coverage_pct": 100.0, "mutation_detection_pct": 87.7}, "causal": {"line_branch_coverage_pct": 92.67, "mutation_detection_pct": 74.7}}
+[ 2567.1s] kill matrix: 30 of 30 shipped tests ever fail; greedy cover of all 585 kills needs 23 tests; tests that never fail on any mutant: 0
+[ 2567.1s]     test_final_audit.FinalAudit.test_causal_cancellation {'kills': 181, 'unique_kills': 3}
+[ 2567.1s]     test_strength.Strength.test_confounding {'kills': 179, 'unique_kills': 1}
+[ 2567.1s]     test_strength.Strength.test_max_causal {'kills': 173, 'unique_kills': 2}
+[ 2567.1s]     test_preview.Preview.test_causal {'kills': 164, 'unique_kills': 3}
+[ 2567.1s]     test_strength.Strength.test_abstentions {'kills': 142, 'unique_kills': 21}
+[ 2567.1s]     test_final_audit.FinalAudit.test_oversize {'kills': 124, 'unique_kills': 3}
+[ 2567.1s]     test_strength.Strength.test_invalid_rows {'kills': 110, 'unique_kills': 6}
+[ 2567.1s]     test_final_audit.FinalAudit.test_game_exact_bounds {'kills': 76, 'unique_kills': 4}
+[ 2567.1s]     test_final_audit.FinalAudit.test_graph_exhaustive {'kills': 73, 'unique_kills': 0}
+[ 2567.1s]     test_hardening.Hardening.test_graph_reference {'kills': 73, 'unique_kills': 0}
+ARTIFACT-SHA256 788ddeb086c81d0e426eabb58dc284e7779c19d9e61ff1ad309ba48f23495db5 bytes 57686 b64chars 76916
+B64-BEGIN <stripped> B64-END
+ALL-DONE runtime_s 2567.5 | mutants 753 | score 0.7822 -> 0.9854 | gap tests 64 + 4 message tests
+
+@@CELL@@
+[ 2587.4s] leave-half-out: {"gap_survivors": 148, "splits": 100, "tests_from_half_a_mean": 42.1, "heldout_killed_by_chosen_mean": 0.521, "heldout_killed_by_chosen_min": 0.311, "heldout_killed_by_chosen_max": 0.703, "heldout_killed_by_random_same_size_mean": 0.225, "heldout_killed_by_random_same_size_max": 0.405}
+GENERALISATION-JSON {"gap_survivors": 148, "splits": 100, "tests_from_half_a_mean": 42.1, "heldout_killed_by_chosen_mean": 0.521, "heldout_killed_by_chosen_min": 0.311, "heldout_killed_by_chosen_max": 0.703, "heldout_killed_by_random_same_size_mean": 0.225, "heldout_killed_by_random_same_size_max": 0.405}
