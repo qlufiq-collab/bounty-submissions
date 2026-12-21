@@ -28,7 +28,7 @@ a { color: var(--blue); }
 @keyframes rise { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
 .answer h2 { margin-top: 0; }
 .answer ul { margin: 8px 0 0; padding-left: 20px; }
-.kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 12px; margin: 16px 0 6px; }
+.kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(165px, 1fr)); gap: 12px; margin: 16px 0 6px; }
 .kpi { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; }
 .kpi b { display: block; font-size: 1.5rem; color: var(--blue); line-height: 1.2; }
 .kpi span { font-size: 0.9rem; color: var(--muted); }
