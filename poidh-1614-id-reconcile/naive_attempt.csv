@@ -1,0 +1,4 @@
+chain,url_bounty_id,contract_bounty_id,contract_claim_id,site_claim_id,claim_offset,claim_status,bounty_status,pool_eth,tx_status
+base,1618,1618,5817,11133,5316,pending,in_progress,0.0175,1
+base,1619,1619,5696,11012,5316,pending,in_progress,0.0035,1
+base,1621,1621,5697,11013,5316,pending,in_progress,0.0226,1

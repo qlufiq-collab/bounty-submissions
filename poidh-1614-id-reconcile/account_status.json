@@ -1,0 +1,23 @@
+[
+ {
+  "chain": "base",
+  "bountyId": 1618,
+  "claimId": 11133,
+  "claimStatus": "pending",
+  "bountyStatus": "in_progress"
+ },
+ {
+  "chain": "base",
+  "bountyId": 1621,
+  "claimId": 11013,
+  "claimStatus": "pending",
+  "bountyStatus": "in_progress"
+ },
+ {
+  "chain": "base",
+  "bountyId": 1619,
+  "claimId": 11012,
+  "claimStatus": "pending",
+  "bountyStatus": "in_progress"
+ }
+]
