@@ -36,4 +36,4 @@ Hand verification of row 1: 1618 − 986 = 632; receipt topics of tx `0xb2b935e7
 Yes, I can test any prototype locally: I rerun it on fresh data after my next claim and compare with this ledger.
 
 ## Honest limits
-The claim offset 5316 is an empirical constant (7 of my own claims on Base, plus a public comment in another poidh bounty thread that quotes claim 11125 = on-chain 5809, also 5316); it is not in poidh's docs, so a prototype should derive it per row and assert that it stays constant instead of hard-coding it. Only Base is in the sample; Arbitrum and mainnet rows would need their own offsets.
+The claim offset 5316 is an empirical constant (7 of my own claims on Base, plus a public GitHub comment by another entrant (DartLab-Genome discussion #12) that quotes claim 11125 = on-chain 5809, also 5316); it is not in poidh's docs, so a prototype should derive it per row and assert that it stays constant instead of hard-coding it. Only Base is in the sample; Arbitrum and mainnet rows would need their own offsets.
