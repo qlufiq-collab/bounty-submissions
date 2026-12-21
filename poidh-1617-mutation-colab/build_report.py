@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
-"""Build REPORT.md for poidh #1617 from the run-2 Colab artifact. usage: build_report.py ART_DIR OUT.md"""
+"""Build REPORT.md for poidh #1617 from the run-2 Colab artifact. usage: python3 build_report.py . README.md  (run inside the evidence folder)"""
 import json, sys, collections, re, statistics
 A, OUT = sys.argv[1], sys.argv[2]
 R = json.load(open(f"{A}/results.json")); S = json.load(open(f"{A}/survivors.json"))
-LOG = open("/mnt/data/tmp/poidh-1617/colab_log2.txt").read()
+import os
+LOG = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "colab_run2_log.txt")).read()
 G = json.loads(re.search(r"GENERALISATION-JSON (\{.*\})", LOG).group(1))
 sc, tc, gt, pm, po, cv, loc = R["score"], R["triage_counts"], R["gap_tests"], R["per_module"], R["per_operator"], R["coverage"], R["lines_of_engine_code"]
 by = {x["id"]: x for x in S}
