@@ -1,0 +1,98 @@
+{
+ "one_dry_5s_touch": {
+  "EFSA measured low (2.3%)": {
+   "ng_per_kg": 0.33,
+   "x_efsa_tdi": 1.6,
+   "pct_of_mean_diet": 0.25
+  },
+  "Tsykhotska 2026 absorbed (5.1%)": {
+   "ng_per_kg": 0.73,
+   "x_efsa_tdi": 3.6,
+   "pct_of_mean_diet": 0.56
+  },
+  "EFSA measured high (8.6%)": {
+   "ng_per_kg": 1.23,
+   "x_efsa_tdi": 6.1,
+   "pct_of_mean_diet": 0.95
+  },
+  "EFSA working value (10%)": {
+   "ng_per_kg": 1.43,
+   "x_efsa_tdi": 7.1,
+   "pct_of_mean_diet": 1.11
+  },
+  "Reale 2021 (25%)": {
+   "ng_per_kg": 3.57,
+   "x_efsa_tdi": 17.9,
+   "pct_of_mean_diet": 2.77
+  },
+  "Zalko 2011 human explants (46%)": {
+   "ng_per_kg": 6.57,
+   "x_efsa_tdi": 32.9,
+   "pct_of_mean_diet": 5.09
+  }
+ },
+ "one_wet_touch_x10_at_EFSA_10pct": {
+  "ng_per_kg": 14.29,
+  "pct_of_mean_diet": 11.1
+ },
+ "entry10880_check_1ug_counted_as_100pct_absorbed": {
+  "ng_per_kg": 14.29,
+  "x_efsa_tdi": 71.4,
+  "note": "the '~71x' in that table equals 100% absorption of the transferred 1 ug; at EFSA's 10% it is ~7x"
+ },
+ "cashier_bottom_up_ng_per_kg_day": {
+  "EFSA measured low (2.3%)": 23.3,
+  "Tsykhotska 2026 absorbed (5.1%)": 51.7,
+  "EFSA measured high (8.6%)": 87.2,
+  "EFSA working value (10%)": 101.4,
+  "Reale 2021 (25%)": 253.6,
+  "Zalko 2011 human explants (46%)": 466.6
+ },
+ "cashier_top_down_excess_ng_per_kg_day": {
+  "by_urine_volume": [
+   77.0,
+   154.0
+  ],
+  "by_creatinine": [
+   55.0,
+   100.0
+  ],
+  "overall": [
+   55.0,
+   154.0
+  ]
+ },
+ "verdict_flip_by_yardstick": {
+  "adult_mean_diet_x_EFSA_TDI": 645.0,
+  "adult_mean_diet_fraction_of_BfR_TDI": 0.65,
+  "cashier_total_(diet+excess)_ng_per_kg_day": [
+   184.0,
+   283.0
+  ],
+  "cashier_total_fraction_of_BfR_TDI": [
+   0.92,
+   1.41
+  ],
+  "shopper_one_touch_(10%)_fraction_of_BfR_TDI": 0.0071
+ },
+ "oral_RCT_scale": {
+  "oral_dose_x_mean_diet": 388.0,
+  "oral_dose_x_cashier_excess": [
+   325.0,
+   904.0
+  ],
+  "oral_dose_x_EFSA_TDI": 250000,
+  "urine_rise_ratio_vs_Ehrlich": 67.0
+ },
+ "BPS_over_BPA_skin_uptake_ratio": {
+  "Reale 2021 absorbed 0.4/25": 0.016,
+  "Liu 2019 permeability 0.009/0.036": 0.25,
+  "Tsykhotska 2026 dermal delivery 8.7/16.1": 0.54,
+  "Tsykhotska 2026 absorbed (<1)/5.1": "<0.2"
+ },
+ "cashier_51_ng_median_scaled_by_BPS_ratio": {
+  "ratio 0.016": 0.8,
+  "ratio 0.25": 12.8,
+  "ratio 0.54": 27.5
+ }
+}

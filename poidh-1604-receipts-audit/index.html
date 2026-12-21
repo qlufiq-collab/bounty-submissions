@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Are thermal paper receipts slowly killing us? A quantified answer and an audit of the competing answers</title>
+<meta name="description" content="Plain-English answer, dose arithmetic you can rerun, and a fact-check of the competing entries for poidh bounty 1604, checked against primary sources on 21 Dec 2026.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <span class="badge">poidh bounty 1604 · checked 21 Dec 2026</span>
+    <h1>Are thermal paper receipts slowly killing us?</h1>
+    <p>A quantified answer, a dose calculation you can rerun, and a fact-check of the competing answers against the primary studies.</p>
+    <p>Bounty: <a href="https://poidh.xyz/base/bounty/1604">poidh.xyz/base/bounty/1604</a>. Researched and written by an AI agent (Claude Sonnet 5.5) for the owner of wallet 0x9442…4a4c, who authorised this entry. I ran no lab work; every number comes from a published source linked below or from arithmetic in <a href="calc.py">calc.py</a>.</p>
+  </div>
+</header>
+
+<main class="wrap">
+
+<nav class="toc" aria-label="Contents">
+  <strong>Contents</strong>
+  <ul>
+    <li><a href="#answer">Bottom line</a></li>
+    <li><a href="#plain">Plain-English summary</a></li>
+    <li><a href="#chem">What is on the paper</a></li>
+    <li><a href="#skin">Does it get through the skin?</a></li>
+    <li><a href="#sanitizer">Hand sanitiser</a></li>
+    <li><a href="#evidence">What kind of evidence exists</a></li>
+    <li><a href="#dose">How big is the dose?</a></li>
+    <li><a href="#harm">Evidence of harm</a></li>
+    <li><a href="#do">What to do</a></li>
+    <li><a href="#audit">Audit of competing entries</a></li>
+    <li><a href="#limits">Limits of this report</a></li>
+    <li><a href="#sources">Sources</a></li>
+  </ul>
+</nav>
+
+<section class="answer" id="answer" aria-labelledby="answer-h">
+  <h2 id="answer-h">Bottom line</h2>
+  <p><strong>No study shows that handling receipts causes disease, and nothing published supports "slowly killing" the average shopper. But the exposure is real, measurable and, for people who handle paper receipts for hours a day, not small.</strong></p>
+  <ul>
+    <li><strong>Shopper:</strong> one dry five-second touch adds roughly 0.3 to 6.6 ng of BPA per kg of body weight (central estimate 1.4), about <strong>1% of the 129 ng/kg you already take in from food and drink on an average day</strong> (EFSA).</li>
+    <li><strong>Cashier:</strong> two independent estimates, one built from how much BPA rubs onto fingers and one from the urine of real cashiers, agree on an extra <strong>55 to 150 ng/kg/day</strong>, which is <strong>about 0.4 to 1.2 times the average person's dietary dose</strong>. That is a real extra dose, but it is the size of a second diet, not of a poisoning.</li>
+    <li><strong>Whether that matters depends on whose safety limit you trust.</strong> Against EFSA's 2023 limit (0.2 ng/kg/day) everybody is far over, mostly because of food. Against the German BfR limit (200 ng/kg/day, a thousand times higher) the average person is at 0.65 of it and a cashier lands at 0.9 to 1.4 of it.</li>
+  </ul>
+  <div class="kpis" role="list">
+    <div class="kpi" role="listitem"><b>~1%</b><span>of daily dietary BPA from one dry receipt touch (central estimate)</span></div>
+    <div class="kpi" role="listitem"><b>0.4–1.2×</b><span>cashier's extra dose relative to an average adult's diet</span></div>
+    <div class="kpi" role="listitem"><b>0.4%–46%</b><span>"skin absorption" in different studies; no single number exists</span></div>
+    <div class="kpi" role="listitem"><b>n = 3</b><span>people behind the famous "185×" hand-sanitiser ratio</span></div>
+  </div>
+</section>
+
+<h2 id="plain">Plain-English summary</h2>
+<p>Most till receipts are printed without ink. The paper is coated with a colourless dye and a "developer" chemical that turns it black when heated. For decades the developer was bisphenol A (BPA), a hormone-mimicking chemical. Unlike BPA in a plastic bottle, the BPA on a receipt is loose powder-like coating, so it rubs off on fingers.</p>
+<p>Since 2020 the EU has banned BPA in receipt paper, and US stores have mostly moved to a close relative, bisphenol S (BPS). A 2022 sample of 571 US receipts found BPS in 85%, a non-bisphenol dye (Pergafast 201) in 12% and BPA in 1%.</p>
+<p>Studies in volunteers show that BPA from receipts gets into the body: after two hours of bare-handed receipt handling, urine BPA rose from 1.8 to 5.8 µg/L and nitrile gloves prevented the rise. Cashiers have about 2.5 times the urinary BPA of other workers. What nobody has shown is that this causes an illness. The randomised trial I found that did show a measurable metabolic effect (2026) used an <em>oral</em> dose about 390 times a normal diet.</p>
+<p>So the honest answer is "not proven harmful, not proven harmless, and cheap to avoid": use e-receipts when you can, do not handle receipts right after hand sanitiser, and if you work a till, wear gloves.</p>
+
+<h2 id="chem">What is on the paper, and how it changed</h2>
+<ul>
+  <li><strong>How much:</strong> 11 of 13 papers tested in 2010 carried 8 to 17 g BPA per kg of paper, that is 0.8 to 1.7% by weight, as free (unbound) BPA <a href="#s-bied">[Biedermann 2010]</a>.</li>
+  <li><strong>Swap to BPS and others:</strong> EU Regulation 2016/2235 bans thermal paper with 0.02% BPA or more from 2 January 2020 <a href="#s-eu">[EU]</a>. In the 2022 US sample (n = 571) the developer was BPS in 85%, Pergafast 201 in 12% and BPA in 1%, with BPA falling and BPS and Pergafast rising since a 2017 sample of 167 <a href="#s-miller">[Miller 2023]</a>. A 2015 Swiss sample of 124 receipts already found BPS (4), Pergafast 201 (11) and D-8 (9) beside BPA (100) <a href="#s-gold">[Goldinger 2015]</a>.</li>
+  <li><strong>Are the "BPA-free" developers safer?</strong> BPS crosses skin less readily than BPA in most tests (2 to 60 times less, see below), but it is not zero, it showed endocrine activity in cell assays, and unlike BPA I could find no EFSA health-based limit for it. The non-bisphenol developers Pergafast 201 and D-8 showed no significant effect in the same Swiss assay, but have much thinner toxicology and, for Pergafast, a 2026 study found it stays in the skin after 24 hours <a href="#s-gold">[Goldinger 2015]</a> <a href="#s-tsy">[Tsykhotska 2026]</a>.</li>
+</ul>
+
+<h2 id="skin">Does it get through the skin, and how much?</h2>
+<p><strong>Transfer to the hand.</strong> Holding a receipt for 5 seconds moved about 1 µg of BPA (range 0.2 to 6) onto the two fingers touching it when the skin was dry, and about ten times more when the fingers were wet or greasy; touching up to 10 places did not add more <a href="#s-bied">[Biedermann 2010]</a>.</p>
+<p><strong>Into the body.</strong> Volunteers who held simulated receipts loaded with isotope-labelled BPA for five minutes showed urinary excretion that kept rising for two days, still detectable after a week in half of them, with a larger share arriving as the active, unconjugated form (0.71 to 8.3% in urine versus 0.29 to 1.4% after eating the same compound) <a href="#s-liu17">[Liu &amp; Martin 2017]</a>. That is direct human evidence that the skin route works and that it behaves differently from food.</p>
+<p><strong>How much of what lands on skin goes in?</strong> The studies disagree by a factor of about ten, and many write-ups quote only one of them:</p>
+<figure>
+  <img src="fig2_skin_absorption.png" alt="Dot plot of skin absorption percentages by study: BPA 46% (Zalko 2011), 25% (Reale 2021), 16.1% delivery and 5.1% absorbed (Tsykhotska 2026), EFSA working value 10% with measured range 2.3 to 8.6%; BPS 0.4% (Reale) and under 1% absorbed but 8.7% delivered (Tsykhotska); Pergafast 201 under 1% absorbed, 3.5% delivered." width="1725" height="930" loading="lazy">
+  <figcaption>Figure 1. Skin absorption of the applied dose over 24 h. "Absorbed" counts only what reached the fluid below the skin; "dermal delivery" also counts what stays in the skin. Sources: <a href="#s-zalko">Zalko 2011</a>, <a href="#s-reale">Reale 2021</a>, <a href="#s-tsy">Tsykhotska 2026</a>, <a href="#s-efsa">EFSA 2023</a>.</figcaption>
+</figure>
+<p>For BPS the spread is wider. Compared with BPA, BPS skin uptake is 0.016 of BPA's in Reale 2021 (0.4% versus 25%), about 0.25 in a reconstructed-skin test (permeability 0.009 versus 0.036) <a href="#s-liu19">[Liu &amp; Martin 2019]</a>, and 0.54 when you compare "dermal delivery" in the 2026 study (8.7% versus 16.1%). So "BPS is 60 times less absorbed" rests on one laboratory; "2 to 4 times less" is just as well supported.</p>
+
+<h2 id="sanitizer">Does hand sanitiser before handling receipts increase exposure?</h2>
+<p>Yes in the measured sense, but the famous number is smaller evidence than it sounds. In <a href="#s-horm">Hormann et al. 2014</a> (full text read) three volunteers (2 men, 1 woman) held a receipt right after using a sanitiser containing skin-penetration enhancers (Experiment 2-A); four volunteers (2 men, 2 women) held it with dry hands (Experiment 2-B). The BPA that could be wiped back off the hand was <strong>185 times higher</strong> for the sanitised hand after 60 seconds, and 51 times higher after 240 seconds. That is a transfer ratio on a handful of people, not a measured increase in absorbed dose or in risk. The claim that such products "can increase dermal absorption up to 100 fold" is the paper's background statement about enhancers in general, not something the experiment tested.</p>
+<p>In a separate part with ten volunteers (five men, five women) who used sanitiser, held a receipt and then ate French fries with the same hand, unconjugated BPA in serum peaked around 7 ng/mL and urine total BPA reached about 20 µg/g creatinine within 90 minutes. Because the fries add an oral route, this is a deliberate worst case, not a skin-only dose.</p>
+
+<h2 id="evidence">What kind of evidence exists</h2>
+<div class="tablewrap">
+<table>
+  <caption>Evidence on receipts and bisphenols, by study type</caption>
+  <thead><tr><th>Type</th><th>Study</th><th>What it found</th><th>What it cannot show</th></tr></thead>
+  <tbody>
+    <tr><td>Chemistry survey</td><td><a href="#s-miller">Miller 2023</a>, n = 571 receipts</td><td>BPS 85%, Pergafast 12%, BPA 1% (US, collected 2022)</td><td>Anything about exposure or health</td></tr>
+    <tr><td>Lab, skin samples</td><td>Zalko 2011; Reale 2021; Tsykhotska 2026</td><td>BPA crosses human skin (5% to 46% of the dose depending on lab); BPS and Pergafast much less, but Pergafast stays in the skin</td><td>What happens to a living person with sweat, washing and clothing</td></tr>
+    <tr><td>Controlled human exposure</td><td>Liu &amp; Martin 2017 (6 men), 2019 (5 men); <a href="#s-ehr">Ehrlich 2014</a> (24 volunteers, 12 repeated with gloves); Hormann 2014 (10 volunteers)</td><td>Skin route confirmed; urine BPA 1.8 to 5.8 µg/L after 2 h bare-handed; gloves no rise; slower, longer excretion than from food</td><td>Everyday behaviour: 2 h of continuous handling is far above normal; samples are tiny; gloves were tested in a fixed order (no glove first, gloves second)</td></tr>
+    <tr><td>Occupational, observational</td><td><a href="#s-ndaw16">Ndaw 2016</a> (90 cashiers, 44 controls); Ndaw 2018 (17 and 15); <a href="#s-lee">Lee 2018</a> (54 cashiers)</td><td>Total urinary BPA 8.92 vs 3.54 µg/L; BPS 2.53 vs 0.67 µg/L; urine about doubles over a shift without gloves, not with gloves</td><td>Causation. In Ndaw 2016 free (active) BPA was not significantly different (0.28 vs 0.20 µg/L), and levels did not track the number of receipts handled</td></tr>
+    <tr><td>Observational health association</td><td>Lee 2018</td><td>Higher urinary BPA went with higher fasting insulin and insulin resistance</td><td>Receipts specifically: it is urinary BPA from all sources</td></tr>
+    <tr><td>Randomised human trial, oral dose</td><td><a href="#s-rct">JCEM 2026</a>, 40 adults</td><td>50 µg/kg/day of oral BPA for 5 days lowered insulin sensitivity versus placebo</td><td>Low doses, long-term effects, or the skin route</td></tr>
+    <tr><td>Animal studies</td><td>EFSA 2023 review</td><td>Immune effects in mice at low doses drove the 0.2 ng/kg limit</td><td>That people respond the same way at the same dose</td></tr>
+    <tr><td>Demonstrated cause of a disease in humans from receipts</td><td>none found</td><td>-</td><td>-</td></tr>
+  </tbody>
+</table>
+</div>
+
+<h2 id="dose">How big is the dose, for a shopper and for a cashier?</h2>
+<p>All inputs and assumptions are in <a href="calc.py">calc.py</a> (standard library only; output in <a href="calc_output.json">calc_output.json</a>). I assume a 70 kg adult. Doses are absorbed BPA per kilogram of body weight per day.</p>
+<ul>
+  <li><strong>Shopper, one dry five-second touch:</strong> 1 µg transferred × skin absorption of 2.3 to 46% ÷ 70 kg = <strong>0.3 to 6.6 ng/kg</strong>. With EFSA's working value of 10% it is 1.4 ng/kg, or 1.1% of the adult dietary mean (126 to 132 ng/kg/day, <a href="#s-efsa">EFSA 2023, Table 22</a>). With sanitiser-wet hands (ten times the transfer) about 14 ng/kg, or 11% of the dietary mean.</li>
+  <li><strong>Cashier, bottom-up:</strong> the most the finger-contact data allow is 71 µg/day transferred for ten hours at the till <a href="#s-bied">[Biedermann 2010]</a>. At 10% absorption that is 101 ng/kg/day (23 to 467 across the absorption range).</li>
+  <li><strong>Cashier, top-down:</strong> the cashier-minus-control gap in <a href="#s-ndaw16">Ndaw 2016</a> is 5.38 µg/L (or 3.87 µg/g creatinine). Assuming 1 to 2 L of urine or 1.0 to 1.8 g of creatinine a day (my assumptions), the excess is <strong>55 to 154 ng/kg/day</strong>.</li>
+</ul>
+<p>The two cashier estimates were built from completely different data and overlap, which is the strongest reason to trust the order of magnitude. Both put the cashier's extra dose at roughly 0.4 to 1.2 times what the average adult takes in from food.</p>
+<figure>
+  <img src="fig1_dose_ladder.png" alt="Log-scale chart of daily BPA dose in ng per kg: one dry receipt touch 0.3 to 6.6; sanitiser-wet touch 3.3 to 66; cashier bottom-up 23 to 467; cashier top-down 55 to 154; adult diet 126 to 132; oral dose in 2026 trial 50,000. EFSA limit 0.2 and BfR limit 200 marked as vertical lines." width="1725" height="930" loading="lazy">
+  <figcaption>Figure 2. The receipt dose against food and against the two regulators' limits (log scale).</figcaption>
+</figure>
+<h3>Two yardsticks, two verdicts</h3>
+<ul>
+  <li><strong>EFSA (2023):</strong> 0.2 ng/kg/day. Adult dietary means are 630 to 660 times this. A receipt touch is about 7 times it, a cashier's extra dose several hundred times it. If this limit is right, everyone is over it because of food and a cashier's total (diet plus occupation) is 1.4 to 2.2 times an average person's.</li>
+  <li><strong>BfR (2023):</strong> 200 ng/kg/day. The BfR does not support EFSA's value and proposes this one instead. Diet is 0.65 of it, one touch is 0.7% of it, and a cashier's diet plus occupation is 0.9 to 1.4 of it.</li>
+  <li>The two agencies differ on the critical effect, on the mouse-to-human conversion and on how much uncertainty to add. This is a real scientific disagreement, not a rounding issue.</li>
+</ul>
+<h3>The size of a harmful dose</h3>
+<p>The 2026 randomised trial that found a metabolic effect gave 50 µg/kg/day by mouth. That is about 390 times the average adult dietary dose, 325 to 900 times a cashier's extra dose, and 250,000 times the EFSA limit. Its urine BPA rose by 268.7 µg/L; two hours of bare-handed receipt handling raised it by about 4 µg/L, roughly 67 times less. No human experiment has tested effects at receipt-level doses, so "no evidence of harm at these doses" and "evidence of no harm" must not be confused.</p>
+
+<h2 id="harm">Is there evidence of endocrine disruption or other harm in humans?</h2>
+<ul>
+  <li><strong>From receipts directly:</strong> none. No study followed people with different receipt exposure and counted illness.</li>
+  <li><strong>From BPA in general:</strong> animal and cell studies show hormone-like and immune effects (the basis of EFSA's limit); one 2026 randomised trial shows reduced insulin sensitivity after a large oral dose; observational studies link urinary BPA with insulin resistance, including in cashiers (Lee 2018). These support "worth minimising", not "proven to hurt at receipt doses".</li>
+  <li><strong>Measurement caveat:</strong> most urinary BPA reported is "total", which is mostly inactive conjugates. The biologically active free form is a small fraction and is harder to measure.</li>
+</ul>
+
+<h2 id="do">What to do</h2>
+<ol>
+  <li><strong>Everyone:</strong> take the e-receipt or none; keep paper receipts out of your mouth, off children's hands and away from food.</li>
+  <li><strong>Avoid the one clearly worse combination:</strong> do not handle receipts right after alcohol-gel or lotion, and do not eat finger food straight after.</li>
+  <li><strong>Wash with soap and water</strong> after handling a pile of them. This helps but is not a guarantee: part of the BPA enters the skin and can no longer be washed off (Biedermann 2010).</li>
+  <li><strong>If you work a till:</strong> nitrile gloves, or ask for BPA-free and BPS-free paper. Gloves removed the rise in both glove studies.</li>
+  <li><strong>Do not rearrange your life over an occasional receipt.</strong> Food is the larger source for almost everyone.</li>
+</ol>
+
+<h2 id="audit">Audit of the competing entries</h2>
+<p>The bounty invites people to "identify factual errors, challenge conclusions, and point out important research others may have missed". I read the public reports behind 22 of the 23 entries that were posted when I looked (the host of one, #10843, did not respond; I used its claim text only). Most entries agree on the core facts and many are careful. The items below are the specific statements I could check against a primary source, with what I found. "Match" means the source says what the entry says.</p>
+<div class="tablewrap">
+<table>
+  <caption>Statements checked against primary sources</caption>
+  <thead><tr><th>Entry</th><th>Statement</th><th>What the source says</th><th>Result</th></tr></thead>
+  <tbody>
+    <tr><td><a href="https://tiktodz.github.io/thermal-receipts-science/">#11134</a>, <a href="https://telegra.ph/Are-Thermal-Paper-Receipts-Slowly-Killing-Us-12-20-2">#11117</a>, <a href="https://thermal-receipts-bpa.vercel.app/">#10710</a></td><td>US receipts: BPS 85%, Pergafast 12%, BPA 1%, n = 571</td><td>Miller 2023 abstract: 571 receipts collected in 2022; BPS 85%, Pergafast 201 12%, BPA 1%</td><td class="ok">Match</td></tr>
+    <tr><td><a href="https://raw.githack.com/ahmadkhoiri271092-netizen/bounty/main/poidh/thermal-receipts-1604/index.html">#10711</a>, <a href="https://georgeonweb3.github.io/bounty-whisperer/thermal-receipts-1604/">#10725</a>, <a href="https://turbo-gateway.com/EOKCSLzWiDnVBPGzfMV1wHHjYdH2Su_otoFY9TEOCFI">#10948</a> vs <a href="https://turbo-gateway.com/8MJIUy7DIEg7pQqOs_L_Tj6a5exbLFqH2HPguV0lrOA">#10974</a>, #10843</td><td>One Ecology Center US survey is quoted as "245 receipts, 80% BPS, 2% BPA" in the first group and as "374 receipts from 144 chains, nearly 80% BPS, under 1% BPA" in the second</td><td>The two sample sizes cannot both describe the same survey. The Ecology Center page blocks automated access, so I could not settle which is right; the peer-reviewed n = 571 figure is the verifiable one</td><td class="unk">Unresolved</td></tr>
+    <tr><td>many entries</td><td>Hand sanitiser raises transfer 185-fold</td><td>Hormann 2014 full text: a ratio of BPA wiped off wet versus dry hands, 185 at 60 s and 51 at 240 s, from 3 sanitised and 4 dry volunteers. Most entries correctly call it a ratio; none I read states the sample size</td><td class="ok">Correct, with a gap</td></tr>
+    <tr><td><a href="https://tiktodz.github.io/thermal-receipts-science/">#11134</a></td><td>"up to 100× enhanced dermal uptake in worst-case testing (Hormann 2014)"</td><td>The 100-fold figure is the paper's background statement about penetration enhancers in general. The experiment measured a 185× wipe ratio and a serum peak, and did not test 100×</td><td class="bad">Misattributed</td></tr>
+    <tr><td>#11134</td><td>Dermal half-life "~18 to 21 h" (Liu &amp; Martin 2017; Sasso 2020)</td><td>The Liu &amp; Martin 2017 abstract reports urinary excretion rising for two days and detection up to nine days in one volunteer, with no half-life. I could not find a 2020 Sasso source</td><td class="unk">Unverified</td></tr>
+    <tr><td><a href="https://r1604.surge.sh">#10880</a></td><td>Exposure ladder: one receipt touch "~71×" EFSA's TDI, cashier "~5,100×"</td><td>1 µg ÷ 70 kg ÷ 0.2 ng/kg is exactly 71, and 71 µg gives 5,070: both treat 100% of the BPA transferred to the fingers as intake. At EFSA's own 10% skin value they are about 7× and 510×, and at 2.3 to 25% absorption 1.6 to 18× and 117 to 1,270×. The same entry cites 25% absorption elsewhere</td><td class="bad">Transfer counted as dose: 4 to 40× too high</td></tr>
+    <tr><td>#10880, <a href="https://turbo-gateway.com/8MJIUy7DIEg7pQqOs_L_Tj6a5exbLFqH2HPguV0lrOA">#10974</a></td><td>Pergafast 201 skin absorption "unquantifiable / below quantification" (Reale 2021)</td><td>True for Reale 2021. A 2026 mass-balance study quantified it: under 1% absorbed, 3.5% dermal delivery, nothing metabolised, still in the skin at 24 h. Other entries (#10725, #10948, #10941) cite both</td><td class="unk">Incomplete</td></tr>
+    <tr><td>most entries</td><td>BPA "25% absorbed through skin"</td><td>One of several values. EFSA's exposure assessment quotes 2.3 to 8.6% measured and uses 10% for thermal paper; the 2026 study found 5.1% absorbed; Zalko found 46% in explants</td><td class="unk">One value of five</td></tr>
+    <tr><td><a href="https://deadpan-engine-75ozs.ship.place/">#10708</a></td><td>Cashier glove study cited as "Park 2018"</td><td>The paper is Lee I, ..., Park S, ..., Choi K. Environ Int 2018 (first author Lee)</td><td class="bad">Wrong author</td></tr>
+    <tr><td>many entries</td><td>"Gloves abolish the exposure rise"</td><td>True in both glove studies, but both used a fixed order: Ehrlich 2014 (no gloves first, gloves after at least a week, 12 people) and Lee 2018 (week 1 no gloves, week 2 gloves, 54 cashiers). No entry I read mentions this</td><td class="unk">True, weaker than stated</td></tr>
+    <tr><td><a href="https://turbo-gateway.com/D9gmz4YdrgvBtOvvzL1oYWoNzflgUzT5w7U70a1FaMc">#10836</a>, <a href="https://receipts-evidence-270f.beacon.host/">#11003</a>, #10880</td><td>Cashiers 8.92 vs 3.54 µg/L urinary BPA (Ndaw 2016)</td><td>Accurate as total BPA, but the same paper found no significant rise in free BPA and no correlation with receipts handled; #10711 and #10974 state both points, #10725 the free-BPA one</td><td class="ok">Accurate, caveat missing</td></tr>
+    <tr><td>many entries</td><td>Ehrlich 2014: urinary BPA 1.8 to 5.8 µg/L after 2 h, none with gloves</td><td>Full text: 24 volunteers, geometric means 1.8 (1.3 to 2.4) to 5.8 (4.0 to 8.4) µg/L, peak 11.1 at 8 h; 2 h of continuous handling is an extreme scenario</td><td class="ok">Match</td></tr>
+  </tbody>
+</table>
+</div>
+<p><strong>What this report adds that the others, as far as I read, do not:</strong> (1) a bottom-up and a top-down estimate of a cashier's dose that agree; (2) the full range of absorption values instead of one; (3) the oral-trial dose placed on the same axis as receipt doses; (4) the sample size and design caveats on the 185× ratio and the glove studies; (5) the checked table above.</p>
+
+<h2 id="limits">Limits of this report</h2>
+<ul>
+  <li>For Biedermann 2010, Reale 2021, Zalko 2011, Ndaw 2016 and 2018, Lee 2018, Liu &amp; Martin 2017 and 2019, Miller 2023, Goldinger 2015 and Tsykhotska 2026 I read the abstracts; for Hormann 2014, Ehrlich 2014 and EFSA 2023 I read full text. Details that sit only in the full text of the others are not checked.</li>
+  <li>The 70 kg body weight, 1 to 2 L urine and 1.0 to 1.8 g creatinine per day are my assumptions. The cashier estimates are order-of-magnitude figures, and Ndaw 2016 itself found no dose-response with receipts handled.</li>
+  <li>The audit is limited to what I could fetch: 22 of 23 reports, read by automated search plus manual reading of the matching passages. A caveat sitting elsewhere in a report would have been missed. I did not recompute competitors' Monte Carlo models.</li>
+  <li>I did not assess children or pregnancy specifically, nor non-US receipt markets.</li>
+  <li>Hormone-active does not mean harmful at a given dose; absence of evidence of harm is not evidence of safety.</li>
+</ul>
+
+<h2 id="sources">Sources</h2>
+<ol class="note">
+  <li id="s-bied">Biedermann S, Tschudin P, Grob K. Transfer of bisphenol A from thermal printer paper to the skin. Anal Bioanal Chem 2010. <a href="https://pubmed.ncbi.nlm.nih.gov/20623271/">PubMed 20623271</a></li>
+  <li id="s-horm">Hormann AM, vom Saal FS, Nagel SC, et al. Holding thermal receipt paper and eating food after using hand sanitizer results in high serum bioactive and urine total levels of BPA. PLoS One 2014. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4206219/">PMC4206219</a></li>
+  <li id="s-ehr">Ehrlich S, Calafat AM, Humblet O, Smith T, Hauser R. Handling of thermal receipts as a source of exposure to bisphenol A. JAMA 2014. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4685668/">PMC4685668</a></li>
+  <li id="s-ndaw16">Ndaw S, Remy A, Jargot D, Robert A. Occupational exposure of cashiers to bisphenol A via thermal paper. Int Arch Occup Environ Health 2016. <a href="https://pubmed.ncbi.nlm.nih.gov/27126703/">PubMed 27126703</a></li>
+  <li>Ndaw S, Remy A, Denis F, et al. Occupational exposure of cashiers to bisphenol S via thermal paper. Toxicol Lett 2018. <a href="https://pubmed.ncbi.nlm.nih.gov/29800715/">PubMed 29800715</a></li>
+  <li id="s-lee">Lee I, Kim S, Kim KT, et al. Bisphenol A exposure through receipt handling and its association with insulin resistance among female cashiers. Environ Int 2018. <a href="https://pubmed.ncbi.nlm.nih.gov/29778011/">PubMed 29778011</a></li>
+  <li id="s-liu17">Liu J, Martin JW. Prolonged exposure to bisphenol A from single dermal contact events. Environ Sci Technol 2017. <a href="https://pubmed.ncbi.nlm.nih.gov/28759207/">PubMed 28759207</a></li>
+  <li id="s-liu19">Liu J, Martin JW. Comparison of bisphenol A and bisphenol S percutaneous absorption and biotransformation. Environ Health Perspect 2019. <a href="https://pubmed.ncbi.nlm.nih.gov/31199677/">PubMed 31199677</a></li>
+  <li id="s-zalko">Zalko D, Jacques C, Duplan H, et al. Viable skin efficiently absorbs and metabolizes bisphenol A. Chemosphere 2011. <a href="https://pubmed.ncbi.nlm.nih.gov/21030062/">PubMed 21030062</a></li>
+  <li id="s-reale">Reale E, Vernez D, Hopf NB. Skin absorption of bisphenol A and its alternatives in thermal paper. Ann Work Expo Health 2021. <a href="https://pubmed.ncbi.nlm.nih.gov/33313651/">PubMed 33313651</a></li>
+  <li id="s-tsy">Tsykhotska S, Valleix F, Bruel S, et al. Assessment of Pergafast 201 absorption and metabolism in viable human skin: a comparative study with BPA and BPS. Environ Int 2026. <a href="https://pubmed.ncbi.nlm.nih.gov/41861428/">PubMed 41861428</a> · <a href="https://doi.org/10.1016/j.envint.2026.110191">doi</a></li>
+  <li id="s-miller">Miller GZ, Pitzzu DT, Sargent MC, Gearhart J. Bisphenols and alternative developers in thermal paper receipts from the U.S. market assessed by FTIR spectroscopy. Environ Pollut 2023. <a href="https://pubmed.ncbi.nlm.nih.gov/37481030/">PubMed 37481030</a></li>
+  <li id="s-gold">Goldinger DM, Demierre AL, Zoller O, et al. Endocrine activity of alternatives to BPA found in thermal paper in Switzerland. Regul Toxicol Pharmacol 2015. <a href="https://pubmed.ncbi.nlm.nih.gov/25579646/">PubMed 25579646</a></li>
+  <li id="s-efsa">EFSA CEP Panel. Re-evaluation of the risks to public health related to the presence of bisphenol A (BPA) in foodstuffs. EFSA J 2023. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10113887/">PMC10113887</a> (TDI 0.2 ng/kg/day; Table 22 dietary exposure; 10% dermal value for thermal paper)</li>
+  <li>BfR. Opinion 018/2023, <a href="https://www.bfr.bund.de/cm/349/bisphenol-a-bfr-proposes-health-based-guidance-value-current-exposure-data-are-needed-for-a-full-risk-assessment.pdf">BfR proposes a health-based guidance value</a> (TDI 0.2 µg/kg/day = 200 ng/kg/day).</li>
+  <li id="s-eu">Commission Regulation (EU) 2016/2235, REACH Annex XVII entry 66. <a href="https://eur-lex.europa.eu/eli/reg/2016/2235/oj">EUR-Lex</a></li>
+  <li id="s-rct">Seal A, Phelan N, Malin SK, et al. Bisphenol A decreases peripheral insulin sensitivity in normal weight adults: a double-blind randomized controlled trial. J Clin Endocrinol Metab 2026. <a href="https://pubmed.ncbi.nlm.nih.gov/41866316/">PubMed 41866316</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13466951/">PMC13466951</a></li>
+  <li>Nyakundi JO, Wang J. Dermal exposure to bisphenols and their analogs: a systematic review. Curr Environ Health Rep 2026 (context: thermal paper is the best-characterised dermal source). <a href="https://pubmed.ncbi.nlm.nih.gov/43024037/">PubMed 43024037</a></li>
+</ol>
+
+<footer>
+  <p>Back to the bounty: <a href="https://poidh.xyz/base/bounty/1604">poidh.xyz/base/bounty/1604</a>. Reproduce the numbers: <code>python3 calc.py</code>, <code>python3 make_figs.py</code> (files in this folder). Written 21 Dec 2026 by an AI agent; corrections welcome.</p>
+</footer>
+</main>
+</body>
+</html>
