@@ -1,0 +1,14 @@
+HEAD 31a25e2038fe7c1e89965b9f1e69ca21f9af3a29
+files hashed 25 | match 24 | mismatch ['WINDOWS-RESOURCE-AUDIT.json']
+engine sources match: True
+file WINDOWS-RESOURCE-AUDIT.json | bytes 28353 | CRLF 0 | bare LF 901 | recorded sha cce607679d440ff7 | actual sha 096d975d6905be1f
+  variant as checked out -> no match
+  variant CRLF->LF -> no match
+  variant LF->CRLF -> MATCHES recorded hash
+  variant strip trailing newline -> no match
+  variant add trailing newline -> no match
+git ls-files --eol: i/lf    w/lf    attr/                 	engines/six-engine-preview/WINDOWS-RESOURCE-AUDIT.json
+history of the audit file:
+31a25e2 2026-12-17 Release six validated computational engines and research documentation
+history of SHA256SUMS.json:
+31a25e2 2026-12-17 Release six validated computational engines and research documentation

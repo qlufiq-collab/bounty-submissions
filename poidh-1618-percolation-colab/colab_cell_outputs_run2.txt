@@ -1,0 +1,158 @@
+===== cell 1 output (run 2; cell 1 is the provenance cell) =====
+HEAD 31a25e2038fe7c1e89965b9f1e69ca21f9af3a29
+files hashed 25 | match 24 | mismatch ['WINDOWS-RESOURCE-AUDIT.json']
+engine sources match: True
+file WINDOWS-RESOURCE-AUDIT.json | bytes 28353 | CRLF 0 | bare LF 901 | recorded sha cce607679d440ff7 | actual sha 096d975d6905be1f
+  variant as checked out -> no match
+  variant CRLF->LF -> no match
+  variant LF->CRLF -> MATCHES recorded hash
+  variant strip trailing newline -> no match
+  variant add trailing newline -> no match
+git ls-files --eol: i/lf    w/lf    attr/                 	engines/six-engine-preview/WINDOWS-RESOURCE-AUDIT.json
+history of the audit file:
+31a25e2 2026-12-17 Release six validated computational engines and research documentation
+history of SHA256SUMS.json:
+31a25e2 2026-12-17 Release six validated computational engines and research documentation
+
+===== cell 2 output (run 2; cell 1 is the provenance cell) =====
+[    0.0s] environment: {"commit": "31a25e2038fe7c1e89965b9f1e69ca21f9af3a29", "tag": "v0.1.0-preview", "files_hashed": 25, "hash_mismatches": ["WINDOWS-RESOURCE-AUDIT.json"], "python": "3.13.18", "platform": "Linux-6.6.159+-x86_64-with-glibc2.39", "cpu": ["Intel(R) Xeon(R) CPU @ 2.20GHz"], "cpu_count": 2, "numpy": "2.4.6", "scipy": "1.16.3", "networkx": "3.7", "matplotlib": "3.10.0"}
+[    2.5s] repository's own unit tests, return code 0 | ---------------------------------------------------------------------- / Ran 30 tests in 2.425s /  / OK
+
+===== cell 3 output (run 2; cell 1 is the provenance cell) =====
+[    2.5s] references ready
+
+===== cell 4 output (run 2; cell 1 is the provenance cell) =====
+[    3.5s] edge cases agreeing with both references: 9 of 9
+[    3.5s]   case True | single node | components 1 | largest 1
+[    3.5s]   case True | self-loops only | components 4 | largest 1
+[    3.5s]   case True | duplicate and reversed edges | components 2 | largest 2
+[    3.5s]   case True | duplicate removed ids | components 2 | largest 2
+[    3.5s]   case True | edge touching a removed node | components 2 | largest 2
+[    3.5s]   case True | everything removed | components 0 | largest 0
+[    3.5s]   case True | limit: 10000 nodes, 100000 edges (with loops and duplicates), none removed | components 1 | largest 10000
+[    3.5s]   case True | limit: 10000 nodes, 100000 edges, all 10000 removed | components 0 | largest 0
+[    3.5s]   case True | path graph of 10000 nodes, middle node removed | components 2 | largest 5000
+[    3.5s]   reject True | numpy int64 endpoints | ValueError: Integer endpoints required
+[    3.5s]   reject True | edge given as tuple | ValueError: Integer endpoints required
+[    3.5s]   reject True | bool endpoint | ValueError: Integer endpoints required
+[    3.5s]   reject True | float node count 3.0 | ValueError: Invalid graph input
+[    3.5s]   reject True | numpy int64 node count | ValueError: Invalid graph input
+[    3.5s]   reject True | endpoint out of range | ValueError: Invalid graph
+[    3.5s]   reject True | negative endpoint | ValueError: Invalid graph
+[    3.5s]   reject True | removed id out of range | ValueError: Invalid graph
+[    3.5s]   reject True | removed given as tuple | ValueError: Invalid graph input
+[    3.5s]   reject True | 100001 edges | ValueError: Graph budget
+[    3.5s]   reject True | 10001 removed ids (10000 distinct plus a duplicate) | ValueError: Graph budget
+[    3.6s]   reject True | 10001 nodes | ValueError: Invalid graph
+[    3.6s]   reject True | zero nodes | ValueError: Invalid graph
+[    3.6s]   reject True | edges given as numpy array | ValueError: Invalid graph input
+
+===== cell 5 output (run 2; cell 1 is the provenance cell) =====
+[    9.6s] ER c=3 seed 0 done | engine calls 103 | mismatches 0
+[   14.4s] ER c=3 seed 1 done | engine calls 206 | mismatches 0
+[   19.7s] ER c=3 seed 2 done | engine calls 309 | mismatches 0
+[   25.6s] ER c=3 seed 3 done | engine calls 412 | mismatches 0
+[   30.4s] ER c=3 seed 4 done | engine calls 515 | mismatches 0
+[   36.7s] ER c=3 seed 5 done | engine calls 618 | mismatches 0
+[   41.4s] ER c=3 seed 6 done | engine calls 721 | mismatches 0
+[   46.3s] ER c=3 seed 7 done | engine calls 824 | mismatches 0
+[   52.5s] ER c=3 seed 8 done | engine calls 927 | mismatches 0
+[   57.3s] ER c=3 seed 9 done | engine calls 1030 | mismatches 0
+[   57.3s] ER c=3: measured f_c (peak of 2nd component) 0.642 +- 0.027; Molloy-Reed 0.667; kappa 4.00; theory f_c 0.667; RMSE vs theory curve 0.0035; max |diff| away from f_c 0.0052
+[   66.8s] ER c=6 seed 0 done | engine calls 1133 | mismatches 0
+[   75.5s] ER c=6 seed 1 done | engine calls 1236 | mismatches 0
+[   84.0s] ER c=6 seed 2 done | engine calls 1339 | mismatches 0
+[   93.2s] ER c=6 seed 3 done | engine calls 1442 | mismatches 0
+[  101.5s] ER c=6 seed 4 done | engine calls 1545 | mismatches 0
+[  110.2s] ER c=6 seed 5 done | engine calls 1648 | mismatches 0
+[  119.7s] ER c=6 seed 6 done | engine calls 1751 | mismatches 0
+[  127.4s] ER c=6 seed 7 done | engine calls 1854 | mismatches 0
+[  136.9s] ER c=6 seed 8 done | engine calls 1957 | mismatches 0
+[  146.2s] ER c=6 seed 9 done | engine calls 2060 | mismatches 0
+[  146.2s] ER c=6: measured f_c (peak of 2nd component) 0.814 +- 0.015; Molloy-Reed 0.833; kappa 7.00; theory f_c 0.833; RMSE vs theory curve 0.0015; max |diff| away from f_c 0.0027
+[  152.1s] BA m=2 seed 0 done | engine calls 2163 | mismatches 0
+[  159.5s] BA m=2 seed 1 done | engine calls 2266 | mismatches 0
+[  165.3s] BA m=2 seed 2 done | engine calls 2369 | mismatches 0
+[  172.8s] BA m=2 seed 3 done | engine calls 2472 | mismatches 0
+[  178.7s] BA m=2 seed 4 done | engine calls 2575 | mismatches 0
+[  185.9s] BA m=2 seed 5 done | engine calls 2678 | mismatches 0
+[  191.9s] BA m=2 seed 6 done | engine calls 2781 | mismatches 0
+[  199.1s] BA m=2 seed 7 done | engine calls 2884 | mismatches 0
+[  205.2s] BA m=2 seed 8 done | engine calls 2987 | mismatches 0
+[  212.2s] BA m=2 seed 9 done | engine calls 3090 | mismatches 0
+[  212.2s] BA m=2: measured f_c (peak of 2nd component) 0.793 +- 0.052; Molloy-Reed 0.926; kappa 14.61
+
+===== cell 6 output (run 2; cell 1 is the provenance cell) =====
+[  212.7s] critical ER c=1, n 500 | mean largest component 60.19 | n^(2/3) = 63.0
+[  213.4s] critical ER c=1, n 1000 | mean largest component 90.98 | n^(2/3) = 100.0
+[  214.7s] critical ER c=1, n 2000 | mean largest component 145.4 | n^(2/3) = 158.74
+[  217.5s] critical ER c=1, n 4000 | mean largest component 228.7 | n^(2/3) = 251.98
+[  224.2s] critical ER c=1, n 8000 | mean largest component 382.28 | n^(2/3) = 400.0
+[  233.4s] critical ER c=1, n 10000 | mean largest component 413.02 | n^(2/3) = 464.16
+[  234.7s] finite-size scaling: log-log slope 0.658, bootstrap 95% CI [0.623, 0.694], Erdos-Renyi 1960 exponent 2/3 inside CI: True
+
+===== cell 7 output (run 2; cell 1 is the provenance cell) =====
+[  242.0s] ER c=3 attack seed 0 done | engine calls 3812 | mismatches 0
+[  247.7s] ER c=3 attack seed 1 done | engine calls 3934 | mismatches 0
+[  255.1s] ER c=3 attack seed 2 done | engine calls 4056 | mismatches 0
+[  261.0s] ER c=3 attack seed 3 done | engine calls 4178 | mismatches 0
+[  268.5s] ER c=3 attack seed 4 done | engine calls 4300 | mismatches 0
+[  274.3s] ER c=3 attack seed 5 done | engine calls 4422 | mismatches 0
+[  281.6s] ER c=3 attack seed 6 done | engine calls 4544 | mismatches 0
+[  287.7s] ER c=3 attack seed 7 done | engine calls 4666 | mismatches 0
+[  287.7s] ER c=3 static degree attack: f_c (peak of 2nd component) 0.245 +- 0.007
+[  287.7s] ER c=3 adaptive degree attack: f_c (peak of 2nd component) 0.189 +- 0.003
+[  295.7s] BA m=2 attack seed 0 done | engine calls 4788 | mismatches 0
+[  302.1s] BA m=2 attack seed 1 done | engine calls 4910 | mismatches 0
+[  310.1s] BA m=2 attack seed 2 done | engine calls 5032 | mismatches 0
+[  316.7s] BA m=2 attack seed 3 done | engine calls 5154 | mismatches 0
+[  324.8s] BA m=2 attack seed 4 done | engine calls 5276 | mismatches 0
+[  331.3s] BA m=2 attack seed 5 done | engine calls 5398 | mismatches 0
+[  339.2s] BA m=2 attack seed 6 done | engine calls 5520 | mismatches 0
+[  346.4s] BA m=2 attack seed 7 done | engine calls 5642 | mismatches 0
+[  346.4s] BA m=2 static degree attack: f_c (peak of 2nd component) 0.148 +- 0.010
+[  346.4s] BA m=2 adaptive degree attack: f_c (peak of 2nd component) 0.134 +- 0.007
+
+===== cell 8 output (run 2; cell 1 is the provenance cell) =====
+[  346.4s] agent rule 'network is fragmented when the largest component falls below T of the nodes'
+[  346.4s]    f_raw = reading the engine's fraction as is; f_survivors = dividing the largest component by surviving nodes
+[  346.4s]   T=0.50 | random failure, ER c=3           | f_raw    0.357 | f_survivors                0.539
+[  346.4s]   T=0.25 | random failure, ER c=3           | f_raw    0.527 | f_survivors                0.618
+[  346.4s]   T=0.50 | random failure, ER c=6           | f_raw    0.474 | f_survivors                0.770
+[  346.4s]   T=0.25 | random failure, ER c=6           | f_raw    0.679 | f_survivors                0.805
+[  346.4s]   T=0.50 | random failure, BA m=2           | f_raw    0.416 | f_survivors                0.666
+[  346.4s]   T=0.25 | random failure, BA m=2           | f_raw    0.600 | f_survivors                0.768
+[  346.4s]   T=0.50 | static degree attack, ER c=3     | f_raw    0.179 | f_survivors                0.200
+[  346.4s]   T=0.25 | static degree attack, ER c=3     | f_raw    0.225 | f_survivors                0.233
+[  346.4s]   T=0.50 | adaptive degree attack, ER c=3   | f_raw    0.157 | f_survivors                0.165
+[  346.4s]   T=0.25 | adaptive degree attack, ER c=3   | f_raw    0.178 | f_survivors                0.181
+[  346.4s]   T=0.50 | static degree attack, BA m=2     | f_raw    0.110 | f_survivors                0.117
+[  346.4s]   T=0.25 | static degree attack, BA m=2     | f_raw    0.132 | f_survivors                0.135
+[  346.4s]   T=0.50 | adaptive degree attack, BA m=2   | f_raw    0.106 | f_survivors                0.111
+[  346.4s]   T=0.25 | adaptive degree attack, BA m=2   | f_raw    0.125 | f_survivors                0.126
+
+===== cell 9 output (run 2; cell 1 is the provenance cell) =====
+[  346.7s] n=10000 edges=  1000 removed=    0 | engine    16.88 ms | own union-find     6.96 ms | scipy    2.58 ms
+[  347.0s] n=10000 edges=  1000 removed= 5000 | engine    15.73 ms | own union-find     5.02 ms | scipy    3.99 ms
+[  347.4s] n=10000 edges=  5000 removed=    0 | engine    29.31 ms | own union-find    11.53 ms | scipy    6.55 ms
+[  347.7s] n=10000 edges=  5000 removed= 5000 | engine    26.31 ms | own union-find     7.63 ms | scipy    8.80 ms
+[  348.7s] n=10000 edges= 20000 removed=    0 | engine    67.41 ms | own union-find    18.60 ms | scipy   12.73 ms
+[  349.0s] n=10000 edges= 20000 removed= 5000 | engine    31.76 ms | own union-find     9.45 ms | scipy   13.37 ms
+[  350.9s] n=10000 edges= 50000 removed=    0 | engine   150.39 ms | own union-find    35.98 ms | scipy   25.90 ms
+[  351.7s] n=10000 edges= 50000 removed= 5000 | engine    66.35 ms | own union-find    18.82 ms | scipy   24.17 ms
+[  355.3s] n=10000 edges=100000 removed=    0 | engine   326.20 ms | own union-find    60.11 ms | scipy   47.71 ms
+[  357.7s] n=10000 edges=100000 removed= 5000 | engine   248.53 ms | own union-find    32.53 ms | scipy   46.08 ms
+[  357.7s] engine calls checked against both references so far: 5642 | mismatches: 0
+
+===== cell 10 output (run 2; cell 1 is the provenance cell) =====
+[  440.8s] causal datasets 20000 | estimate==ipw 16186 | unequal 0 | abstained 3814
+[  481.4s] causal datasets 30000 | estimate==ipw 24232 | unequal 0 | abstained 5768
+[  522.1s] causal datasets 40000 | estimate==ipw 32357 | unequal 0 | abstained 7643
+[  563.0s] causal datasets 50000 | estimate==ipw 40496 | unequal 0 | abstained 9504
+[  604.1s] causal datasets 60000 | estimate==ipw 48581 | unequal 0 | abstained 11419
+[  604.1s] causal.estimate vs causal.ipw: {"datasets": 60000, "abstained": 11419, "estimate_equals_ipw": 48581, "estimate_differs_from_ipw": 0, "matches_exact_fraction_ate": 48581, "differs_from_exact_ate": 0, "ols_stratum_dummies_contrast": {"n": 3000, "median_abs_diff": 0.01134902980567798, "p95_abs_diff": 0.12704317488662067, "share_above_0_05": 0.204}}
+
+===== cell 11 output (run 2; cell 1 is the provenance cell) =====
+ARTIFACT-SHA256 cb36d83c552427fb641d4949708b4ed67ea688604f9517bd6575a208627baae1 bytes 145830 b64chars 194440
+B64-BEGIN ... (base64 of the result tarball omitted here; its SHA-256 is printed above) ... B64-END
+ALL-DONE runtime_s 605.1 | engine calls 5642 | mismatches 0

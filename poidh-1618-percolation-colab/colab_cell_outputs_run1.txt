@@ -1,0 +1,142 @@
+===== cell 1 output =====
+[    2.9s] environment: {"commit": "31a25e2038fe7c1e89965b9f1e69ca21f9af3a29", "tag": "v0.1.0-preview", "files_hashed": 25, "hash_mismatches": ["WINDOWS-RESOURCE-AUDIT.json"], "python": "3.13.18", "platform": "Linux-6.6.159+-x86_64-with-glibc2.39", "cpu": ["Intel(R) Xeon(R) CPU @ 2.20GHz"], "cpu_count": 2, "numpy": "2.4.6", "scipy": "1.16.3", "networkx": "3.7", "matplotlib": "3.10.0"}
+[    9.2s] repository's own unit tests, return code 0 | ---------------------------------------------------------------------- / Ran 30 tests in 5.997s /  / OK
+
+===== cell 2 output =====
+[    9.8s] references ready
+
+===== cell 3 output =====
+[   12.0s] edge cases agreeing with both references: 9 of 9
+[   12.0s]   case True | single node | components 1 | largest 1
+[   12.0s]   case True | self-loops only | components 4 | largest 1
+[   12.0s]   case True | duplicate and reversed edges | components 2 | largest 2
+[   12.0s]   case True | duplicate removed ids | components 2 | largest 2
+[   12.0s]   case True | edge touching a removed node | components 2 | largest 2
+[   12.0s]   case True | everything removed | components 0 | largest 0
+[   12.0s]   case True | limit: 10000 nodes, 100000 edges (with loops and duplicates), none removed | components 1 | largest 10000
+[   12.0s]   case True | limit: 10000 nodes, 100000 edges, all 10000 removed | components 0 | largest 0
+[   12.0s]   case True | path graph of 10000 nodes, middle node removed | components 2 | largest 5000
+[   12.0s]   reject True | numpy int64 endpoints | ValueError: Integer endpoints required
+[   12.0s]   reject True | edge given as tuple | ValueError: Integer endpoints required
+[   12.0s]   reject True | bool endpoint | ValueError: Integer endpoints required
+[   12.0s]   reject True | float node count 3.0 | ValueError: Invalid graph input
+[   12.0s]   reject True | numpy int64 node count | ValueError: Invalid graph input
+[   12.0s]   reject True | endpoint out of range | ValueError: Invalid graph
+[   12.0s]   reject True | negative endpoint | ValueError: Invalid graph
+[   12.0s]   reject True | removed id out of range | ValueError: Invalid graph
+[   12.0s]   reject True | removed given as tuple | ValueError: Invalid graph input
+[   12.0s]   reject True | 100001 edges | ValueError: Graph budget
+[   12.0s]   reject True | 10001 removed ids (10000 distinct plus a duplicate) | ValueError: Graph budget
+[   12.0s]   reject True | 10001 nodes | ValueError: Invalid graph
+[   12.0s]   reject True | zero nodes | ValueError: Invalid graph
+[   12.0s]   reject True | edges given as numpy array | ValueError: Invalid graph input
+
+===== cell 4 output =====
+[   21.8s] ER c=3 seed 0 done | engine calls 103 | mismatches 0
+[   26.8s] ER c=3 seed 1 done | engine calls 206 | mismatches 0
+[   32.3s] ER c=3 seed 2 done | engine calls 309 | mismatches 0
+[   37.0s] ER c=3 seed 3 done | engine calls 412 | mismatches 0
+[   43.4s] ER c=3 seed 4 done | engine calls 515 | mismatches 0
+[   48.3s] ER c=3 seed 5 done | engine calls 618 | mismatches 0
+[   52.9s] ER c=3 seed 6 done | engine calls 721 | mismatches 0
+[   58.9s] ER c=3 seed 7 done | engine calls 824 | mismatches 0
+[   63.5s] ER c=3 seed 8 done | engine calls 927 | mismatches 0
+[   68.7s] ER c=3 seed 9 done | engine calls 1030 | mismatches 0
+[   68.7s] ER c=3: measured f_c (peak of 2nd component) 0.642 +- 0.027; Molloy-Reed 0.667; kappa 4.00; theory f_c 0.667; RMSE vs theory curve 0.0035; max |diff| away from f_c 0.0052
+[   77.8s] ER c=6 seed 0 done | engine calls 1133 | mismatches 0
+[   86.7s] ER c=6 seed 1 done | engine calls 1236 | mismatches 0
+[   94.0s] ER c=6 seed 2 done | engine calls 1339 | mismatches 0
+[  103.0s] ER c=6 seed 3 done | engine calls 1442 | mismatches 0
+[  111.8s] ER c=6 seed 4 done | engine calls 1545 | mismatches 0
+[  119.2s] ER c=6 seed 5 done | engine calls 1648 | mismatches 0
+[  128.3s] ER c=6 seed 6 done | engine calls 1751 | mismatches 0
+[  135.8s] ER c=6 seed 7 done | engine calls 1854 | mismatches 0
+[  144.6s] ER c=6 seed 8 done | engine calls 1957 | mismatches 0
+[  153.7s] ER c=6 seed 9 done | engine calls 2060 | mismatches 0
+[  153.7s] ER c=6: measured f_c (peak of 2nd component) 0.814 +- 0.015; Molloy-Reed 0.833; kappa 7.00; theory f_c 0.833; RMSE vs theory curve 0.0015; max |diff| away from f_c 0.0027
+[  159.2s] BA m=2 seed 0 done | engine calls 2163 | mismatches 0
+[  166.4s] BA m=2 seed 1 done | engine calls 2266 | mismatches 0
+[  172.0s] BA m=2 seed 2 done | engine calls 2369 | mismatches 0
+[  179.8s] BA m=2 seed 3 done | engine calls 2472 | mismatches 0
+[  187.0s] BA m=2 seed 4 done | engine calls 2575 | mismatches 0
+[  194.2s] BA m=2 seed 5 done | engine calls 2678 | mismatches 0
+[  199.7s] BA m=2 seed 6 done | engine calls 2781 | mismatches 0
+[  205.8s] BA m=2 seed 7 done | engine calls 2884 | mismatches 0
+[  212.3s] BA m=2 seed 8 done | engine calls 2987 | mismatches 0
+[  218.8s] BA m=2 seed 9 done | engine calls 3090 | mismatches 0
+[  218.8s] BA m=2: measured f_c (peak of 2nd component) 0.793 +- 0.052; Molloy-Reed 0.926; kappa 14.61
+
+===== cell 5 output =====
+[  219.3s] critical ER c=1, n 500 | mean largest component 60.19 | n^(2/3) = 63.0
+[  220.2s] critical ER c=1, n 1000 | mean largest component 90.98 | n^(2/3) = 100.0
+[  221.8s] critical ER c=1, n 2000 | mean largest component 145.4 | n^(2/3) = 158.74
+[  224.6s] critical ER c=1, n 4000 | mean largest component 228.7 | n^(2/3) = 251.98
+[  230.5s] critical ER c=1, n 8000 | mean largest component 382.28 | n^(2/3) = 400.0
+[  239.6s] critical ER c=1, n 10000 | mean largest component 413.02 | n^(2/3) = 464.16
+[  240.9s] finite-size scaling: log-log slope 0.658, bootstrap 95% CI [0.623, 0.694], Erdos-Renyi 1960 exponent 2/3 inside CI: True
+
+===== cell 6 output =====
+[  248.1s] ER c=3 attack seed 0 done | engine calls 3812 | mismatches 0
+[  253.8s] ER c=3 attack seed 1 done | engine calls 3934 | mismatches 0
+[  260.3s] ER c=3 attack seed 2 done | engine calls 4056 | mismatches 0
+[  266.6s] ER c=3 attack seed 3 done | engine calls 4178 | mismatches 0
+[  272.9s] ER c=3 attack seed 4 done | engine calls 4300 | mismatches 0
+[  279.7s] ER c=3 attack seed 5 done | engine calls 4422 | mismatches 0
+[  285.5s] ER c=3 attack seed 6 done | engine calls 4544 | mismatches 0
+[  292.7s] ER c=3 attack seed 7 done | engine calls 4666 | mismatches 0
+[  292.7s] ER c=3 static degree attack: f_c (peak of 2nd component) 0.245 +- 0.007
+[  292.7s] ER c=3 adaptive degree attack: f_c (peak of 2nd component) 0.189 +- 0.003
+[  299.1s] BA m=2 attack seed 0 done | engine calls 4788 | mismatches 0
+[  306.8s] BA m=2 attack seed 1 done | engine calls 4910 | mismatches 0
+[  313.5s] BA m=2 attack seed 2 done | engine calls 5032 | mismatches 0
+[  321.0s] BA m=2 attack seed 3 done | engine calls 5154 | mismatches 0
+[  327.7s] BA m=2 attack seed 4 done | engine calls 5276 | mismatches 0
+[  334.8s] BA m=2 attack seed 5 done | engine calls 5398 | mismatches 0
+[  342.3s] BA m=2 attack seed 6 done | engine calls 5520 | mismatches 0
+[  348.8s] BA m=2 attack seed 7 done | engine calls 5642 | mismatches 0
+[  348.8s] BA m=2 static degree attack: f_c (peak of 2nd component) 0.148 +- 0.010
+[  348.8s] BA m=2 adaptive degree attack: f_c (peak of 2nd component) 0.134 +- 0.007
+
+===== cell 7 output =====
+[  348.8s] agent rule 'network is fragmented when the largest component falls below T of the nodes'
+[  348.8s]    f_raw = reading the engine's fraction as is; f_survivors = dividing the largest component by surviving nodes
+[  348.8s]   T=0.50 | random failure, ER c=3           | f_raw    0.357 | f_survivors                0.539
+[  348.8s]   T=0.25 | random failure, ER c=3           | f_raw    0.527 | f_survivors                0.618
+[  348.8s]   T=0.50 | random failure, ER c=6           | f_raw    0.474 | f_survivors                0.770
+[  348.8s]   T=0.25 | random failure, ER c=6           | f_raw    0.679 | f_survivors                0.805
+[  348.8s]   T=0.50 | random failure, BA m=2           | f_raw    0.416 | f_survivors                0.666
+[  348.8s]   T=0.25 | random failure, BA m=2           | f_raw    0.600 | f_survivors                0.768
+[  348.8s]   T=0.50 | static degree attack, ER c=3     | f_raw    0.179 | f_survivors                0.200
+[  348.8s]   T=0.25 | static degree attack, ER c=3     | f_raw    0.225 | f_survivors                0.233
+[  348.8s]   T=0.50 | adaptive degree attack, ER c=3   | f_raw    0.157 | f_survivors                0.165
+[  348.8s]   T=0.25 | adaptive degree attack, ER c=3   | f_raw    0.178 | f_survivors                0.181
+[  348.8s]   T=0.50 | static degree attack, BA m=2     | f_raw    0.110 | f_survivors                0.117
+[  348.8s]   T=0.25 | static degree attack, BA m=2     | f_raw    0.132 | f_survivors                0.135
+[  348.8s]   T=0.50 | adaptive degree attack, BA m=2   | f_raw    0.106 | f_survivors                0.111
+[  348.8s]   T=0.25 | adaptive degree attack, BA m=2   | f_raw    0.125 | f_survivors                0.126
+
+===== cell 8 output =====
+[  349.0s] n=10000 edges=  1000 removed=    0 | engine    10.43 ms | own union-find     3.38 ms | scipy    1.47 ms
+[  349.1s] n=10000 edges=  1000 removed= 5000 | engine     8.35 ms | own union-find     2.74 ms | scipy    1.99 ms
+[  349.4s] n=10000 edges=  5000 removed=    0 | engine    15.40 ms | own union-find     6.19 ms | scipy    3.25 ms
+[  349.6s] n=10000 edges=  5000 removed= 5000 | engine    14.26 ms | own union-find     4.29 ms | scipy    3.98 ms
+[  350.2s] n=10000 edges= 20000 removed=    0 | engine    39.07 ms | own union-find    19.19 ms | scipy   13.17 ms
+[  350.7s] n=10000 edges= 20000 removed= 5000 | engine    32.41 ms | own union-find     9.96 ms | scipy   12.23 ms
+[  352.4s] n=10000 edges= 50000 removed=    0 | engine   147.39 ms | own union-find    37.38 ms | scipy   24.28 ms
+[  353.3s] n=10000 edges= 50000 removed= 5000 | engine    62.13 ms | own union-find    18.57 ms | scipy   23.37 ms
+[  358.1s] n=10000 edges=100000 removed=    0 | engine   467.93 ms | own union-find    62.30 ms | scipy   49.74 ms
+[  360.4s] n=10000 edges=100000 removed= 5000 | engine   247.14 ms | own union-find    30.90 ms | scipy   41.49 ms
+[  360.4s] engine calls checked against both references so far: 5642 | mismatches: 0
+
+===== cell 9 output =====
+[  442.5s] causal datasets 20000 | estimate==ipw 16186 | unequal 0 | abstained 3814
+[  483.3s] causal datasets 30000 | estimate==ipw 24232 | unequal 0 | abstained 5768
+[  524.1s] causal datasets 40000 | estimate==ipw 32357 | unequal 0 | abstained 7643
+[  564.8s] causal datasets 50000 | estimate==ipw 40496 | unequal 0 | abstained 9504
+[  605.8s] causal datasets 60000 | estimate==ipw 48581 | unequal 0 | abstained 11419
+[  605.9s] causal.estimate vs causal.ipw: {"datasets": 60000, "abstained": 11419, "estimate_equals_ipw": 48581, "estimate_differs_from_ipw": 0, "matches_exact_fraction_ate": 48581, "differs_from_exact_ate": 0, "ols_stratum_dummies_contrast": {"n": 3000, "median_abs_diff": 0.01134902980567798, "p95_abs_diff": 0.12704317488662067, "share_above_0_05": 0.204}}
+
+===== cell 10 output =====
+ARTIFACT-SHA256 d902b96feead2bf2f353bc7222a4a41a708c42ba7aa7a77af3dec8a2f3d65536 bytes 145830 b64chars 194440
+B64-BEGIN ... (base64 of the result tarball omitted here; its SHA-256 is printed above) ... B64-END
+ALL-DONE runtime_s 607.0 | engine calls 5642 | mismatches 0
