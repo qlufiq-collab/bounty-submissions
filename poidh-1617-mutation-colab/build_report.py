@@ -59,6 +59,8 @@ I read all 25 comments in this discussion and searched them for `mutation`, `mut
 |---|---|---:|---:|---:|
 {op_rows}
 
+![Detection by engine (bars) against line+branch coverage (line), and by operator](https://raw.githubusercontent.com/qlufiq-collab/bounty-submissions/75d9ddedbf4bef1f67785a48b1c35c76a8c71c7c/poidh-1617-mutation-colab/fig1_detection_by_module_and_operator.png)
+
 Coverage says {cv['total_percent']:.1f}% of the code runs; mutation testing says {pct(sc['score_shipped'])} of one-edit variants are noticed, and the gap sits where coverage is blind: constants (integers {pct(po['CRI']['rate'])}, strings {pct(po['CRS']['rate'])}), `min`/`max`/`any`/`all` swaps ({pct(po['FSW']['rate'])}) and `and`/`or` ({pct(po['LCR']['rate'])}). The two weakest engines are `causal` ({pct(pm['causal']['rate'])}, {pm['causal']['survived']} survivors) and `connectivity` ({pct(pm['connectivity']['rate'])}).
 
 ### 4.1 The suite cannot tell `duality_gap` from a constant 0.0 (`regret_matching.py:47`)

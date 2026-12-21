@@ -43,6 +43,8 @@ I read all 25 comments in this discussion and searched them for `mutation`, `mut
 | CND | `if`/`while` test negated | 55 | 1 | 98.2% |
 | UOD | unary operator removed | 29 | 0 | 100.0% |
 
+![Detection by engine (bars) against line+branch coverage (line), and by operator](https://raw.githubusercontent.com/qlufiq-collab/bounty-submissions/75d9ddedbf4bef1f67785a48b1c35c76a8c71c7c/poidh-1617-mutation-colab/fig1_detection_by_module_and_operator.png)
+
 Coverage says 92.8% of the code runs; mutation testing says 78.2% of one-edit variants are noticed, and the gap sits where coverage is blind: constants (integers 60.2%, strings 73.0%), `min`/`max`/`any`/`all` swaps (52.2%) and `and`/`or` (57.6%). The two weakest engines are `causal` (74.7%, 77 survivors) and `connectivity` (74.1%).
 
 ### 4.1 The suite cannot tell `duality_gap` from a constant 0.0 (`regret_matching.py:47`)
