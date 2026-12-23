@@ -1,0 +1,791 @@
+[
+ {
+  "speech": "last-five-years-v3",
+  "scene": "commercial",
+  "title": "The last five years",
+  "note": "A recruitment advert that keeps cutting to what Veridia already has, then answers with what gets built in the north.",
+  "seconds": 53.54,
+  "cuts": [
+   1.28,
+   5.64,
+   7.06,
+   8.84,
+   11.72,
+   14.82,
+   17.0,
+   19.56,
+   23.42,
+   26.5,
+   27.44,
+   29.62,
+   31.96,
+   33.62,
+   37.12,
+   39.78,
+   42.7,
+   44.56,
+   48.86,
+   50.8,
+   51.86
+  ],
+  "shots": [
+   {
+    "key": "p1",
+    "pick": "commercial-wide",
+    "start": 0.0,
+    "end": 1.28
+   },
+   {
+    "key": "p2",
+    "pick": "commercial-medium",
+    "start": 1.28,
+    "end": 5.64
+   },
+   {
+    "key": "p3",
+    "pick": "commercial-close",
+    "start": 5.64,
+    "end": 7.06
+   },
+   {
+    "key": "p4",
+    "pick": "commercial-eyes",
+    "start": 7.06,
+    "end": 8.84
+   },
+   {
+    "key": "p5",
+    "pick": "cut-last-five-years-rocket",
+    "start": 8.84,
+    "end": 11.72
+   },
+   {
+    "key": "p6",
+    "pick": "cut-last-five-years-tower",
+    "start": 11.72,
+    "end": 14.82
+   },
+   {
+    "key": "p7",
+    "pick": "commercial-profile-medium",
+    "start": 14.82,
+    "end": 17.0
+   },
+   {
+    "key": "p8",
+    "pick": "cut-last-five-years-gardens",
+    "start": 17.0,
+    "end": 19.56
+   },
+   {
+    "key": "p9",
+    "pick": "commercial-34-left-medium",
+    "start": 19.56,
+    "end": 23.42
+   },
+   {
+    "key": "p10",
+    "pick": "commercial-profile-close",
+    "start": 23.42,
+    "end": 26.5
+   },
+   {
+    "key": "p11",
+    "pick": "commercial-ecu",
+    "start": 26.5,
+    "end": 27.44
+   },
+   {
+    "key": "p12",
+    "pick": "commercial-34-right-close",
+    "start": 27.44,
+    "end": 29.62
+   },
+   {
+    "key": "p13",
+    "pick": "commercial-mouth",
+    "start": 29.62,
+    "end": 31.96
+   },
+   {
+    "key": "p14",
+    "pick": "cut-last-five-years-gardens",
+    "start": 31.96,
+    "end": 33.62
+   },
+   {
+    "key": "p15",
+    "pick": "commercial-medium",
+    "start": 33.62,
+    "end": 37.12
+   },
+   {
+    "key": "p16",
+    "pick": "commercial-low",
+    "start": 37.12,
+    "end": 39.78
+   },
+   {
+    "key": "p17",
+    "pick": "commercial-high",
+    "start": 39.78,
+    "end": 42.7
+   },
+   {
+    "key": "p18",
+    "pick": "commercial-34-left-medium",
+    "start": 42.7,
+    "end": 44.56
+   },
+   {
+    "key": "p19",
+    "pick": "cut-last-five-years-build",
+    "start": 44.56,
+    "end": 48.86
+   },
+   {
+    "key": "p20",
+    "pick": "commercial-medium",
+    "start": 48.86,
+    "end": 50.8
+   },
+   {
+    "key": "p21",
+    "pick": "commercial-close",
+    "start": 50.8,
+    "end": 51.86
+   },
+   {
+    "key": "p22",
+    "pick": "commercial-wide",
+    "start": 51.86,
+    "end": 53.54
+   }
+  ]
+ },
+ {
+  "speech": "doing-fine-v2",
+  "scene": "study",
+  "title": "Doing fine",
+  "note": "A fireside talk. The kind friend and the late desk carry the hurt; the finish line appears only when he says who to look for.",
+  "seconds": 52.32,
+  "cuts": [
+   0.9,
+   3.76,
+   7.0,
+   7.9,
+   9.98,
+   11.22,
+   14.68,
+   16.84,
+   18.8,
+   20.36,
+   21.64,
+   24.5,
+   27.9,
+   29.78,
+   32.14,
+   34.64,
+   36.34,
+   38.32,
+   43.2,
+   45.18,
+   48.42,
+   50.52
+  ],
+  "shots": [
+   {
+    "key": "p1",
+    "pick": "study-wide",
+    "start": 0.0,
+    "end": 0.9
+   },
+   {
+    "key": "p2",
+    "pick": "cut-doing-fine-friend",
+    "start": 0.9,
+    "end": 3.76
+   },
+   {
+    "key": "p3",
+    "pick": "study-close",
+    "start": 3.76,
+    "end": 7.0
+   },
+   {
+    "key": "p4",
+    "pick": "study-medium",
+    "start": 7.0,
+    "end": 7.9
+   },
+   {
+    "key": "p5",
+    "pick": "study-eyes",
+    "start": 7.9,
+    "end": 9.98
+   },
+   {
+    "key": "p6",
+    "pick": "cut-doing-fine-desk",
+    "start": 9.98,
+    "end": 11.22
+   },
+   {
+    "key": "p7",
+    "pick": "study-34-right-close",
+    "start": 11.22,
+    "end": 14.68
+   },
+   {
+    "key": "p8",
+    "pick": "study-profile-medium",
+    "start": 14.68,
+    "end": 16.84
+   },
+   {
+    "key": "p9",
+    "pick": "study-34-left-medium",
+    "start": 16.84,
+    "end": 18.8
+   },
+   {
+    "key": "p10",
+    "pick": "study-ecu",
+    "start": 18.8,
+    "end": 20.36
+   },
+   {
+    "key": "p11",
+    "pick": "study-profile-close",
+    "start": 20.36,
+    "end": 21.64
+   },
+   {
+    "key": "p12",
+    "pick": "study-low",
+    "start": 21.64,
+    "end": 24.5
+   },
+   {
+    "key": "p13",
+    "pick": "study-close",
+    "start": 24.5,
+    "end": 27.9
+   },
+   {
+    "key": "p14",
+    "pick": "study-wide",
+    "start": 27.9,
+    "end": 29.78
+   },
+   {
+    "key": "p15",
+    "pick": "cut-doing-fine-friend",
+    "start": 29.78,
+    "end": 32.14
+   },
+   {
+    "key": "p16",
+    "pick": "study-medium",
+    "start": 32.14,
+    "end": 34.64
+   },
+   {
+    "key": "p17",
+    "pick": "study-mouth",
+    "start": 34.64,
+    "end": 36.34
+   },
+   {
+    "key": "p18",
+    "pick": "study-high",
+    "start": 36.34,
+    "end": 38.32
+   },
+   {
+    "key": "p19",
+    "pick": "cut-doing-fine-winner",
+    "start": 38.32,
+    "end": 43.2
+   },
+   {
+    "key": "p20",
+    "pick": "study-low",
+    "start": 43.2,
+    "end": 45.18
+   },
+   {
+    "key": "p21",
+    "pick": "study-ecu",
+    "start": 45.18,
+    "end": 48.42
+   },
+   {
+    "key": "p22",
+    "pick": "study-medium",
+    "start": 48.42,
+    "end": 50.52
+   },
+   {
+    "key": "p23",
+    "pick": "study-wide",
+    "start": 50.52,
+    "end": 52.32
+   }
+  ]
+ },
+ {
+  "speech": "natural-way-v2",
+  "scene": "study",
+  "title": "The natural way of things",
+  "note": "The condolence script is played straight, with the untouched table returning each time the phrase rings hollow.",
+  "seconds": 47.53,
+  "cuts": [
+   2.0,
+   4.62,
+   5.78,
+   8.42,
+   11.4,
+   13.14,
+   16.0,
+   18.68,
+   20.48,
+   22.56,
+   24.44,
+   28.6,
+   30.76,
+   32.1,
+   35.48,
+   36.56,
+   38.5,
+   39.64,
+   41.28,
+   44.52,
+   45.78
+  ],
+  "shots": [
+   {
+    "key": "p1",
+    "pick": "study-wide",
+    "start": 0.0,
+    "end": 2.0
+   },
+   {
+    "key": "p2",
+    "pick": "study-close",
+    "start": 2.0,
+    "end": 4.62
+   },
+   {
+    "key": "p3",
+    "pick": "cut-natural-way-dishes",
+    "start": 4.62,
+    "end": 5.78
+   },
+   {
+    "key": "p4",
+    "pick": "cut-natural-way-table",
+    "start": 5.78,
+    "end": 8.42
+   },
+   {
+    "key": "p5",
+    "pick": "study-profile-close",
+    "start": 8.42,
+    "end": 11.4
+   },
+   {
+    "key": "p6",
+    "pick": "study-profile-medium",
+    "start": 11.4,
+    "end": 13.14
+   },
+   {
+    "key": "p7",
+    "pick": "study-medium",
+    "start": 13.14,
+    "end": 16.0
+   },
+   {
+    "key": "p8",
+    "pick": "study-34-left-medium",
+    "start": 16.0,
+    "end": 18.68
+   },
+   {
+    "key": "p9",
+    "pick": "study-high",
+    "start": 18.68,
+    "end": 20.48
+   },
+   {
+    "key": "p10",
+    "pick": "study-eyes",
+    "start": 20.48,
+    "end": 22.56
+   },
+   {
+    "key": "p11",
+    "pick": "cut-natural-way-table",
+    "start": 22.56,
+    "end": 24.44
+   },
+   {
+    "key": "p12",
+    "pick": "study-ecu",
+    "start": 24.44,
+    "end": 28.6
+   },
+   {
+    "key": "p13",
+    "pick": "study-mouth",
+    "start": 28.6,
+    "end": 30.76
+   },
+   {
+    "key": "p14",
+    "pick": "study-34-right-close",
+    "start": 30.76,
+    "end": 32.1
+   },
+   {
+    "key": "p15",
+    "pick": "study-low",
+    "start": 32.1,
+    "end": 35.48
+   },
+   {
+    "key": "p16",
+    "pick": "cut-natural-way-north",
+    "start": 35.48,
+    "end": 36.56
+   },
+   {
+    "key": "p17",
+    "pick": "cut-natural-way-clinic",
+    "start": 36.56,
+    "end": 38.5
+   },
+   {
+    "key": "p18",
+    "pick": "study-medium",
+    "start": 38.5,
+    "end": 39.64
+   },
+   {
+    "key": "p19",
+    "pick": "study-close",
+    "start": 39.64,
+    "end": 41.28
+   },
+   {
+    "key": "p20",
+    "pick": "cut-natural-way-table",
+    "start": 41.28,
+    "end": 44.52
+   },
+   {
+    "key": "p21",
+    "pick": "study-profile-close",
+    "start": 44.52,
+    "end": 45.78
+   },
+   {
+    "key": "p22",
+    "pick": "study-wide",
+    "start": 45.78,
+    "end": 47.53
+   }
+  ]
+ },
+ {
+  "speech": "dead-hand-winner",
+  "scene": "crowd",
+  "title": "The Dead Hand of Egalitarianism, and the Path of Strength",
+  "note": "The hall is the subject when he talks about equality; the camera closes in each time he speaks to one person, and pulls back at the end.",
+  "seconds": 160.28,
+  "cuts": [
+   3.54,
+   6.58,
+   8.74,
+   10.46,
+   13.78,
+   17.1,
+   20.32,
+   25.14,
+   27.84,
+   32.86,
+   37.84,
+   41.7,
+   47.82,
+   50.66,
+   56.1,
+   59.38,
+   62.62,
+   67.26,
+   72.22,
+   74.08,
+   81.64,
+   84.18,
+   87.64,
+   91.32,
+   93.16,
+   95.28,
+   97.96,
+   101.78,
+   107.54,
+   110.6,
+   115.92,
+   118.22,
+   122.28,
+   124.84,
+   128.38,
+   133.24,
+   137.94,
+   142.98,
+   151.54
+  ],
+  "shots": [
+   {
+    "key": "p1",
+    "pick": "crowd-high",
+    "start": 0.0,
+    "end": 3.54
+   },
+   {
+    "key": "p2",
+    "pick": "crowd-wide",
+    "start": 3.54,
+    "end": 6.58
+   },
+   {
+    "key": "p3",
+    "pick": "crowd-low",
+    "start": 6.58,
+    "end": 8.74
+   },
+   {
+    "key": "p4",
+    "pick": "crowd-high",
+    "start": 8.74,
+    "end": 10.46
+   },
+   {
+    "key": "p5",
+    "pick": "crowd-34-left-medium",
+    "start": 10.46,
+    "end": 13.78
+   },
+   {
+    "key": "p6",
+    "pick": "crowd-wide",
+    "start": 13.78,
+    "end": 17.1
+   },
+   {
+    "key": "p7",
+    "pick": "crowd-34-right-close",
+    "start": 17.1,
+    "end": 20.32
+   },
+   {
+    "key": "p8",
+    "pick": "crowd-profile-close",
+    "start": 20.32,
+    "end": 25.14
+   },
+   {
+    "key": "p9",
+    "pick": "crowd-high",
+    "start": 25.14,
+    "end": 27.84
+   },
+   {
+    "key": "p10",
+    "pick": "crowd-medium",
+    "start": 27.84,
+    "end": 32.86
+   },
+   {
+    "key": "p11",
+    "pick": "crowd-ecu",
+    "start": 32.86,
+    "end": 37.84
+   },
+   {
+    "key": "p12",
+    "pick": "crowd-close",
+    "start": 37.84,
+    "end": 41.7
+   },
+   {
+    "key": "p13",
+    "pick": "crowd-profile-medium",
+    "start": 41.7,
+    "end": 47.82
+   },
+   {
+    "key": "p14",
+    "pick": "crowd-eyes",
+    "start": 47.82,
+    "end": 50.66
+   },
+   {
+    "key": "p15",
+    "pick": "crowd-34-left-medium",
+    "start": 50.66,
+    "end": 56.1
+   },
+   {
+    "key": "p16",
+    "pick": "crowd-medium",
+    "start": 56.1,
+    "end": 59.38
+   },
+   {
+    "key": "p17",
+    "pick": "crowd-wide",
+    "start": 59.38,
+    "end": 62.62
+   },
+   {
+    "key": "p18",
+    "pick": "crowd-close",
+    "start": 62.62,
+    "end": 67.26
+   },
+   {
+    "key": "p19",
+    "pick": "crowd-profile-medium",
+    "start": 67.26,
+    "end": 72.22
+   },
+   {
+    "key": "p20",
+    "pick": "crowd-34-right-close",
+    "start": 72.22,
+    "end": 74.08
+   },
+   {
+    "key": "p21",
+    "pick": "crowd-low",
+    "start": 74.08,
+    "end": 81.64
+   },
+   {
+    "key": "p22",
+    "pick": "crowd-medium",
+    "start": 81.64,
+    "end": 84.18
+   },
+   {
+    "key": "p23",
+    "pick": "crowd-wide",
+    "start": 84.18,
+    "end": 87.64
+   },
+   {
+    "key": "p24",
+    "pick": "crowd-ecu",
+    "start": 87.64,
+    "end": 91.32
+   },
+   {
+    "key": "p25",
+    "pick": "crowd-low",
+    "start": 91.32,
+    "end": 93.16
+   },
+   {
+    "key": "p26",
+    "pick": "crowd-eyes",
+    "start": 93.16,
+    "end": 95.28
+   },
+   {
+    "key": "p27",
+    "pick": "crowd-close",
+    "start": 95.28,
+    "end": 97.96
+   },
+   {
+    "key": "p28",
+    "pick": "crowd-34-right-close",
+    "start": 97.96,
+    "end": 101.78
+   },
+   {
+    "key": "p29",
+    "pick": "crowd-mouth",
+    "start": 101.78,
+    "end": 107.54
+   },
+   {
+    "key": "p30",
+    "pick": "crowd-low",
+    "start": 107.54,
+    "end": 110.6
+   },
+   {
+    "key": "p31",
+    "pick": "crowd-profile-close",
+    "start": 110.6,
+    "end": 115.92
+   },
+   {
+    "key": "p32",
+    "pick": "crowd-wide",
+    "start": 115.92,
+    "end": 118.22
+   },
+   {
+    "key": "p33",
+    "pick": "crowd-profile-medium",
+    "start": 118.22,
+    "end": 122.28
+   },
+   {
+    "key": "p34",
+    "pick": "crowd-medium",
+    "start": 122.28,
+    "end": 124.84
+   },
+   {
+    "key": "p35",
+    "pick": "crowd-ecu",
+    "start": 124.84,
+    "end": 128.38
+   },
+   {
+    "key": "p36",
+    "pick": "crowd-34-left-medium",
+    "start": 128.38,
+    "end": 133.24
+   },
+   {
+    "key": "p37",
+    "pick": "crowd-close",
+    "start": 133.24,
+    "end": 137.94
+   },
+   {
+    "key": "p38",
+    "pick": "crowd-eyes",
+    "start": 137.94,
+    "end": 142.98
+   },
+   {
+    "key": "p39",
+    "pick": "crowd-low",
+    "start": 142.98,
+    "end": 151.54
+   },
+   {
+    "key": "p40",
+    "pick": "crowd-high",
+    "start": 151.54,
+    "end": 160.28
+   }
+  ]
+ }
+]
