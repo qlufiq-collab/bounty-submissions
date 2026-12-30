@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'sha256-Jrci1jJC02ovzFhdBs3o8ZXkwUd6nLROCzvbw09BfbI='; media-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Carry-On, a short film from Zaal’s trip to the 13th World Zoroastrian Congress in Singapore.">
+  <meta name="theme-color" content="#13252b">
+  <title>Carry-On | 13th World Zoroastrian Congress</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --background: #13252b;
+      --foreground: #f5f4eb;
+      --secondary: #b5c9c7;
+      --line: #456166;
+      --accent: #ffdaa6;
+      --focus: #ffd497;
+      font-family: "Inter", system-ui, sans-serif;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: var(--background);
+      color: var(--foreground);
+    }
+
+    main {
+      display: grid;
+      grid-template-areas: "title" "film" "details";
+      gap: 1.25rem;
+      width: min(100% - 2rem, 35rem);
+      margin-inline: auto;
+      padding-block: 1.5rem 2rem;
+    }
+
+    header {
+      grid-area: title;
+    }
+
+    h1 {
+      margin: 0;
+      font: 500 clamp(2.5rem, 11vw, 4.375rem)/1 "Instrument Serif", Georgia, serif;
+      letter-spacing: -0.055em;
+      text-wrap: balance;
+    }
+
+    .occasion {
+      margin: 0.625rem 0 0;
+      color: var(--secondary);
+      font-size: 0.9375rem;
+      line-height: 1.4;
+      text-wrap: pretty;
+    }
+
+    .film {
+      grid-area: film;
+      width: 100%;
+      margin: 0;
+      border-radius: 0.5rem;
+      background: #0a1519;
+      box-shadow: 0 0 0 1px var(--line);
+    }
+
+    video {
+      display: block;
+      width: 100%;
+      aspect-ratio: 9 / 16;
+      object-fit: contain;
+      border-radius: inherit;
+    }
+
+    .details {
+      grid-area: details;
+    }
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.4rem 1.25rem;
+    }
+
+    .actions a {
+      display: inline-flex;
+      align-items: center;
+      min-height: 2.75rem;
+      color: var(--foreground);
+      font-size: 0.875rem;
+      font-weight: 600;
+      text-decoration-thickness: 1px;
+      text-underline-offset: 0.22em;
+    }
+
+    .actions a:hover {
+      color: var(--accent);
+    }
+
+    .actions .download {
+      padding-inline: 1.125rem;
+      border-radius: 0.25rem;
+      background: var(--accent);
+      color: #19262a;
+      text-decoration: none;
+    }
+
+    .actions .download:hover {
+      background: #f2c888;
+      color: #19262a;
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--focus);
+      outline-offset: 4px;
+    }
+
+    .credits {
+      margin: 1rem 0 0;
+      color: var(--secondary);
+      font-size: 0.8125rem;
+      line-height: 1.6;
+    }
+
+    @media (min-width: 48rem) {
+      main {
+        min-height: 100svh;
+        width: min(100% - 5rem, 67rem);
+        grid-template-areas:
+          "title film"
+          "details film";
+        grid-template-columns: minmax(0, 1fr) auto;
+        grid-template-rows: 1fr 1fr;
+        gap: 2rem clamp(2.5rem, 8vw, 8rem);
+        align-items: center;
+        padding-block: 2.125rem;
+      }
+
+      header {
+        align-self: end;
+      }
+
+      h1 {
+        font-size: clamp(3.5rem, 7vw, 6.125rem);
+        line-height: 0.98;
+      }
+
+      .occasion {
+        width: fit-content;
+        margin-top: 1.375rem;
+        padding-top: 0.875rem;
+        border-top: 1px solid var(--line);
+        font-size: 1rem;
+      }
+
+      .film {
+        width: clamp(12rem, calc((100svh - 4.25rem) * 9 / 16), 24rem);
+        box-shadow: 0 0 0 1px var(--line), 0 1rem 4rem #0a151966;
+      }
+
+      .details {
+        align-self: start;
+      }
+    }
+
+    @media (prefers-reduced-motion: no-preference) {
+      .actions a {
+        transition: color 140ms ease, background-color 140ms ease;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Carry-On</h1>
+      <p class="occasion">13th World Zoroastrian Congress<br>Singapore</p>
+    </header>
+
+    <figure class="film">
+      <video aria-label="Carry-On, Zaal’s Singapore trip recap" controls playsinline preload="metadata" src="singapore.mp4#t=0.001">
+        <a href="singapore.mp4">Open the MP4 video</a>
+      </video>
+    </figure>
+
+    <footer class="details">
+      <nav class="actions" aria-label="Film links">
+        <a class="download" href="singapore.mp4" download>Download MP4</a>
+        <a href="https://poidh.xyz/base/bounty/1643">Feedback on Poidh</a>
+      </nav>
+      <p class="credits">Filmed by Zaal<br>Edited by an AI agent for qlufiq-collab</p>
+    </footer>
+  </main>
+</body>
+</html>
